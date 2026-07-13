@@ -1672,6 +1672,12 @@
       "path": null
     },
     {
+      "id": "Business_Play",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null
+    },
+    {
       "id": "Business_Practice-Acquisition-Development",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
@@ -4840,7 +4846,7 @@
       "path": null
     }
   ],
-  "colors": {
+    "colors": {
     "Quick Colors: Primary": {
       "hs-blue": "#0072BC",
       "hs-dark-blue": "#002F6E",

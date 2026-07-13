@@ -9,10 +9,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://fonts.gstatic.com">
     <link rel="icon" type="image/png" href="./meta/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="./meta/favicon.svg" />
-<link rel="shortcut icon" href="./meta/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="./meta/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="Icons" />
+    <link rel="icon" type="image/svg+xml" href="./meta/favicon.svg" />
+    <link rel="shortcut icon" href="./meta/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./meta/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Icons" />
     <style>
         @font-face {
             font-family: "Azo Sans Regular";
@@ -26,10 +26,10 @@
             font-display: block;
         }
     </style>
-    <link rel="stylesheet" href="./styles/hs-bootstrap.css?v=20260316">
-    <link rel="stylesheet" href="./styles/main.css?v=20260316">
-    <script src="./script/highlight.js?v=20260316"></script>
-    <script src="./script/main.js?v=20260316" defer></script>
+    <link rel="stylesheet" href="./styles/hs-bootstrap.css?v=20260709">
+    <link rel="stylesheet" href="./styles/main.css?v=20260709">
+    <script src="./script/highlight.js?v=20260709"></script>
+    <script src="./script/main.js?v=20260709" defer></script>
 
 </head>
 
@@ -43,8 +43,8 @@
                             GEP Icon Guide &amp; Generator
                             <button class="help-icon-btn" onclick="openHelpModal()" title="About this tool" aria-label="About this tool">
                                 <svg class="help-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
-                                    <path d="M12 16v.01M12 12c0-1.5 1.5-2 2-2.5s1-1 1-2c0-1.5-1.5-2.5-3-2.5s-3 1-3 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                                    <path d="M12 16v.01M12 12c0-1.5 1.5-2 2-2.5s1-1 1-2c0-1.5-1.5-2.5-3-2.5s-3 1-3 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </button>
                         </h1>
@@ -53,103 +53,162 @@
 
                     <div class="col-12 col-sm-6 p-2">
 
-                        <label
-                            style="font-size: 11px; text-transform: uppercase; color: #fff; margin-bottom: 5px; display: block; opacity: 0.8;">
+                        <label style="font-size: 11px; text-transform: uppercase; color: #fff; margin-bottom: 5px; display: block; opacity: 0.8;">
                             Master System CSS
                         </label>
                         <div class="code-block" style="margin-top: 0;">
 
-                            <button class="copy-btn" onclick="copyToClipboard('master-css-code', this)">Copy
-                                CSS</button>
-                            <code id="master-css-code" style="max-height: 180px; overflow-y: auto;">/* ==========================================================================
-   GEP ICON SYSTEM - Master CSS
-   ========================================================================== */
+                            <button class="copy-btn" onclick="copyToClipboard('master-css-code', this)">
+                                Copy
+                                CSS
+                            </button>
+                            <code id="master-css-code" style="max-height: 180px; overflow-y: auto;">
+/* ==========================================================================
+ GEP ICON SYSTEM - Master CSS
+ ========================================================================== */
 
-.hs-icon,.hs-pictograph {
-    display: inline-block;
-    fill: currentColor;   
-    stroke: currentColor;
-    vertical-align: middle;
-    transition: color 0.2s ease; 
-}
+ .hs-icon,.hs-pictograph {
+ display: inline-block;
+ fill: currentColor;
+ stroke: currentColor;
+ vertical-align: middle;
+ transition: color 0.2s ease;
+ }
 
-.hs-icon { width: 24px; height: 24px; }
+ .hs-icon { width: 24px; height: 24px; }
 
-.hs-icon-sm { width: 16px; height: 16px; }
-.hs-icon-md { width: 32px; height: 32px; }
-.hs-icon-lg { width: 48px; height: 48px; }
+ .hs-icon-sm { width: 16px; height: 16px; }
+ .hs-icon-md { width: 32px; height: 32px; }
+ .hs-icon-lg { width: 48px; height: 48px; }
 
-.hs-pictograph { width: 96px; height: 96px; }
+ .hs-pictograph { width: 96px; height: 96px; }
 
-.hs-pictograph-sm { width: 64px; height: 64px; }
-.hs-pictograph-md { width: 128px; height: 128px; } 
-.hs-pictograph-lg { width: 256px; height: 256px; }
+ .hs-pictograph-sm { width: 64px; height: 64px; }
+ .hs-pictograph-md { width: 128px; height: 128px; }
+ .hs-pictograph-lg { width: 256px; height: 256px; }
 
-.hs-pictograph-border { border: 1.5pt solid currentColor }
+ .hs-pictograph-border { border: 1.5pt solid currentColor }
 
-/* DARK BLUE */
-.hs-dark-blue    { color: #002F6E; }
-.hs-dark-blue-s1 { color: #00285e; }
-.hs-dark-blue-t4 { color: #8098B7; }
-.hs-dark-blue-t3 { color: #B3C1D4; }
-.hs-dark-blue-t2 { color: #E6EBF1; }
-.hs-dark-blue-t1 { color: #F5F7F9; }
+ /* DARK BLUE */
+ .hs-dark-blue    { color: #002F6E; }
+ .hs-dark-blue-s1 { color: #00285e; }
+ .hs-dark-blue-t4 { color: #8098B7; }
+ .hs-dark-blue-t3 { color: #B3C1D4; }
+ .hs-dark-blue-t2 { color: #E6EBF1; }
+ .hs-dark-blue-t1 { color: #F5F7F9; }
 
-/* BLUE - Primary Corporate */
-.hs-blue         { color: #0072BC; }
-.hs-blue-s1      { color: #0061a0; }
-.hs-blue-t4      { color: #80B9DE; }
-.hs-blue-t3      { color: #B3D5EB; }
-.hs-blue-t2      { color: #E6F1F9; }
-.hs-blue-t1      { color: #F5F9FC; }
+ .hs-bg-dark-blue    { background-color: #002F6E; }
+ .hs-bg-dark-blue-s1 { background-color: #00285e; }
+ .hs-bg-dark-blue-t4 { background-color: #8098B7; }
+ .hs-bg-dark-blue-t3 { background-color: #B3C1D4; }
+ .hs-bg-dark-blue-t2 { background-color: #E6EBF1; }
+ .hs-bg-dark-blue-t1 { background-color: #F5F7F9; }
 
-/* LIGHT BLUE */
-.hs-light-blue    { color: #3DB5E6; }
-.hs-light-blue-s1 { color: #349ac4; }
-.hs-light-blue-t4 { color: #9FDBF3; }
-.hs-light-blue-t3 { color: #C5E9F8; }
-.hs-light-blue-t2 { color: #ECF8FD; }
-.hs-light-blue-t1 { color: #F7FCFE; }
+ /* BLUE - Primary Corporate */
+ .hs-blue         { color: #0072BC; }
+ .hs-blue-s1      { color: #0061a0; }
+ .hs-blue-t4      { color: #80B9DE; }
+ .hs-blue-t3      { color: #B3D5EB; }
+ .hs-blue-t2      { color: #E6F1F9; }
+ .hs-blue-t1      { color: #F5F9FC; }
 
-/* GREEN */
-.hs-green         { color: #008996; }
-.hs-green-s1      { color: #007480; }
-.hs-green-t4      { color: #80C5CB; }
-.hs-green-t3      { color: #B3DCE0; }
-.hs-green-t2      { color: #E6F4F5; }
-.hs-green-t1      { color: #F5FAFB; }
+ .hs-bg-blue         { background-color: #0072BC; }
+ .hs-bg-blue-s1      { background-color: #0061a0; }
+ .hs-bg-blue-t4      { background-color: #80B9DE; }
+ .hs-bg-blue-t3      { background-color: #B3D5EB; }
+ .hs-bg-blue-t2      { background-color: #E6F1F9; }
+ .hs-bg-blue-t1      { background-color: #F5F9FC; }
 
-/* RED */
-.hs-red    { color: #ED1C24; }
-.hs-red-s1 { color: #c9181f; }
-.hs-red-t4 { color: #F78E92; }
-.hs-red-t3 { color: #FABBB0; }
-.hs-red-t2 { color: #FEE9EA; }
-.hs-red-t1 { color: #FFF6F6; }
+ /* LIGHT BLUE */
+ .hs-light-blue    { color: #3DB5E6; }
+ .hs-light-blue-s1 { color: #349ac4; }
+ .hs-light-blue-t4 { color: #9FDBF3; }
+ .hs-light-blue-t3 { color: #C5E9F8; }
+ .hs-light-blue-t2 { color: #ECF8FD; }
+ .hs-light-blue-t1 { color: #F7FCFE; }
 
-/* VIOLET */
-.hs-violet    { color: #831A5B; }
-.hs-violet-s1 { color: #6f164d; }
-.hs-violet-t4 { color: #C28DAE; }
-.hs-violet-t3 { color: #DABACE; }
-.hs-violet-t2 { color: #F3E9EF; }
-.hs-violet-t1 { color: #FAF6F8; }
+ .hs-bg-light-blue    { background-color: #3DB5E6; }
+ .hs-bg-light-blue-s1 { background-color: #349ac4; }
+ .hs-bg-light-blue-t4 { background-color: #9FDBF3; }
+ .hs-bg-light-blue-t3 { background-color: #C5E9F8; }
+ .hs-bg-light-blue-t2 { background-color: #ECF8FD; }
+ .hs-bg-light-blue-t1 { background-color: #F7FCFE; }
 
-/* ORANGE */
-.hs-orange    { color: #F28B00; }
-.hs-orange-s1 { color: #ce7600; }
-.hs-orange-t1 { color: #FFFAF5; }
-.hs-orange-t2 { color: #FEF4E6; }
-.hs-orange-t3 { color: #FBDCB3; }
-.hs-orange-t4 { color: #F9C680; }
+ /* GREEN */
+ .hs-green         { color: #008996; }
+ .hs-green-s1      { color: #007480; }
+ .hs-green-t4      { color: #80C5CB; }
+ .hs-green-t3      { color: #B3DCE0; }
+ .hs-green-t2      { color: #E6F4F5; }
+ .hs-green-t1      { color: #F5FAFB; }
 
-/* GRAYSCALE */
-.hs-dark-gray    { color: #474F50; }
-.hs-gray         { color: #6B6F70; }
-.hs-light-gray-1 { color: #F7F7F6; }
-.hs-light-gray-2 { color: #E6E6E6; }
-.hs-black        { color: #000000; }
-.hs-white        { color: #FFFFFF; }</code>
+ .hs-bg-green         { background-color: #008996; }
+ .hs-bg-green-s1      { background-color: #007480; }
+ .hs-bg-green-t4      { background-color: #80C5CB; }
+ .hs-bg-green-t3      { background-color: #B3DCE0; }
+ .hs-bg-green-t2      { background-color: #E6F4F5; }
+ .hs-bg-green-t1      { background-color: #F5FAFB; }
+
+ /* RED */
+ .hs-red    { color: #ED1C24; }
+ .hs-red-s1 { color: #c9181f; }
+ .hs-red-t4 { color: #F78E92; }
+ .hs-red-t3 { color: #FABBB0; }
+ .hs-red-t2 { color: #FEE9EA; }
+ .hs-red-t1 { color: #FFF6F6; }
+
+ .hs-bg-red    { background-color: #ED1C24; }
+ .hs-bg-red-s1 { background-color: #c9181f; }
+ .hs-bg-red-t4 { background-color: #F78E92; }
+ .hs-bg-red-t3 { background-color: #FABBB0; }
+ .hs-bg-red-t2 { background-color: #FEE9EA; }
+ .hs-bg-red-t1 { background-color: #FFF6F6; }
+
+ /* VIOLET */
+ .hs-violet    { color: #831A5B; }
+ .hs-violet-s1 { color: #6f164d; }
+ .hs-violet-t4 { color: #C28DAE; }
+ .hs-violet-t3 { color: #DABACE; }
+ .hs-violet-t2 { color: #F3E9EF; }
+ .hs-violet-t1 { color: #FAF6F8; }
+
+ .hs-bg-violet    { background-color: #831A5B; }
+ .hs-bg-violet-s1 { background-color: #6f164d; }
+ .hs-bg-violet-t4 { background-color: #C28DAE; }
+ .hs-bg-violet-t3 { background-color: #DABACE; }
+ .hs-bg-violet-t2 { background-color: #F3E9EF; }
+ .hs-bg-violet-t1 { background-color: #FAF6F8; }
+
+ /* ORANGE */
+ .hs-orange    { color: #F28B00; }
+ .hs-orange-s1 { color: #ce7600; }
+ .hs-orange-t1 { color: #FFFAF5; }
+ .hs-orange-t2 { color: #FEF4E6; }
+ .hs-orange-t3 { color: #FBDCB3; }
+ .hs-orange-t4 { color: #F9C680; }
+
+ .hs-bg-orange    { background-color: #F28B00; }
+ .hs-bg-orange-s1 { background-color: #ce7600; }
+ .hs-bg-orange-t1 { background-color: #FFFAF5; }
+ .hs-bg-orange-t2 { background-color: #FEF4E6; }
+ .hs-bg-orange-t3 { background-color: #FBDCB3; }
+ .hs-bg-orange-t4 { background-color: #F9C680; }
+
+ /* GRAYSCALE */
+ .hs-dark-gray    { color: #474F50; }
+ .hs-gray         { color: #6B6F70; }
+ .hs-light-gray-1 { color: #F7F7F6; }
+ .hs-light-gray-2 { color: #E6E6E6; }
+ .hs-black        { color: #000000; }
+ .hs-white        { color: #FFFFFF; }
+
+ .hs-bg-dark-gray    { background-color: #474F50; }
+ .hs-bg-gray         { background-color: #6B6F70; }
+ .hs-bg-light-gray-1 { background-color: #F7F7F6; }
+ .hs-bg-light-gray-2 { background-color: #E6E6E6; }
+ .hs-bg-black        { background-color: #000000; }
+ .hs-bg-white        { background-color: #FFFFFF; }
+                            </code>
                         </div>
                     </div>
                 </div>
@@ -159,8 +218,8 @@
 
     <div class="controls" hidden>
         <label for="config-file">Config File (relative to this HTML file):</label>
-        <input type="text" id="config-file" value="./dist/hs-icons-master-config.json?v=20260209"
-            placeholder="e.g., hs-icons-master-config.json">
+        <input type="text" id="config-file" value="./dist/hs-icons-master-config.json?v=20260709"
+               placeholder="e.g., hs-icons-master-config.json">
         <button onclick="loadConfig()">Load Sprite</button>
     </div>
 
@@ -180,7 +239,7 @@
         <div class="filter-group">
             <label>Search</label>
             <input class="filter-input" type="text" id="search-input" placeholder="Search by name..."
-                oninput="filterIcons()">
+                   oninput="filterIcons()">
         </div>
         <div class="filter-group">
             <label>Category</label>
@@ -228,7 +287,7 @@
         </div>
     </div>
     <!-- Help/About Modal -->
-     <div id="help-modal" class="modal" style="display: none;">
+    <div id="help-modal" class="modal" style="display: none;">
         <div class="modal-content help-modal-content">
             <div class="modal-header">
                 <h2>About the GEP Icon Guide &amp; Generator</h2>
@@ -334,7 +393,7 @@
 
     <div id="no-results" class="no-results-container" style="display: none;">
         <div class="no-results-content">
-            <img src="https://cd.henryschein.com/-/media/feature/henryschein/accountmanagement/dashboard/nodatafounddesign/nodatafoundicon.svg?h=104&amp;iar=0&amp;w=104&amp;hash=5A176C8A596314980D03AA13177D8874"/>
+            <img src="https://cd.henryschein.com/-/media/feature/henryschein/accountmanagement/dashboard/nodatafounddesign/nodatafoundicon.svg?h=104&amp;iar=0&amp;w=104&amp;hash=5A176C8A596314980D03AA13177D8874" />
             <h3>No icons found</h3>
             <p>Try adjusting your search or filters to find what you're looking for.</p>
             <button onclick="resetFilters()" class="reset-link">Clear all filters</button>
