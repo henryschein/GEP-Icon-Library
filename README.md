@@ -337,23 +337,40 @@ Located in `python/helpers/`, these utilities assist with icon processing:
 
 ## 🔍 Search & Filter Features
 
-### Search Operators
-- **By name**: Type icon filename (e.g., "business")
-- **By tag**: Search descriptive keywords (e.g., "gear", "settings")
-- **By category**: Filter using category dropdown
-- **Combined**: Select category AND search tags simultaneously
+Search runs in the browser (`script/search.js`) over a ranked index of each asset's name, human tags, categories, collection and AI-written description, tags and synonyms (`dist/icon-ai.json`), plus shared synonym groups (`dist/search-synonyms.json`).
 
-### Example Searches
+- **By meaning**: "tooth cleaning" finds the toothpaste pictograph; "drill" finds handpieces.
+- **Forgives typos**: "dentsit" finds Dental_Dentist. Close spellings are used only when a word matches nothing as typed, and the page says so.
+- **Joined or split words**: "xray" finds X-Ray.
+- **All words must match**. If nothing matches all of them, assets matching some words are shown, with a note.
+- `"exact phrase"` requires a phrase; `-word` excludes it.
+- **Did you mean**: offered when nothing matches.
+- **Refine chips** suggest tags common in the current results.
+- **Tab counts** show how many matches each tab has, so a search on the wrong tab is obvious.
+- Press `/` to jump to search and `Esc` to clear it.
+
+Filters: categories (pick several), collection, color (single or multicolor), Tabler style (outline or filled), wireblock shape and background version, missing tags, and sort (best match, A–Z, Z–A, collection). The whole state is kept in the URL, so a filtered view can be shared as a link.
+
+### Improving search results
+- **Synonyms**: add a group of interchangeable words to `dist/search-synonyms.json` (for example `["drill", "handpiece", "turbine"]`). Avoid short or ambiguous words.
+- **Human tags** in `dist/icon-tags.json` always rank above AI data.
+- **AI tagging**: see [AI tagging](#-ai-tagging) below.
+
+## 🤖 AI tagging
+
+`python/ai_tags.py` renders each asset to PNG (`tools/render-icons.mjs`), shows the images to Claude (`claude-opus-5-5`) in batches of 8, and records a one-line description, 8–15 tags, synonyms and categories per asset in `dist/icon-ai.json`. Search reads that file directly; it never overwrites human tags.
+
+```bash
+pip install -r requirements-ai.txt
+ant auth login                          # or set ANTHROPIC_API_KEY
+python python/ai_tags.py --dry-run      # list what would be sent, no API calls
+python python/ai_tags.py                # assets with no human tags
+python python/ai_tags.py --all          # every GEP asset without AI data yet
+python python/ai_tags.py --ids Dental_Wax --refresh
+python python/ai_tags.py --apply        # copy AI tags into icon-tags.json, untagged assets only
 ```
-Category: "Business" + Search: "settings"
-→ Shows business-related icons with "settings" tags
 
-Search: "medical gear"
-→ Shows icons tagged with both "medical" and "gear"
-
-Category: "Product"
-→ Shows all icons in the product category
-```
+Progress is saved after every batch, so an interrupted run can simply be rerun. Entries carry `"reviewed": false`; check them in the diff before committing.
 
 ---
 
@@ -424,7 +441,7 @@ Add domain-specific language: `medical`, `dental`, `equipment`, `product`
 - Ensure `dist/` folder contains generated files
 
 ### Search not working
-- Confirm `icon-tags.json` is loaded
+- Confirm `icon-tags.json`, `icon-ai.json` and `search-synonyms.json` load (browser Network tab)
 - Check browser console for errors
 - Verify JSON syntax in `icon-tags.json`
 

@@ -243,7 +243,9 @@ async function loadConfig() {
         
         // *** Load tags & categories from separate file ***
         await loadIconTags();
-        
+        await loadSearchData();
+
+        const urlState = applyUrlState();
         setupFilters();
         
         // Show tab navigation immediately
@@ -267,8 +269,13 @@ async function loadConfig() {
         const pictographTab = document.getElementById('pictograph-tab');
         if (pictographTab) pictographTab.classList.add('active');
         
-        // Initial render for the default tab (pictograph)
-        filterIcons();
+        // Initial render: the default tab, or the tab and filters from a shared link
+        if (urlState.tab !== 'pictograph') {
+            switchTab(urlState.tab, { keepFilters: true, collection: urlState.collection });
+        } else {
+            if (urlState.collection) document.getElementById('collection-filter').value = urlState.collection;
+            runFilters();
+        }
 
         const masterCss = document.getElementById('master-css-code');
         if (masterCss && typeof hljs !== 'undefined') {
@@ -300,37 +307,6 @@ async function loadSprite() {
     document.getElementById('sprite-container').innerHTML = spriteText;
 }
 
-// *** UPDATED: Build category dropdown from icon-tags.json ***
-function setupFilters() {
-    const categories = new Set();
-    
-    // Extract categories from icon-tags.json
-    if (iconTagsData) {
-        Object.values(iconTagsData).forEach(item => {
-            if (item.categories && Array.isArray(item.categories)) {
-                item.categories.forEach(cat => categories.add(cat));
-            }
-        });
-    }
-    
-    const cSel = document.getElementById('category-filter');
-    cSel.innerHTML = '<option value="all">All Categories</option>';
-    
-    // Sort and capitalize categories
-    const sortedCategories = Array.from(categories).sort();
-    sortedCategories.forEach(c => {
-        const option = document.createElement('option');
-        option.value = c;
-        // Capitalize first letter of each word
-        option.textContent = c.split('-').map(word => 
-            word.charAt(0).toUpperCase() + word.slice(1)
-        ).join(' ');
-        cSel.appendChild(option);
-    });
-    
-    document.getElementById('filter-container').style.display = 'flex';
-}
-
 // --- PAGINATION STATE ---
 let PAGE_SIZE = 20;
 let itemsToShow = 20;
@@ -352,80 +328,303 @@ function updatePageSize() {
 }
 
 
-// *** UPDATED: Filter icons by category AND search in tags ***
+// ==========================================================================
+// SEARCH & FILTERS
+// Ranking lives in script/search.js (GEPSearch). This section owns the filter controls,
+// facet counts, URL state and keyboard shortcuts, then hands the result list to renderIcons().
+// ==========================================================================
+const TAB_TYPES = { pictograph: 'pictograph', ui: 'UI', wireblock: 'wireblock', tabler: 'tabler' };
+const BACKGROUND_PREFIX = 'HS_US_EN_Wireblock_non-scaling-stroke-2_';
+const selectedCategories = new Set();
+let searchData = { ai: {}, synonyms: [] };
+let searchIndex = null;
+let searchIndexKey = '';
+
+async function loadSearchData() {
+    const files = (currentConfig && currentConfig.search) || {};
+    const get = async (path) => {
+        try {
+            const r = await fetch(resolveUrl(path) + assetVersion);
+            return r.ok ? await r.json() : null;
+        } catch (e) { return null; }
+    };
+    const [ai, syn] = await Promise.all([files.ai ? get(files.ai) : null, files.synonyms ? get(files.synonyms) : null]);
+    searchData = { ai: (ai && ai.assets) || {}, synonyms: (syn && syn.groups) || [] };
+}
+
+function getSearchIndex() {
+    const items = currentConfig.icons.filter(i => i.type !== 'background');
+    const key = `${items.length}:${Object.keys(iconTagsData || {}).length}`;
+    if (!searchIndex || key !== searchIndexKey) {
+        searchIndex = GEPSearch.createIndex(items, { tags: iconTagsData || {}, ai: searchData.ai, synonyms: searchData.synonyms });
+        searchIndexKey = key;
+    }
+    return searchIndex;
+}
+
+function titleCase(s) {
+    return String(s).split(/[-\s]+/).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+}
+
+function readFilters() {
+    const val = (id, dflt) => { const el = document.getElementById(id); return el ? el.value : dflt; };
+    const checked = (id) => { const el = document.getElementById(id); return !!(el && el.checked && !el.closest('[hidden]')); };
+    const visible = (id) => { const el = document.getElementById(id); return el && !el.hidden; };
+    return {
+        q: val('search-input', '').trim(),
+        sort: val('sort-filter', 'relevance'),
+        collection: visible('facet-collection') ? val('collection-filter', 'all') : 'all',
+        palette: visible('facet-palette') ? val('palette-filter', 'all') : 'all',
+        style: visible('facet-style') ? val('style-filter', 'all') : 'all',
+        shape: visible('facet-shape') ? val('shape-filter', 'all') : 'all',
+        background: checked('background-filter'),
+        untagged: checked('untagged-filter'),
+    };
+}
+
+function shapeOf(item) {
+    const p = String(item.viewBox || '').split(/[\s,]+/).map(Number);
+    if (p.length !== 4 || !p[2] || !p[3]) return 'square';
+    const r = p[2] / p[3];
+    return r > 1.15 ? 'wide' : r < 0.87 ? 'tall' : 'square';
+}
+
+function passesFacets(doc, f) {
+    const item = doc.item;
+    if (f.collection !== 'all' && doc.group !== f.collection) return false;
+    if (f.palette !== 'all' && (item.palette || 'mono') !== f.palette) return false;
+    if (f.style !== 'all' && (/-filled$/.test(item.id) ? 'filled' : 'outline') !== f.style) return false;
+    if (f.shape !== 'all' && shapeOf(item) !== f.shape) return false;
+    if (f.background && !iconIndex.has(BACKGROUND_PREFIX + item.id)) return false;
+    if (f.untagged && doc.tagged) return false;
+    return true;
+}
+
+// Show only the facets that mean something on this tab, and fill the collection list.
+function setupFacetsForTab() {
+    const type = TAB_TYPES[currentTab];
+    const idx = getSearchIndex();
+    const docs = idx.docs.filter(d => d.item.type === type);
+    const groups = new Map();
+    docs.forEach(d => { if (d.group) groups.set(d.group, (groups.get(d.group) || 0) + 1); });
+    const col = document.getElementById('collection-filter');
+    const prev = col.value;
+    col.replaceChildren(new Option('All collections', 'all'));
+    [...groups].sort((a, b) => a[0].localeCompare(b[0])).forEach(([g, n]) => col.add(new Option(`${titleCase(g)} (${n})`, g)));
+    col.value = groups.has(prev) ? prev : 'all';
+    document.getElementById('facet-collection').hidden = groups.size < 2;
+    document.getElementById('facet-palette').hidden = !docs.some(d => d.item.palette === 'multi');
+    document.getElementById('facet-style').hidden = type !== 'tabler';
+    document.getElementById('facet-shape').hidden = type !== 'wireblock';
+    document.getElementById('facet-background').hidden = type !== 'wireblock';
+}
+
+// Kept for compatibility: called once the config and tags are loaded.
+function setupFilters() {
+    setupFacetsForTab();
+    document.getElementById('filter-container').style.display = 'flex';
+}
+
+function renderCategoryChips(idx, hits) {
+    const wrap = document.getElementById('category-chips');
+    const counts = new Map();
+    hits.forEach(h => idx.docs[h.i].categories.forEach(c => counts.set(c, (counts.get(c) || 0) + 1)));
+    selectedCategories.forEach(c => { if (!counts.has(c)) counts.set(c, 0); });
+    const list = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    wrap.replaceChildren(...list.map(([c, n]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip';
+        b.setAttribute('aria-pressed', String(selectedCategories.has(c)));
+        b.dataset.category = c;
+        b.append(titleCase(c), ' ');
+        const count = document.createElement('span');
+        count.className = 'chip-count';
+        count.textContent = n;
+        b.append(count);
+        b.addEventListener('click', () => {
+            selectedCategories.has(c) ? selectedCategories.delete(c) : selectedCategories.add(c);
+            runFilters();
+            document.querySelector(`#category-chips [data-category="${CSS.escape(c)}"]`)?.focus();
+        });
+        return b;
+    }));
+    document.getElementById('category-chips-wrap').hidden = list.length === 0;
+}
+
+function renderFeedback(res, f, shown) {
+    const fb = document.getElementById('search-feedback');
+    fb.replaceChildren();
+    const say = (...parts) => { const p = document.createElement('span'); p.append(...parts); fb.append(p); };
+    if (res.suggestion) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'link-button';
+        b.textContent = res.suggestion;
+        b.addEventListener('click', () => { document.getElementById('search-input').value = res.suggestion; runFilters(); });
+        say('Did you mean ', b, '?');
+    }
+    if (res.mode === 'any' && shown) say('Nothing matches every word, so these match some of them.');
+    if (res.fuzzy && res.fuzzy.length && shown) say(`Including close spellings of “${res.fuzzy.join('”, “')}”.`);
+}
+
+function renderRelated(idx, hits, res) {
+    const box = document.getElementById('related-tags');
+    const tags = res.mode === 'browse' ? [] : GEPSearch.relatedTags(idx, hits, res.terms);
+    box.hidden = tags.length === 0;
+    if (!tags.length) { box.replaceChildren(); return; }
+    const label = document.createElement('span');
+    label.className = 'related-label';
+    label.textContent = 'Refine:';
+    box.replaceChildren(label, ...tags.map(t => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip chip-quiet';
+        b.textContent = `+ ${t}`;
+        b.addEventListener('click', () => {
+            const input = document.getElementById('search-input');
+            input.value = `${input.value.trim()} ${/\s/.test(t) ? `"${t}"` : t}`.trim();
+            runFilters();
+        });
+        return b;
+    }));
+}
+
+function updateTabCounts(idx, q, f) {
+    // One search across every set, then count per type (cheaper than one search per tab).
+    const perType = {};
+    if (q) GEPSearch.search(idx, q, null).hits.forEach(h => { const t = idx.docs[h.i].item.type; perType[t] = (perType[t] || 0) + 1; });
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        const tab = (btn.getAttribute('onclick') || '').match(/'(\w+)'/)?.[1];
+        let span = btn.querySelector('.tab-count');
+        if (!span) { span = document.createElement('span'); span.className = 'tab-count'; btn.append(span); }
+        span.textContent = '';
+        if (!q || !tab) return;
+        const type = TAB_TYPES[tab];
+        if (!idx.docs.some(d => d.item.type === type)) return; // set not loaded yet
+        const n = perType[type] || 0;
+        span.textContent = n.toLocaleString();
+        span.setAttribute('aria-label', `${n} matches`);
+    });
+}
+
+function syncUrl(f) {
+    const p = new URLSearchParams();
+    if (currentTab !== 'pictograph') p.set('tab', currentTab);
+    if (f.q) p.set('q', f.q);
+    if (selectedCategories.size) p.set('cat', [...selectedCategories].join(','));
+    if (f.collection !== 'all') p.set('collection', f.collection);
+    if (f.palette !== 'all') p.set('color', f.palette);
+    if (f.style !== 'all') p.set('style', f.style);
+    if (f.shape !== 'all') p.set('shape', f.shape);
+    if (f.background) p.set('background', '1');
+    if (f.untagged) p.set('untagged', '1');
+    if (f.sort !== 'relevance') p.set('sort', f.sort);
+    const qs = p.toString();
+    const url = `${location.pathname}${qs ? '?' + qs : ''}${location.hash}`;
+    if (url !== `${location.pathname}${location.search}${location.hash}`) history.replaceState(null, '', url);
+}
+
+// Restores filters from the address bar (shareable links). Returns the tab to open.
+function applyUrlState() {
+    const p = new URLSearchParams(location.search);
+    const set = (id, v) => { const el = document.getElementById(id); if (el && v != null) el.value = v; };
+    set('search-input', p.get('q'));
+    set('sort-filter', p.get('sort'));
+    set('palette-filter', p.get('color'));
+    set('style-filter', p.get('style'));
+    set('shape-filter', p.get('shape'));
+    if (p.get('background')) document.getElementById('background-filter').checked = true;
+    if (p.get('untagged')) document.getElementById('untagged-filter').checked = true;
+    (p.get('cat') || '').split(',').filter(Boolean).forEach(c => selectedCategories.add(c));
+    const tab = p.get('tab');
+    return { tab: TAB_TYPES[tab] ? tab : 'pictograph', collection: p.get('collection') };
+}
+
+function filtersActive(f) {
+    return !!(f.q || selectedCategories.size || f.collection !== 'all' || f.palette !== 'all' || f.style !== 'all' ||
+        f.shape !== 'all' || f.background || f.untagged || f.sort !== 'relevance');
+}
+
 function filterIcons() {
     clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => {
-        const q = document.getElementById('search-input').value.toLowerCase();
-        const c = document.getElementById('category-filter').value;
-        
-        filteredIconsGlobal = currentConfig.icons.filter(i => {
-            // Filter by current tab type
-            if (currentTab === 'ui' && i.type !== 'UI') return false;
-            if (currentTab === 'pictograph' && i.type !== 'pictograph') return false;
-            if (currentTab === 'wireblock' && i.type !== 'wireblock') return false;
-            if (currentTab === 'tabler' && i.type !== 'tabler') return false;
-            
-            // *** UPDATED: Category filter from icon-tags.json ***
-            if (c !== 'all' && iconTagsData && iconTagsData[i.id]) {
-                const iconCategories = iconTagsData[i.id].categories || [];
-                if (!iconCategories.includes(c)) return false;
-            } else if (c !== 'all' && (!iconTagsData || !iconTagsData[i.id])) {
-                // If category is selected but icon has no tags data, exclude it
-                return false;
-            }
-            
-            // Search in name
-            const matchesName = i.id.toLowerCase().includes(q);
-            
-            // *** UPDATED: Search in tags AND categories from icon-tags.json ***
-            let matchesTags = false;
-            let matchesCategories = false;
-            
-            if (iconTagsData && iconTagsData[i.id]) {
-                // Search in tags
-                const tags = iconTagsData[i.id].tags || [];
-                matchesTags = tags.some(tag => 
-                    tag.toLowerCase().includes(q)
-                );
-                
-                // Search in categories
-                const categories = iconTagsData[i.id].categories || [];
-                matchesCategories = categories.some(cat => 
-                    cat.toLowerCase().includes(q)
-                );
-            }
-            
-            return matchesName || matchesTags || matchesCategories;
-        });
-
-        const noResults = document.getElementById('no-results');
-        const currentGrid = document.getElementById(`${currentTab}-grid`);
-        if (typeof window.onLibraryFiltered === 'function') window.onLibraryFiltered(currentTab, filteredIconsGlobal.length, q, c);
-
-        if (filteredIconsGlobal.length === 0) {
-            noResults.style.display = 'block';
-            if (currentGrid) currentGrid.style.display = 'none';
-            
-            const tabContent = currentGrid?.parentElement;
-            const loadMoreBtn = tabContent?.querySelector('.load-more-btn');
-            if (loadMoreBtn) loadMoreBtn.style.display = 'none';
-        } else {
-            noResults.style.display = 'none';
-            if (currentGrid) {
-                currentGrid.style.display = 'grid';
-            }
-            itemsToShow = PAGE_SIZE;
-            renderIcons(true);
-        }
-    }, 250);
+    debounceTimer = setTimeout(runFilters, 180);
 }
+
+function runFilters() {
+    clearTimeout(debounceTimer);
+    if (!currentConfig || typeof GEPSearch === 'undefined') return;
+    const idx = getSearchIndex();
+    const type = TAB_TYPES[currentTab];
+    const f = readFilters();
+
+    const allowed = new Uint8Array(idx.docs.length);
+    idx.docs.forEach((d, i) => { allowed[i] = d.item.type === type && passesFacets(d, f) ? 1 : 0; });
+    const res = GEPSearch.search(idx, f.q, allowed);
+    renderCategoryChips(idx, res.hits);
+
+    let hits = res.hits;
+    if (selectedCategories.size) hits = hits.filter(h => idx.docs[h.i].categories.some(c => selectedCategories.has(c)));
+    const byName = (a, b) => idx.docs[a.i].name.localeCompare(idx.docs[b.i].name, undefined, { numeric: true });
+    if (f.sort === 'az') hits = [...hits].sort(byName);
+    else if (f.sort === 'za') hits = [...hits].sort((a, b) => byName(b, a));
+    else if (f.sort === 'collection') hits = [...hits].sort((a, b) => idx.docs[a.i].group.localeCompare(idx.docs[b.i].group) || byName(a, b));
+    filteredIconsGlobal = hits.map(h => idx.docs[h.i].item);
+
+    renderFeedback(res, f, hits.length);
+    renderRelated(idx, hits, res);
+    updateTabCounts(idx, f.q, f);
+    const active = filtersActive(f);
+    document.getElementById('clear-filters').hidden = !active;
+    syncUrl(f);
+
+    const noResults = document.getElementById('no-results');
+    const currentGrid = document.getElementById(`${currentTab}-grid`);
+    if (typeof window.onLibraryFiltered === 'function') window.onLibraryFiltered(currentTab, filteredIconsGlobal.length, f.q, active ? 'filtered' : 'all');
+
+    if (filteredIconsGlobal.length === 0) {
+        noResults.style.display = 'block';
+        if (currentGrid) currentGrid.style.display = 'none';
+        const loadMoreBtn = currentGrid?.parentElement?.querySelector('.load-more-btn');
+        if (loadMoreBtn) loadMoreBtn.style.display = 'none';
+    } else {
+        noResults.style.display = 'none';
+        if (currentGrid) currentGrid.style.display = 'grid';
+        itemsToShow = PAGE_SIZE;
+        renderIcons(true);
+    }
+}
+
 // Helper to clear everything
 function resetFilters() {
     document.getElementById('search-input').value = '';
-    document.getElementById('category-filter').value = 'all';
-    filterIcons();
+    ['sort-filter', 'collection-filter', 'palette-filter', 'style-filter', 'shape-filter'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.selectedIndex = 0;
+    });
+    ['background-filter', 'untagged-filter'].forEach(id => { const el = document.getElementById(id); if (el) el.checked = false; });
+    selectedCategories.clear();
+    runFilters();
 }
+
+// Keyboard: "/" jumps to search from anywhere; Escape clears the search box.
+document.addEventListener('keydown', (e) => {
+    const t = e.target;
+    const typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey &&
+        ![...document.querySelectorAll('.modal')].some(m => m.style.display === 'flex')) {
+        const input = document.getElementById('search-input');
+        if (input && input.offsetParent !== null) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+        }
+    } else if (e.key === 'Escape' && t && t.id === 'search-input' && t.value) {
+        e.preventDefault();
+        t.value = '';
+        runFilters();
+    }
+});
 
 function handleLoadMore() {
     // Get current grid container
@@ -796,49 +995,51 @@ function loadActualContent(card, item) {
             <div class="preview-area" id="preview-${safeId}" style="color: #0072BC;">
                 <svg><use href="${renderSpriteUrl(item)}#${item.id}"></use></svg>
             </div>
-            
-            ${createColorPicker(safeId, 'icon', 'hs-blue', 'updateIcon')}
-            
-            ${item.type === 'pictograph' ? `
-            <div style="margin-top: 10px;">
-                <label style="display: flex; align-items: center; cursor: pointer; font-size: 13px; color: #002F6E;">
-                    <input type="checkbox" id="border-${safeId}" onchange="updateIconBorder('${safeId}')" 
-                           style="margin-right: 8px; width: 18px; height: 18px; cursor: pointer;">
-                    <span style="font-weight: 600;">Add border</span>
-                </label>
-            </div>
-            ` : ''}
-            
-            ${isWireblock ? `
-            <button class="download-btn" style="background: #008996; width: 100%; margin-top: 10px;" onclick="openBackgroundGenerator('${item.id}')">
-                Generate Background
-            </button>
-            ` : ''}
 
-            <div class="button-group" style="display: flex; gap: 4px; margin-top: 10px;">
-                <button class="download-btn" onclick="downloadSVG('${item.id}', '${safeId}')">SVG</button>
-                
-                <div class="png-download-container" style="display: flex; flex: 1;">
-                    <select id="size-${safeId}" style="border-radius: 4px 0 0 4px; border-right: none; padding: 4px; flex: 1;">
-                        <option value="1024">1024</option>
-                        <option value="512" selected>512</option>
-                        <option value="256">256</option>
-                        <option value="128">128</option>
-                        <option value="64">64</option>
-                    </select>
-                    <button class="download-btn" 
-                            style="background:#474F50; border-radius: 0 4px 4px 0; padding: 4px 8px; flex: 1;" 
-                            onclick="downloadPNG('${item.id}', '${safeId}')">
-                        PNG
+            <div class="card-controls">
+                <div class="card-row">
+                    ${createColorPicker(safeId, 'icon', 'hs-blue', 'updateIcon')}
+                    ${item.type === 'pictograph' ? `
+                    <label class="switch" title="Adds the hs-pictograph-border class">
+                        <input type="checkbox" role="switch" id="border-${safeId}" onchange="updateIconBorder('${safeId}')">
+                        <span class="switch-track" aria-hidden="true"></span>
+                        <span class="switch-label">Border</span>
+                    </label>` : ''}
+                </div>
+
+                ${isWireblock ? `
+                <button type="button" class="card-btn card-btn-teal" onclick="openBackgroundGenerator('${item.id}')">
+                    ${ICON_SPARKLE}<span>Generate background</span>
+                </button>` : ''}
+
+                <div class="download-row" role="group" aria-label="Download ${item.id}">
+                    <button type="button" class="card-btn card-btn-primary" onclick="downloadSVG('${item.id}', '${safeId}', this)">
+                        ${ICON_DOWNLOAD}<span class="btn-text">SVG</span>
                     </button>
+                    <div class="png-group">
+                        <select id="size-${safeId}" class="png-size" aria-label="PNG size">
+                            <option value="1024">1024 px</option>
+                            <option value="512" selected>512 px</option>
+                            <option value="256">256 px</option>
+                            <option value="128">128 px</option>
+                            <option value="64">64 px</option>
+                        </select>
+                        <button type="button" class="card-btn card-btn-dark" onclick="downloadPNG('${item.id}', '${safeId}', this)">
+                            ${ICON_DOWNLOAD}<span class="btn-text">PNG</span>
+                        </button>
+                    </div>
                 </div>
             </div>
 
             <div class="code-block">
-                <button class="copy-btn" onclick="copyToClipboard('code-${safeId}', this)">
-                    <svg class="checkmark-svg" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                    <span class="btn-text">Copy</span>
-                </button>
+                <div class="code-head">
+                    <span class="code-lang">HTML</span>
+                    <button type="button" class="copy-btn" onclick="copyToClipboard('code-${safeId}', this)">
+                        ${ICON_COPY}
+                        <svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span class="btn-text" aria-live="polite">Copy</span>
+                    </button>
+                </div>
                 <code id="code-${safeId}"></code>
             </div>
         `;
@@ -851,20 +1052,25 @@ function loadActualContent(card, item) {
     }
 }
 
+// Small inline icons for card buttons (stroked with currentColor by CSS).
+const ICON_DOWNLOAD = '<svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>';
+const ICON_COPY = '<svg class="btn-icon copy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+const ICON_SPARKLE = '<svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>';
+
+// ---------------------------------------------------------------- color picker
+// The swatch grid is built the first time a picker opens. Building it for every card up front
+// cost thousands of hidden elements once "Show all" was on.
 function createColorPicker(safeId, type, defaultColor = 'hs-blue', onChangeCallback) {
     const pickerId = `color-picker-${type}-${safeId}`;
     const defaultColorData = findColorData(defaultColor);
-    
     return `
-        <div class="color-picker-container">
-            <button type="button" class="color-picker-button" onclick="toggleColorPicker('${pickerId}')">
+        <div class="color-picker-container" data-safe-id="${safeId}" data-type="${type}" data-callback="${onChangeCallback}" data-selected="${defaultColor}">
+            <button type="button" class="color-picker-button" aria-haspopup="true" aria-expanded="false" aria-controls="${pickerId}" onclick="toggleColorPicker('${pickerId}')">
                 <span class="color-swatch" style="background-color: ${defaultColorData.hex};"></span>
-                <span>${formatColorLabel(defaultColor)}</span>
-                <span style="margin-left: auto;">&#9660;</span>
+                <span class="color-picker-label">${formatColorLabel(defaultColor)}</span>
+                <svg class="color-picker-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
             </button>
-            <div id="${pickerId}" class="color-dropdown">
-                ${buildColorGrid(safeId, type, defaultColor, onChangeCallback)}
-            </div>
+            <div id="${pickerId}" class="color-dropdown" role="group" aria-label="Choose a brand color"></div>
         </div>
     `;
 }
@@ -878,68 +1084,69 @@ function findColorData(colorClass) {
     return { class: 'hs-blue', hex: '#0072BC', group: 'Primary Blues' };
 }
 
-function buildColorGrid(safeId, type, selectedColor, onChangeCallback) {
+function buildColorGrid(selectedColor) {
     let html = '';
     for (const [group, colors] of Object.entries(currentConfig.colors)) {
-        html += `<div class="color-group">`;
-        html += `<div class="color-group-title">${group}</div>`;
-        html += `<div class="color-grid">`;
-        
+        html += `<div class="color-group"><div class="color-group-title">${group}</div><div class="color-grid">`;
         for (const [cls, hex] of Object.entries(colors)) {
-            const label = formatColorLabel(cls);
-            const isSelected = cls === selectedColor ? 'selected' : '';
+            const selected = cls === selectedColor;
             html += `
-                <div class="color-option ${isSelected}" 
-                     onclick="selectColor('${safeId}', '${type}', '${cls}', '${hex}', '${onChangeCallback}')">
-                    <div class="color-option-swatch" style="background-color: ${hex};"></div>
-                    <div class="color-option-label">${label}</div>
-                </div>
-            `;
+                <button type="button" class="color-option${selected ? ' selected' : ''}" aria-pressed="${selected}" data-cls="${cls}" data-hex="${hex}">
+                    <span class="color-option-swatch" style="background-color: ${hex};"></span>
+                    <span class="color-option-label">${formatColorLabel(cls)}</span>
+                </button>`;
         }
-        
         html += `</div></div>`;
     }
     return html;
 }
 
-function toggleColorPicker(pickerId) {
-    // Close all other pickers
-    document.querySelectorAll('.color-dropdown').forEach(dropdown => {
-        if (dropdown.id !== pickerId) {
-            dropdown.classList.remove('open');
-        }
+function closeColorPickers(exceptId) {
+    document.querySelectorAll('.color-dropdown.open').forEach(dropdown => {
+        if (dropdown.id === exceptId) return;
+        dropdown.classList.remove('open', 'drop-up');
+        dropdown.previousElementSibling?.setAttribute('aria-expanded', 'false');
     });
-    
-    const picker = document.getElementById(pickerId);
-    picker.classList.toggle('open');
 }
 
-function selectColor(safeId, type, colorClass, hex, callbackName) {
-    const pickerId = `color-picker-${type}-${safeId}`;
+function toggleColorPicker(pickerId) {
+    closeColorPickers(pickerId);
     const picker = document.getElementById(pickerId);
+    const wrap = picker.parentElement;
+    if (!picker.childElementCount) picker.innerHTML = buildColorGrid(wrap.dataset.selected);
+    picker.classList.remove('drop-up');
+    const open = picker.classList.toggle('open');
+    picker.previousElementSibling.setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    // Open upward when there isn't room below (cards near the bottom of the window).
+    const below = window.innerHeight - wrap.getBoundingClientRect().bottom;
+    if (below < picker.offsetHeight + 8 && wrap.getBoundingClientRect().top > picker.offsetHeight + 8) picker.classList.add('drop-up');
+    (picker.querySelector('.color-option.selected') || picker.querySelector('.color-option'))?.focus({ preventScroll: true });
+}
+
+function selectColor(safeId, type, colorClass, hex, callbackName, option) {
+    const picker = document.getElementById(`color-picker-${type}-${safeId}`);
+    const wrap = picker.parentElement;
     const button = picker.previousElementSibling;
     const card = document.getElementById(`card-${safeId}`);
-    
-    // Update button display
-    const swatch = button.querySelector('.color-swatch');
-    const label = button.querySelector('span:nth-child(2)');
-    swatch.style.backgroundColor = hex;
-    label.textContent = formatColorLabel(colorClass);
-    
-    // Update selected state in grid
-    picker.querySelectorAll('.color-option').forEach(opt => opt.classList.remove('selected'));
-    event.target.closest('.color-option').classList.add('selected');
-    
-    // Close picker
-    picker.classList.remove('open');
-    
+
+    button.querySelector('.color-swatch').style.backgroundColor = hex;
+    button.querySelector('.color-picker-label').textContent = formatColorLabel(colorClass);
+    wrap.dataset.selected = colorClass;
+    picker.querySelectorAll('.color-option').forEach(opt => {
+        const on = opt.dataset.cls === colorClass;
+        opt.classList.toggle('selected', on);
+        opt.setAttribute('aria-pressed', String(on));
+    });
+    closeColorPickers();
+    button.focus({ preventScroll: true });
+
     // Store current color in card dataset for downloads
     if (type === 'icon' || type === 'wireblock') {
         card.dataset.currentColor = colorClass;
         card.dataset.currentHex = hex;
     }
-    
-    // Execute callback
+
     if (callbackName === 'updateMask') {
         updateMask(card.dataset.id, colorClass, hex, card.dataset.path);
     } else if (callbackName === 'updateMaskBackground') {
@@ -949,13 +1156,37 @@ function selectColor(safeId, type, colorClass, hex, callbackName) {
     }
 }
 
-// Close pickers when clicking outside
+// One set of listeners for every picker: choose, close on outside click, keyboard.
 document.addEventListener('click', (e) => {
-    if (!e.target.closest('.color-picker-container')) {
-        document.querySelectorAll('.color-dropdown').forEach(dropdown => {
-            dropdown.classList.remove('open');
-        });
+    const option = e.target.closest('.color-option');
+    if (option) {
+        const wrap = option.closest('.color-picker-container');
+        selectColor(wrap.dataset.safeId, wrap.dataset.type, option.dataset.cls, option.dataset.hex, wrap.dataset.callback, option);
+        return;
     }
+    if (!e.target.closest('.color-picker-container')) closeColorPickers();
+});
+
+document.addEventListener('keydown', (e) => {
+    const open = document.querySelector('.color-dropdown.open');
+    if (!open) return;
+    if (e.key === 'Escape') {
+        closeColorPickers();
+        open.previousElementSibling.focus({ preventScroll: true });
+        e.stopImmediatePropagation();
+        return;
+    }
+    const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -3, ArrowDown: 3 }[e.key];
+    if (step === undefined || !open.contains(document.activeElement)) return;
+    const options = [...open.querySelectorAll('.color-option')];
+    const i = options.indexOf(document.activeElement);
+    const next = options[Math.min(options.length - 1, Math.max(0, i + step))];
+    if (next) { next.focus(); e.preventDefault(); }
+}, true);
+
+document.addEventListener('focusout', (e) => {
+    const wrap = e.target.closest && e.target.closest('.color-picker-container');
+    if (wrap && !wrap.contains(e.relatedTarget) && e.relatedTarget) closeColorPickers();
 });
 
 function updateMaskBackground(safeId, colorValue) {
@@ -1453,7 +1684,7 @@ function updateMaskOpacityFromInput(safeId) {
 }
 
 // Tab switching function
-function switchTab(tab) {
+function switchTab(tab, opts = {}) {
     // Don't do anything if already on this tab
     if (currentTab === tab) return false;
     
@@ -1477,10 +1708,21 @@ function switchTab(tab) {
     });
     document.getElementById(`${tab}-tab`).classList.add('active');
     
-    // Reset pagination and filters
+    // Reset pagination. The search text carries across tabs; facets are tab-specific, so they reset.
     itemsToShow = PAGE_SIZE;
-    document.getElementById('search-input').value = '';
-    document.getElementById('category-filter').value = 'all';
+    if (!opts.keepFilters) {
+        selectedCategories.clear();
+        ['collection-filter', 'palette-filter', 'style-filter', 'shape-filter'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.selectedIndex = 0;
+        });
+        document.getElementById('background-filter').checked = false;
+    }
+    const refresh = () => {
+        setupFacetsForTab();
+        if (opts.collection) document.getElementById('collection-filter').value = opts.collection;
+        runFilters();
+    };
     
     // Filter and render for the new tab (extra libraries load on first use)
     if ((currentConfig.libraries || []).some(l => l.type === tab)) {
@@ -1488,12 +1730,12 @@ function switchTab(tab) {
         if (grid && !loadedLibraries[tab]) grid.setAttribute('aria-busy', 'true');
         loadLibrary(tab).then(() => {
             if (grid) grid.removeAttribute('aria-busy');
-            if (currentTab === tab) filterIcons();
+            if (currentTab === tab) refresh();
         }).catch(e => {
             if (grid) grid.textContent = `Couldn't load this icon set (${e.message}).`;
         });
     } else {
-        filterIcons();
+        refresh();
     }
     
     return false;
@@ -1547,18 +1789,25 @@ function fallbackCopy(text, btn) {
 
 // Helper to handle the button UI change
 function handleCopySuccess(btn) {
-    const oldText = btn.innerText;
-    btn.innerText = "Copied!";
-    btn.classList.add('copied');
-    
-    setTimeout(() => {
-        btn.innerText = oldText;
-        btn.classList.remove('copied');
+    flashButton(btn, 'Copied', 'copied');
+}
+
+// Brief confirmation on a button ("Copied", "Saved"), keeping its icons and size.
+function flashButton(btn, text, cls = 'done') {
+    if (!btn) return;
+    const label = btn.querySelector('.btn-text');
+    if (!btn.dataset.label) btn.dataset.label = (label || btn).textContent.trim();
+    (label || btn).textContent = text;
+    btn.classList.add(cls);
+    clearTimeout(btn._flashTimer);
+    btn._flashTimer = setTimeout(() => {
+        (label || btn).textContent = btn.dataset.label;
+        btn.classList.remove(cls);
     }, 1500);
 }
 
 // UPDATED downloadSVG function - includes border if checkbox is checked
-async function downloadSVG(iconId, safeId) {
+async function downloadSVG(iconId, safeId, btn) {
     const spriteText = await getSpriteText(iconIndex.get(iconId));
     if (!spriteText) return;
     
@@ -1600,7 +1849,8 @@ ${borderElement}${content}
     const borderSuffix = hasBorder ? '_with-border' : '';
     a.download = `${iconId}_${colorClass}${borderSuffix}.svg`;
     a.click();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    flashButton(btn, 'Saved');
 }
 
 
@@ -1619,7 +1869,7 @@ function downloadMaskSVG(id, path) {
 }
 
 // UPDATED downloadPNG function - includes border if checkbox is checked
-async function downloadPNG(iconId, safeId) {
+async function downloadPNG(iconId, safeId, btn) {
     const spriteText = await getSpriteText(iconIndex.get(iconId));
     // Get color from card dataset
     const card = document.getElementById(`card-${safeId}`);
@@ -1665,15 +1915,24 @@ async function downloadPNG(iconId, safeId) {
     const ctx = canvas.getContext('2d');
     const img = new Image();
 
+    if (btn) btn.setAttribute('aria-busy', 'true');
     img.onload = function() {
         ctx.clearRect(0, 0, size, size);
         ctx.drawImage(img, 0, 0, size, size);
-        const a = document.createElement("a");
-        a.href = canvas.toDataURL("image/png");
-        const borderSuffix = hasBorder ? '_with-border' : '';
-        a.download = `${iconId}_${size}px_${colorClass}${borderSuffix}.png`;
-        a.click();
+        // toBlob is async and avoids a large base64 string for 1024 px images.
+        canvas.toBlob((blob) => {
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            const borderSuffix = hasBorder ? '_with-border' : '';
+            a.download = `${iconId}_${size}px_${colorClass}${borderSuffix}.png`;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            if (btn) btn.removeAttribute('aria-busy');
+            flashButton(btn, 'Saved');
+        }, 'image/png');
     };
+    img.onerror = () => { if (btn) btn.removeAttribute('aria-busy'); };
     img.src = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svgHeader)));
 }
 
@@ -1687,7 +1946,7 @@ window.addEventListener("scroll", () => {
     } else {
         backToTopButton.classList.remove("show");
     }
-});
+}, { passive: true });
 
 backToTopButton.addEventListener("click", () => {
     window.scrollTo(0, 0);

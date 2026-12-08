@@ -1027,4873 +1027,5685 @@
       "id": "Ambulatory-Surgery-Center",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_110",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_220",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_24-7",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Account-Transfer",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Administration",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Affordable-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Affordable",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Ambulatory-Surgery-Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Approval",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Awareness",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Backorders-Cancel-Release",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Barcode",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Boxes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Business-Strategy",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Business",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Care-Admired",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_CDT-Coding-Support",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Climate-Adaption",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Climate-Change",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Clinicians-Choice-Dual-Force",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Code-Of-Ethics-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Code-of-Ethics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Collaboration",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Community-Health-Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Community",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Compliance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Controlled-Substance-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Controlled-Substance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Conversions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Corporate-2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Corporate",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Cost-Dollar",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Cost-Euro-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Cost-Euro",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Cost-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Cost-US",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Countries",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Credit-Card-Payments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Credit-Finance-Euro",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Credit-Finance-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Credit-Rebill",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Credits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Custom-Quote",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Customer-Loyalty",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Customer-Service",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Customers-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Customers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-Budget-Management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-My-Lists-and-Favourites",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-My-Organisation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-My-Reports",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-Order-from-History",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-Settings-and-Preferences",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-Statements-and-Payments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Dashboard-User-Guide",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Data",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Date-and-Time",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Date-Time",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Design-Studio",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Direct-Debit-EU",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Direct-Debit-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Direct-Debit-US",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Disaster-Preparedness",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Distribution-2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Distribution-Capabilities",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Distribution-Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Distribution-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Distribution",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Doctors-Office",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Ecommerce",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Economical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Education-Compliance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Education",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Email",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Emergency-Medical-Services-EMS",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Engagement-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Engagement",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Environment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Equipment-Financing-EU",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Equipment-Financing-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Evaluate-Opportunities",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Fee-Analysis",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Field-Sales-Consultant-FSC",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Field-Sales-Consultant",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Finance-Packages-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Financial",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Flex-Program",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Flyers-Catalogs",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Form",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Forms",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_FSC-Personal-Orders",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Fulfillment-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Fulfillment-v3",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Fulfillment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Gains-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Gems",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Geopolitical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Global-Logistics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Global-Supplier",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Global",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Goal-Target",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Governance-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Governance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Growth-Expansion",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Hands-on-Experience",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Handshake-Partner",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Home-Health_care",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_HSPAs",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Identify",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Implementations",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Inconvenient",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Informal-RFP-Contracts",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Installation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Integrated-Delivery-System-IDS",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Inventory-Management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Leadership-Featured",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Local-Events",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Lost-Damaged-Package",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Marketplace",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Merch-Setup-Orders",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Natural-Disasters-72",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Negotiation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_New-Account-Setup",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Occupational-and-Employee-Health",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Office-Design",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Online-Demos",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Order-Tracking",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Partnership-Alliances",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Phone",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Physician-Office-Laboratory-POL",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Physician-Office",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Play",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Acquisition-Development",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Green",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Management-Software",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Pink",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Sales-and-Valuations-EU",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Sales-and-Valuations-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Practice-Start-up-Financing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Presentation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Presenter",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Price-Check",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Print",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Prioritize",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Private-Brand",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Category-Management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Dental-Medical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Dental",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Medical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Offerings",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Product-Search",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Products-Shipped",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Progress-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Progress",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Projects",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Property-Design",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Proposal-Summary",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Providers-and-Specialties",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Quality-Management-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Quality-Management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Rebates",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Recommend",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Recruitment-2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Recruitment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Repair-Services",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Repair",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Requests",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Resource-Sustainability",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Resources",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Retail-Health",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Returns",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Sales-Tools",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Sales-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Sales",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Savings",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Selfie-Cookie",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Selfie",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Shareholder-Stakeholder",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Shipping",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Site-Administration",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Site-Administrator",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Social-Media",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Solutions-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Speaker",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Sports-Medicine",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Strategic-Planning-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Strategy-Gameplan",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Success-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Success",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_SunSchein",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Suppliers-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Suppliers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Support",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Talent-Acquisition",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Talent",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Team-Schein-Member",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Team-Schein-Members",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Team",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Teamwork",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Technical-Services",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Technology-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Technology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Telesales-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_TeleSales",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Temperature-Control-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Temperature-Control",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Thumbs-Down",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Thumbs-Up",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Traceability",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Training",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Trends",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Trust",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Unlock-Savings",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Urgent-Care-Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Video",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Warehouse",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Warranty",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Website",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Whats-New",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Wipe-Clean",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Worldwide-Business-Standards",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Years-in-Business-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Years-in-Business-v3",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business_Years-in-Business",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Admired-Honor",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Assets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Brand-Guidelines",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Fortune-500",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Team-Schein-Member",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Templates",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Training",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate_Web-Price-Specials",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Battery",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Circularity-in-Operations",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Climate-Impact-mitigation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Code-of-Ethics-For-Financial-Officers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Employee-Recruitment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Environmental-Footprint",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Fluorecent-Bulb",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Healthcare-Accessability",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Medical-Institution",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Recycle",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Supplier-Code-of-Conduct",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Supply-Chain-Action",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Waste-management-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "CSR_Waste-management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_3D-Imaging",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_3D-Printing-PP",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Aligners-2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Aligners",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Articulators",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Billing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Bite-Corrector",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Bonding-Agents",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Brackets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Bur-Blocks",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Burs-Carbide",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Burs-Diamond",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Burs-Steel",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Dentist",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Discs-Diamond",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Disposables",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Education-Patient",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Elastomerics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Emergency-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Endodontic",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Equipment-Technology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Finishing-Polishing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Handpieces",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Lab-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Medical-Diagnostics-Emergency",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Milling",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Office-Management-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Oral-Hygiene",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Patient-Monitoring",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Patient-Team-Education",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Porcelain",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Post-Production",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Practice-Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Real-Estate",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Rotary-Kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Sterilizer",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Stool",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Surgical-Implants",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Sustainable-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Tooth-Paste",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Wax",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_Wipes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Dental_X-Ray-Pano",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "multi"
     },
     {
       "id": "HS-Cares_Access-to-Care",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Advancing-Health-Equity",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Corporate-Citizenship",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Empowering-Health-Care-Professionals",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Empowering-Team-Schein",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Environmental-Sustainability",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Environmental",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Ethical-Governance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Governance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Promoting-Holistic-Health-Care",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Supply-Chain-Resilience-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "HS-Cares_Supply-Chain-Resilience",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Leadership_Builds-Collaborative-Connections",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Leadership_Communicates-Effectively",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Leadership_Prioritizes-Development",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Leadership_Thinks-Creatively-and-Strategically",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Brand-Excellence",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Campaign",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Design-and-Production-Excellence",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Digital-Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Marketing-Automation-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Marketing-Automation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Multimedia-Excellence",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Omnichannel",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Operational-Excellence",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Print-Marketing-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Print-Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Social-Media-Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Strategic-Excellence",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Marketing_Trade-Shows",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Aesthetics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Analyzer",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Athletics-Schools",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Bandage-Tape",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Bowel-Gastric-Management",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Cardiology-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Care-Settings",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Carts",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Casting-Splinting-Surgical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Chairs",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Chemical-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Clinical-Analyzers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Cold-Storage",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Custom-Procedure-kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Cytology-History",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Diagnostic-Procedure-Kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Diagnostic-Tools",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Disposables-Exam-Room",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Electrodes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_ENT",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Exam-Room-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Freestanding-Emergency-Centers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Garments-Apparel",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Gloves",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Gynecology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Home-Health",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Hypodermics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Instruments-Medical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_IV-Irrigation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Lab-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Lab-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "multi"
     },
     {
       "id": "Medical_Lighting",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_LIS",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Med-Diagnostic-Emergency",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Med-Surg-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Medical-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Microbiology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Microscopic",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Minor-Procedure-kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "multi"
     },
     {
       "id": "Medical_OR-Basics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_OR-Procedure-Kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Orthopedics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Orthotics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Pandemic-Preparedness",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Pharma-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Physical-Therapy",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Practice-Marketing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Proficiency-Testing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Respiratory",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Screen",
       "viewBox": "0 0 111 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Specialties",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Stat-Kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Surgical-Gloves",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Surgical-Instruments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Tables-Stools",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Tables",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Telehealth",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Test-Kits",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Ultrasound",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Urology-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "multi"
     },
     {
       "id": "Medical_Wound-Care-Closure",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Medical_Wound-Closure",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Absorbent_Points",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Acclean",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Acrylics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_AED",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Air-Abrasion-Units",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Air-Motor",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Alginate",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Alloys",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Amalgamators",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Anaesthetics-and-Needles",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Anesthetics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Apparel-Uniform-Clothing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Articulating",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Articulators",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Autoclaves-and-Accessories",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Bandage-Tape",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Basic-Printers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Biohazard-Specimen-Bags",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Biohorizons",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Bite-Registration-Material",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Blood-Collection",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Blood-Tubing-Sets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_BPM",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Bur-Blocks",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Burs-Diamond",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Cabinetry",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_CADCAM",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Canal-Prep-Solution",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Capital-Equipment",
       "viewBox": "0 0 111 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Ceiling-Mounted-Lighting",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Cements-and-Liners",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Centrifuges",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Characterization",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Cleaners-Washers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Clinicians-Choice",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Composites-Restoratives",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Containers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Controlled-Substance",
       "viewBox": "0 0 111 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Core-Material",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Crown-Bridge",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Curing-Lights-2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Curing-Lights",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Cytology-Stains",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Decontamination-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dental-Instruments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dental-Misc",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dental-Pharmacy-Supplies",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Desensitizing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Diabetes-Care",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Diabetes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Diagnostics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dialysis",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dialyzers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Digital-Dentistry",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Digital-Sensor",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Disclosing-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Discover",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Disposable-Essentials",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Disposable-Syringe-Tips",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Disposables-Essentials",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Disposables-Exam-Room",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_DME-Mobility-Transfer",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Dry-Mouth",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Endo-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Endodontics-Accessories",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Evacuation-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Exam-Room-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Eyewear",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_EZ-Scan",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Finishing-and-Polishing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Fistula-Needles",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Fluoride",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Furniture",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_GC",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Gingival-Masking-Material",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Gutta_Percha",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Gynaecology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Gypsum",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Hand-Hygiene",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Health-Beauty",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Hi-Tech-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_HS-Brand",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Imaging",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Implants",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Impression-Material",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Impression-Tray",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Incontinence-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Infection-Control-and-PPE",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Infection-Control",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Infectious-Waste",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Instruments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Irrigating",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Isolite",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Ivoclar",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Kerr",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Lab-Coats",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Lab-Scales",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Laboratory-Crown-Bridge2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Laboratory-Lab-Vision",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Laboratory",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Lancets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Magnifiers-Loupes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Mask",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Matrix-Material",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Medicaments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Microbiology-Instruments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Microscope-Slides",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Microscopes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Milling-Accessories",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Milling-Tools",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Mixing-Units",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Molecular-Testing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Mouth-Wash",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Nebulizers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Nitrous-Oxide-Systems",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Nutritional-Feeding",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Obturation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Office-Management-Furnishing",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Operative-Microscopes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Optident",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Oral-Cleaning-Aids",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Oral-Rinses",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Organizers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Orthodontics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Oxygen",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pharma-OTC",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pharma-Rx",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pharma-Vaccines",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pharmaceuticals-Respiratory",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pharmaceuticals",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pins-Posts",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pipettes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Pit-Fissure-Sealants",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_POC-Reader",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Point-of-Care-Readers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Polyether",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_PPE",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Preventative",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Preventive-Whitening",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Promotions-EUR",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Promotions-NA",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Promotions-UK",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Promotions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Prophy-Angle",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Prophy-Cups",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Prophy-Paste",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Prophy-Units-Inserts",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Protective-Garments",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Putty-Paste",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Recliners",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Repair-Service",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Restorative-Cosmetic",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Restorative-Orthodontic",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Restraints",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Retraction-Materials",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Reveal-Starter",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Rubber-Dam",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Scanner",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Scopes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_SDI",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Silicone",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Sm-Equip-Handpieces",
       "viewBox": "0 0 111 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Small-Equipment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Smart-Devices",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Smilers-Grey",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Solventum",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Sonic-Units-and-Inserts",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Spares-Accessories",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Specimen-Cups",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Spirometers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Surface-Barriers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Surface-Disinfectants",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Surgical-Products",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Surgical",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Syringe",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Syringes",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Temporary_Filling",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Topical-Anesthetic",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Tourniquets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Ultrasonic-Cleaners",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Ultrasonic-Scalers-and-Polishers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Unisex-Pants",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Unisex-Top",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Unwrap",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Vinyl-Polysiloxane",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Water-Cleaning",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_White-Dental-Beauty",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_Winged-Sets",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Product-Categories_X-Ray",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Break-Fix",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Emergency",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Installation",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Preventive-Maintenance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Tech-Support",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_TechAdvisor-Line",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Service-First_Virtual-Service",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Business-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Clinical-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Financial-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Financial",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Operational-Solutions-1",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Operational-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Operational",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Supply-Chain-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Supply-Chain",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Technology-Solutions-v2",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Solutions_Technology-Solutions",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Corporate-Citizenship",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Creative-Encouragement",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Diversity-Inclusion",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Ethics",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Greatest-Asset",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Important-Person",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Open-Communication",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein-Values_Shared-Success",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein_Business",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein_Community",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein_Featured",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Team-Schein_Team-Schein-Members",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Business",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Clinical-and-Technology",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Concierge",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Designated-Buffet",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Drink-Tokens",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Practice-Design",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Premier-Entertainment",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Renowned-Speakers",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Round-Trip-Uber",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Software-Training",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_Team-Development",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_VIP-Bars",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_VIP-Comedy-Seating",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_VIP-Entrance",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_VIP-Registration-Line",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "ThriveLive_World-Class-Education",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "arrow-banner-left",
       "viewBox": "0 0 7 10",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "arrow-banner-right",
       "viewBox": "0 0 7 10",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "arrow-circle-left",
       "viewBox": "0 0 48 48",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "arrow-circle-right",
       "viewBox": "0 0 48 48",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "close-icon",
       "viewBox": "0 0 10 10",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "dropdown-icon",
       "viewBox": "0 0 24 24",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "filter-grid",
       "viewBox": "0 0 14 14",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Go-Back-Fill",
       "viewBox": "0 0 24 24",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Go-Forward-Fill",
       "viewBox": "0 0 24 24",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "half-circle-tilted",
       "viewBox": "0 0 80 62",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "hamburger-filter",
       "viewBox": "0 0 24 24",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "rating-0",
       "viewBox": "0 0 20 20",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "rating-100",
       "viewBox": "0 0 20 20",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "rating-25",
       "viewBox": "0 0 20 20",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "rating-50",
       "viewBox": "0 0 20 20",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "rating-75",
       "viewBox": "0 0 20 20",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "thumbs-down",
       "viewBox": "0 0 27 26",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "thumbs-up",
       "viewBox": "0 0 27 26",
       "type": "UI",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_3D",
       "viewBox": "0 0 120 121",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Accomplish",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Adapting",
       "viewBox": "0 0 116 74",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Analyze",
       "viewBox": "0 0 125 125",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Balance",
       "viewBox": "0 0 106 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Benefit",
       "viewBox": "0 0 104 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Breakthrough",
       "viewBox": "0 0 123 125",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Caring",
       "viewBox": "0 0 104 79",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Challenge",
       "viewBox": "0 0 114 136",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Collaboration",
       "viewBox": "0 0 135 135",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Commitment",
       "viewBox": "0 0 117 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Communication",
       "viewBox": "0 0 114 100",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Community",
       "viewBox": "0 0 107 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Compare",
       "viewBox": "0 0 115 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Connect",
       "viewBox": "0 0 88 125",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Connection",
       "viewBox": "0 0 117 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Consumer",
       "viewBox": "0 0 113 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Contrast",
       "viewBox": "0 0 116 93",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Customer-Experience",
       "viewBox": "0 0 101 103",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Customer-Violet",
       "viewBox": "0 0 90 109",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Customer",
       "viewBox": "0 0 90 109",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Data",
       "viewBox": "0 0 113 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Delivery",
       "viewBox": "0 0 114 86",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Devoted",
       "viewBox": "0 0 119 120",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Digital",
       "viewBox": "0 0 91 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Ecosystem",
       "viewBox": "0 0 94 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Efficient",
       "viewBox": "0 0 64 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Emergency",
       "viewBox": "0 0 118 68",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Endodontics",
       "viewBox": "0 0 103 102",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Energize",
       "viewBox": "0 0 77 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Enterprise",
       "viewBox": "0 0 104 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Equality",
       "viewBox": "0 0 100 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Evaluate",
       "viewBox": "0 0 106 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Experience",
       "viewBox": "0 0 89 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Explain",
       "viewBox": "0 0 117 63",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Expression",
       "viewBox": "0 0 144 144",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Flexibility",
       "viewBox": "0 0 112 47",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Flow",
       "viewBox": "0 0 116 93",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Focus",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Forecast",
       "viewBox": "0 0 110 80",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Formulate",
       "viewBox": "0 0 124 61",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Future-Plans",
       "viewBox": "0 0 122 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Future",
       "viewBox": "0 0 61 103",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_GEP-E",
       "viewBox": "0 0 67 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_GEP-G",
       "viewBox": "0 0 68 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_GEP-P",
       "viewBox": "0 0 68 108",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Governance",
       "viewBox": "0 0 117 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Group",
       "viewBox": "0 0 104 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Growth",
       "viewBox": "0 0 118 112",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Guardianship",
       "viewBox": "0 0 117 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Health",
       "viewBox": "0 0 116 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Heart",
       "viewBox": "0 0 110 101",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Honesty",
       "viewBox": "0 0 112 57",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Ideas",
       "viewBox": "0 0 116 72",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Imagination",
       "viewBox": "0 0 114 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Imagine",
       "viewBox": "0 0 117 84",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Impact",
       "viewBox": "0 0 94 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Inclusion",
       "viewBox": "0 0 136 136",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Individual",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Integrated",
       "viewBox": "0 0 135 136",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Interest",
       "viewBox": "0 0 119 119",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Interface",
       "viewBox": "0 0 115 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Invigorated",
       "viewBox": "0 0 115 115",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Leadership",
       "viewBox": "0 0 118 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Level",
       "viewBox": "0 0 114 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Magnify",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Marketplace",
       "viewBox": "0 0 114 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Mentor",
       "viewBox": "0 0 102 111",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Merge",
       "viewBox": "0 0 99 119",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Momentum",
       "viewBox": "0 0 137 126",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Motivation",
       "viewBox": "0 0 58 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Network",
       "viewBox": "0 0 112 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Open-Doors",
       "viewBox": "0 0 58 130",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Othopedic",
       "viewBox": "0 0 88 125",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Packaging",
       "viewBox": "0 0 89 88",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Partnership",
       "viewBox": "0 0 104 108",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Perspective",
       "viewBox": "0 0 101 101",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Potential",
       "viewBox": "0 0 115 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_PPE-Goggle",
       "viewBox": "0 0 96 112",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_PPE-Mask",
       "viewBox": "0 0 112 62",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_PPE",
       "viewBox": "0 0 116 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Premium",
       "viewBox": "0 0 99 99",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Productive",
       "viewBox": "0 0 107 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Progression",
       "viewBox": "0 0 109 109",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Purchasing",
       "viewBox": "0 0 103 62",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Reduce",
       "viewBox": "0 0 62 128",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Reflect",
       "viewBox": "0 0 137 136",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Reliable",
       "viewBox": "0 0 136 69",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Request",
       "viewBox": "0 0 117 79",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Respect",
       "viewBox": "0 0 100 75",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Scan",
       "viewBox": "0 0 115 112",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Sharp",
       "viewBox": "0 0 107 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Shipping",
       "viewBox": "0 0 94 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Simultaneously",
       "viewBox": "0 0 99 99",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Society",
       "viewBox": "0 0 106 106",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Solution",
       "viewBox": "0 0 838 271",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Strategy",
       "viewBox": "0 0 110 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Structure",
       "viewBox": "0 0 75 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Success",
       "viewBox": "0 0 94 80",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Supportive",
       "viewBox": "0 0 67 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Synergy",
       "viewBox": "0 0 105 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Target",
       "viewBox": "0 0 117 117",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Team",
       "viewBox": "0 0 113 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Technology",
       "viewBox": "0 0 57 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Temperature",
       "viewBox": "0 0 115 99",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Together",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Transfer",
       "viewBox": "0 0 99 133",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Transformation",
       "viewBox": "0 0 105 81",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Transition",
       "viewBox": "0 0 114 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Uncertainty",
       "viewBox": "0 0 115 101",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Virus",
       "viewBox": "0 0 121 120",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Business-Concepts_Vision",
       "viewBox": "0 0 108 59",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Culture",
       "viewBox": "0 0 123 111",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Dental",
       "viewBox": "0 0 101 52",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Diversity-Inclusion",
       "viewBox": "0 0 95 106",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Global",
       "viewBox": "0 0 112 112",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Henry-Schein",
       "viewBox": "0 0 108 108",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Medical",
       "viewBox": "0 0 101 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Partnership",
       "viewBox": "0 0 118 121",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Schein-Together",
       "viewBox": "0 0 118 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Social-Responsibility",
       "viewBox": "0 0 104 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Solutions",
       "viewBox": "0 0 109 103",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Corporate-Focus_Volunteerism",
       "viewBox": "0 0 94 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design01",
       "viewBox": "0 0 110 112",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design02",
       "viewBox": "0 0 102 86",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design03",
       "viewBox": "0 0 90 94",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design04",
       "viewBox": "0 0 105 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design05",
       "viewBox": "0 0 93 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design06",
       "viewBox": "0 0 99 100",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design07",
       "viewBox": "0 0 105 90",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design08",
       "viewBox": "0 0 74 109",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design09",
       "viewBox": "0 0 63 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design10",
       "viewBox": "0 0 105 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design11",
       "viewBox": "0 0 95 97",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design12",
       "viewBox": "0 0 104 104",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design13",
       "viewBox": "0 0 97 69",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design15",
       "viewBox": "0 0 91 91",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design16",
       "viewBox": "0 0 110 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design17",
       "viewBox": "0 0 120 120",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design18",
       "viewBox": "0 0 112 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design19",
       "viewBox": "0 0 100 100",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design20",
       "viewBox": "0 0 105 98",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design21",
       "viewBox": "0 0 114 88",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design22",
       "viewBox": "0 0 112 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design23",
       "viewBox": "0 0 105 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design24",
       "viewBox": "0 0 107 114",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design25",
       "viewBox": "0 0 107 115",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design26",
       "viewBox": "0 0 94 102",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design27",
       "viewBox": "0 0 114 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design29",
       "viewBox": "0 0 90 95",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design30",
       "viewBox": "0 0 112 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design31",
       "viewBox": "0 0 110 110",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design32",
       "viewBox": "0 0 135 101",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design33",
       "viewBox": "0 0 136 134",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design34",
       "viewBox": "0 0 107 67",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design35",
       "viewBox": "0 0 125 125",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design36",
       "viewBox": "0 0 107 107",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design37",
       "viewBox": "0 0 74 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Design-Elements_Design38",
       "viewBox": "0 0 129 27",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy",
       "viewBox": "0 0 115 99",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Cooperation",
       "viewBox": "0 0 58 118",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Initiative",
       "viewBox": "0 0 107 111",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Intelligence",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Knowledge",
       "viewBox": "0 0 116 116",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Peace-Making",
       "viewBox": "0 0 106 106",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Strength",
       "viewBox": "0 0 105 105",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Black-Legacy_Togetherness",
       "viewBox": "0 0 106 106",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Colegas",
       "viewBox": "0 0 100 100",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Elevasian",
       "viewBox": "0 0 98 113",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_Vet",
       "viewBox": "0 0 88 100",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     },
     {
       "id": "Diversity-Inclusion_WLN",
       "viewBox": "0 0 116 89",
       "type": "wireblock",
-      "path": null
+      "path": null,
+      "palette": "mono"
     }
   ],
   "colors": {
@@ -5962,7 +6774,7 @@
     }
   },
   "publicSpriteUrl": "https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg",
-  "buildId": "3366ab5d4f0e",
+  "buildId": "634672e6212b",
   "libraries": [
     {
       "type": "tabler",
@@ -5975,5 +6787,9 @@
       "homepage": "https://tabler.io/icons",
       "licenseName": "MIT"
     }
-  ]
+  ],
+  "search": {
+    "ai": "./dist/icon-ai.json",
+    "synonyms": "./dist/search-synonyms.json"
+  }
 }

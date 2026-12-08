@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="./styles/main.css?v=20260709">
     <link rel="stylesheet" href="./styles/site.css?v=20260709">
     <script src="./script/highlight.js?v=20260709"></script>
+    <script src="./script/search.js?v=20260709" defer></script>
     <script src="./script/main.js?v=20260709" defer></script>
     <script src="./script/site.js?v=20260709" defer></script>
 
@@ -64,6 +65,7 @@
             </div>
 
             <div class="hero-showcase" id="hero-showcase" role="img" aria-label="Examples from the library: a pictograph shown in several brand colors, UI icons at several sizes, and a wireblock used as a page background." hidden>
+                <svg class="sc-backdrop" data-showcase="hero-wire"><use></use></svg>
                 <div class="sc-layout">
                     <div class="sc-layout-chrome"><span></span><span></span><span></span></div>
                     <div class="sc-layout-hero hs-bg-dark-blue">
@@ -301,34 +303,93 @@
 
     <!-- Tab Navigation -->
     <div class="tab-navigation" id="tab-navigation" style="display: none;" aria-label="Asset type">
-        <button type="button" class="tab-btn active" aria-pressed="true" onclick="return switchTab('pictograph');">Pictographs</button>
-        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('ui');">UI Icons</button>
-        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('wireblock');">Wireblocks</button>
-        <button type="button" class="tab-btn" aria-pressed="false" id="tabler-tab-btn" onclick="return switchTab('tabler');" hidden>Tabler Icons</button>
+        <button type="button" class="tab-btn active" aria-pressed="true" onclick="return switchTab('pictograph');"><span class="tab-label">Pictographs</span></button>
+        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('ui');"><span class="tab-label">UI Icons</span></button>
+        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('wireblock');"><span class="tab-label">Wireblocks</span></button>
+        <button type="button" class="tab-btn" aria-pressed="false" id="tabler-tab-btn" onclick="return switchTab('tabler');" hidden><span class="tab-label">Tabler Icons</span></button>
     </div>
 
     <!-- Filter Bar (appears below tabs) -->
-    <div id="filter-container" class="filter-bar" style="display: none;">
-        <div class="filter-group">
-            <label for="search-input">Search</label>
-            <input class="filter-input" type="search" id="search-input" placeholder="Search by name, tag or category..."
-                   oninput="filterIcons()" autocomplete="off">
+    <div id="filter-container" class="filter-bar" style="display: none;" role="search" aria-label="Search and filter assets">
+        <div class="filter-row">
+            <div class="filter-group filter-search">
+                <label for="search-input">Search</label>
+                <div class="search-box">
+                    <svg class="search-box-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    <input class="filter-input" type="search" id="search-input" placeholder="Search by meaning: tooth cleaning, payment, x-ray..."
+                           oninput="filterIcons()" autocomplete="off" spellcheck="false" aria-describedby="search-tips">
+                    <kbd class="search-key" aria-hidden="true">/</kbd>
+                </div>
+                <p class="search-tips" id="search-tips">Matches names, tags, descriptions and related words, and forgives typos. Use <code class="inline-code">"quotes"</code> for an exact phrase and <code class="inline-code">-word</code> to exclude.</p>
+            </div>
+            <div class="filter-group filter-compact">
+                <label for="sort-filter">Sort</label>
+                <select id="sort-filter" onchange="filterIcons()">
+                    <option value="relevance">Best match</option>
+                    <option value="az">Name A–Z</option>
+                    <option value="za">Name Z–A</option>
+                    <option value="collection">Collection</option>
+                </select>
+            </div>
+            <div class="filter-group filter-compact">
+                <label for="page-size-filter">Show</label>
+                <select id="page-size-filter" onchange="updatePageSize()">
+                    <option value="20" selected>20 items</option>
+                    <option value="50">50 items</option>
+                    <option value="100">100 items</option>
+                    <option value="200">200 items</option>
+                    <option value="all">Show All</option>
+                </select>
+            </div>
         </div>
-        <div class="filter-group">
-            <label for="category-filter">Category</label>
-            <select id="category-filter" onchange="filterIcons()">
-                <option value="all">All Categories</option>
-            </select>
+
+        <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="facet-row category-chips-wrap">Filters</button>
+        <div class="filter-row filter-facets" id="facet-row">
+            <div class="filter-group facet" id="facet-collection">
+                <label for="collection-filter">Collection</label>
+                <select id="collection-filter" onchange="filterIcons()"><option value="all">All collections</option></select>
+            </div>
+            <div class="filter-group facet" id="facet-palette">
+                <label for="palette-filter">Color</label>
+                <select id="palette-filter" onchange="filterIcons()">
+                    <option value="all">Any</option>
+                    <option value="mono">Single color (recolorable)</option>
+                    <option value="multi">Multicolor</option>
+                </select>
+            </div>
+            <div class="filter-group facet" id="facet-style" hidden>
+                <label for="style-filter">Style</label>
+                <select id="style-filter" onchange="filterIcons()">
+                    <option value="all">Outline and filled</option>
+                    <option value="outline">Outline</option>
+                    <option value="filled">Filled</option>
+                </select>
+            </div>
+            <div class="filter-group facet" id="facet-shape" hidden>
+                <label for="shape-filter">Shape</label>
+                <select id="shape-filter" onchange="filterIcons()">
+                    <option value="all">Any</option>
+                    <option value="square">Square</option>
+                    <option value="wide">Wide</option>
+                    <option value="tall">Tall</option>
+                </select>
+            </div>
+            <div class="filter-group facet facet-toggles">
+                <span class="facet-label" aria-hidden="true">Only show</span>
+                <label class="facet-toggle" id="facet-background" hidden><input type="checkbox" id="background-filter" onchange="filterIcons()"> With background version</label>
+                <label class="facet-toggle"><input type="checkbox" id="untagged-filter" onchange="filterIcons()"> Missing tags</label>
+            </div>
         </div>
-        <div class="filter-group">
-            <label for="page-size-filter">Show</label>
-            <select id="page-size-filter" onchange="updatePageSize()">
-                <option value="20" selected>20 items</option>
-                <option value="50">50 items</option>
-                <option value="100">100 items</option>
-                <option value="200">200 items</option>
-                <option value="all">Show All</option>
-            </select>
+
+        <fieldset class="filter-row category-chips" id="category-chips-wrap">
+            <legend>Categories <span class="legend-note">(pick any)</span></legend>
+            <div class="chip-list" id="category-chips"></div>
+        </fieldset>
+
+        <div class="filter-row filter-status">
+            <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+            <div class="related-tags" id="related-tags" hidden></div>
+            <button type="button" class="clear-filters" id="clear-filters" onclick="resetFilters()" hidden>Clear search and filters</button>
         </div>
     </div>
 

@@ -15,7 +15,7 @@ For the library maintainer. Only the maintainer adds assets; the site has no upl
 - Letters, numbers, hyphens and underscores only; no spaces.
 - The public id is everything after the prefix. Pages reference it, so treat it as permanent.
 - Pictographs: 110 × 110 artboard, 1.5 px strokes, strokes kept live.
-- Single-colour art is switched to `currentColor` automatically. Multicolour art is kept and flagged.
+- Single-color art is switched to `currentColor` automatically. Multicolor art is kept and flagged.
 - Export with presentation attributes (no `<style>` block), no embedded images, text outlined.
 - Figma exports: run `python python/import_figma.py <zip-or-folder> --plan`, check the plan, then `--apply`. It skips anything already in the sprite and never overwrites files.
 
@@ -34,8 +34,8 @@ Commit to a branch and push, or upload the files on GitHub with **Add file → U
 | Status | Meaning | Action |
 |---|---|---|
 | ✅ Passed | Ready as uploaded. | None. |
-| 🧹 Safely normalized | Safe clean-up applied to the published copy only (metadata removed, ids namespaced, colour → `currentColor`). | Glance at the preview. |
-| 👀 Needs review | Allowed, but look first (multicolour, live text, exact duplicate, visible rendering difference). | Read the note and compare previews. |
+| 🧹 Safely normalized | Safe clean-up applied to the published copy only (metadata removed, ids namespaced, color → `currentColor`). | Glance at the preview. |
+| 👀 Needs review | Allowed, but look first (multicolor, live text, exact duplicate, visible rendering difference). | Read the note and compare previews. |
 | ⛔ Rejected | Unsafe or broken. Blocks the merge. | Fix and re-export, then push to the same branch. |
 
 Previews: download the **asset-review** artifact from the check's Summary page and open `review/index.html`.
@@ -43,6 +43,8 @@ Previews: download the **asset-review** artifact from the check's Summary page a
 ## 4. Tags
 
 Open `tag-manager.html`, tag the new assets, click **Download icon-tags.json** and commit it as `dist/icon-tags.json`. (The tag manager keeps edits in your browser until you download; it can't write to the repository.) The QA summary lists untagged assets with starter entries.
+
+Faster: run `python python/ai_tags.py` to have Claude describe and tag the new assets from their previews (see the README's AI tagging section), then `python python/ai_tags.py --apply` to copy those tags into `icon-tags.json`. Review the diff and fix anything off before committing.
 
 ## 5. Merge
 

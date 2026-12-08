@@ -358,8 +358,11 @@ def test_real_library_backward_compatible(tmp_path):
     committed_cfg = json.loads((ROOT / "dist" / "hs-icons-master-config.json").read_text(encoding="utf-8"))
     # Every published entry (id, type, viewBox, background path) is still there, in the same relative order.
     # New assets may be added in between.
-    new_entries = [i for i in b["config"]["icons"] if i in committed_cfg["icons"]]
-    assert new_entries == committed_cfg["icons"]
+    legacy = ("id", "viewBox", "type", "path")  # newer builds may add keys (e.g. palette)
+    pick = lambda e: {k: e.get(k) for k in legacy}
+    committed = [pick(i) for i in committed_cfg["icons"]]
+    new_entries = [pick(i) for i in b["config"]["icons"] if pick(i) in committed]
+    assert new_entries == committed
     assert b["config"]["colors"] == committed_cfg["colors"]
     old = (ROOT / "dist" / "hs-icons-master.svg").read_bytes().decode("utf-8")
     new = b["sprite_bytes"].decode("utf-8")
@@ -379,3 +382,56 @@ def test_real_library_backward_compatible(tmp_path):
         assert canon(new_syms[sid][1], sid) == canon(body, sid), sid
     # Metadata copied byte-for-byte.
     assert (tmp_path / "dist" / "icon-tags.json").read_bytes() == (ROOT / "dist" / "icon-tags.json").read_bytes()
+
+
+# ---------------------------------------------------------------------------
+# Search data
+# ---------------------------------------------------------------------------
+def _with_search_files(ws, ai_text, syn_text):
+    ai, syn = ws["tmp"] / "icon-ai.json", ws["tmp"] / "search-synonyms.json"
+    ai.write_text(ai_text, encoding="utf-8")
+    syn.write_text(syn_text, encoding="utf-8")
+    cfg = json.loads(ws["cfg"].read_text(encoding="utf-8"))
+    cfg["search_files"] = {"ai": str(ai), "synonyms": str(syn)}
+    ws["cfg"].write_text(json.dumps(cfg), encoding="utf-8")
+
+
+def test_palette_marks_single_and_multicolor_assets(workspace):
+    copy_valid(workspace)
+    b = build(workspace)
+    pal = {i["id"]: i.get("palette") for i in b["config"]["icons"]}
+    assert pal["Fixture-Illustrator-Black"] == "mono"
+    assert pal["Fixture-Multicolor-Wide"] == "multi"
+    assert all(i.get("palette") is None for i in b["config"]["icons"] if i["type"] == "background")
+
+
+def test_search_files_copied_and_listed(workspace):
+    copy_valid(workspace)
+    _with_search_files(workspace, '{"assets": {"Fixture-Plain": {"tags": ["ring"]}}}', '{"groups": [["a", "b"]]}')
+    b = build(workspace)
+    assert not b["failed"]
+    assert b["config"]["search"] == {"ai": "./dist/icon-ai.json", "synonyms": "./dist/search-synonyms.json"}
+    out = workspace["tmp"] / "out" / "dist"
+    assert (out / "icon-ai.json").read_text(encoding="utf-8").startswith('{"assets"')
+    assert (out / "search-synonyms.json").exists()
+
+
+def test_invalid_search_file_fails(workspace):
+    copy_valid(workspace)
+    _with_search_files(workspace, '{"assets": ', '{"groups": []}')
+    b = build(workspace)
+    assert b["failed"] and any("icon-ai.json" in e for e in b["meta"]["errors"])
+
+
+def test_ai_tags_apply_never_overwrites_human_tags(tmp_path, monkeypatch):
+    import ai_tags
+    tags = tmp_path / "icon-tags.json"
+    tags.write_text(json.dumps({"A": {"tags": ["human"], "categories": ["business"]}}, indent=2), encoding="utf-8")
+    monkeypatch.setattr(ai_tags, "TAGS", tags)
+    ai = ai_tags.empty_ai()
+    ai_tags.record(ai, "A", {"tags": ["robot"], "categories": ["business"]}, "test", ["business"])
+    ai_tags.record(ai, "B", {"tags": ["New Tag", "new tag", "x"], "categories": ["business", "nope"]}, "test", ["business"])
+    assert ai_tags.apply_to_tags(ai) == ["B"]
+    data = json.loads(tags.read_text(encoding="utf-8"))
+    assert data["A"]["tags"] == ["human"]
+    assert data["B"] == {"tags": ["new tag", "x"], "categories": ["business"]}

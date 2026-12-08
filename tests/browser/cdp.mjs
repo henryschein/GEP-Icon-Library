@@ -30,6 +30,9 @@ export async function launch({ width = 1440, height = 900 } = {}) {
   const proc = spawn(exe, [
     '--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
     '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--hide-scrollbars',
+    // Keep painting and timers running on a busy machine (rAF and external <use> sprites need frames).
+    '--disable-renderer-backgrounding', '--disable-background-timer-throttling', '--disable-backgrounding-occluded-windows',
+    '--disable-extensions', '--disable-component-extensions-with-background-pages',
     `--window-size=${width},${height}`, 'about:blank',
   ], { stdio: 'ignore' });
 

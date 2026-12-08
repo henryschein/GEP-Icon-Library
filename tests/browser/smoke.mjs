@@ -52,6 +52,8 @@ try {
     await page.goto(base);
     await page.waitFor(`document.querySelectorAll('#pictograph-grid .card').length > 0`);
     await page.waitFor(`!document.getElementById('hero-showcase').hidden`);
+    // External sprite references draw asynchronously; give them a moment before measuring.
+    await page.waitFor(`[...document.querySelectorAll('#hero-showcase svg[data-showcase] use')].every(u => u.getBBox().width > 0)`, 20000).catch(() => {});
     const m = await page.eval(`(() => {
       const sc = document.getElementById('hero-showcase');
       const uses = [...sc.querySelectorAll('use')].map(u => u.getAttribute('href'));
@@ -79,11 +81,18 @@ try {
     }
   }
 
+  // Shared links restore the tab and filters
+  await page.goto(base + '?tab=wireblock&q=circle&shape=square');
+  await page.waitFor(`document.querySelectorAll('#wireblock-grid .card').length > 0`);
+  const linked = await page.eval(`({ tab: currentTab, q: document.getElementById('search-input').value, shape: document.getElementById('shape-filter').value })`);
+  check('shared link restores tab and filters', linked.tab === 'wireblock' && linked.q === 'circle' && linked.shape === 'square', JSON.stringify(linked));
+
   // Desktop interaction checks
   await page.viewport(1440, 900, { reducedMotion: true });
   await page.goto(base);
   await page.waitFor(`document.querySelectorAll('#pictograph-grid .card').length > 0`);
   const cards0 = await page.eval(`document.querySelectorAll('#pictograph-grid .card').length`);
+  await page.waitFor(`[...document.querySelectorAll('#pictograph-grid .card use')].every(u => u.getBBox().width > 0)`, 20000).catch(() => {});
   check('pictograph cards render', cards0 > 0, `${cards0}`);
   const brokenUse = await page.eval(`[...document.querySelectorAll('#pictograph-grid .card use')].filter(u => u.getBBox().width === 0).length`);
   check('card previews draw from the sprite', brokenUse === 0, `${brokenUse} empty`);
@@ -95,10 +104,41 @@ try {
 
   await page.type('gloves');
   await page.eval(`document.getElementById('search-input').dispatchEvent(new Event('input'))`);
-  await page.sleep(400);
+  await page.waitFor(`/match/.test(document.getElementById('result-count').textContent)`, 10000).catch(() => {});
   const afterSearch = await page.eval(`({n: document.querySelectorAll('#pictograph-grid .card').length, count: document.getElementById('result-count').textContent})`);
   check('search filters cards', afterSearch.n > 0 && afterSearch.n < cards0 + 1 && /match/.test(afterSearch.count), `${afterSearch.n}; "${afterSearch.count}"`);
   await page.eval(`resetFilters ? resetFilters() : null`);
+
+  // Search quality: meaning, typos, facets, shareable URL, keyboard shortcut
+  const runQuery = async (q) => {
+    await page.eval(`(() => { const i = document.getElementById('search-input'); i.value = ${JSON.stringify(q)}; runFilters(); })()`);
+    await page.sleep(150);
+    return page.eval(`({ ids: [...document.querySelectorAll('#pictograph-grid .card')].map(c => c.dataset.id),
+      feedback: document.getElementById('search-feedback').textContent,
+      related: document.querySelectorAll('#related-tags .chip').length,
+      tabCount: document.querySelector('.tab-btn.active .tab-count')?.textContent || '' })`);
+  };
+  let r = await runQuery('tooth cleaning');
+  check('search by meaning ("tooth cleaning")', r.ids.length > 0 && r.ids.slice(0, 5).some(id => /Tooth-Paste|Oral|Cleaning|Hygiene/.test(id)), r.ids.slice(0, 3).join(', '));
+  check('refine suggestions and tab counts shown', r.related > 0 && /\d/.test(r.tabCount), `${r.related} chips, tab ${r.tabCount}`);
+  r = await runQuery('dentsit');
+  check('typos still find results', r.ids.includes('Dental_Dentist') && /close spellings/.test(r.feedback), r.feedback);
+  r = await runQuery('drill');
+  check('synonyms ("drill" finds handpieces)', r.ids.includes('Dental_Handpieces'), r.ids.slice(0, 4).join(', '));
+  check('search state is in the URL', /[?&]q=drill/.test(await page.eval('location.search')));
+  await page.eval(`resetFilters()`);
+  await page.sleep(100);
+  const chip = await page.eval(`(() => { const b = document.querySelector('#category-chips .chip'); b.click(); return b.dataset.category; })()`);
+  await page.sleep(150);
+  const chipState = await page.eval(`({ pressed: document.querySelector('#category-chips [data-category="${chip}"]').getAttribute('aria-pressed'),
+    n: filteredIconsGlobal.length, all: currentConfig.icons.filter(i => i.type === 'pictograph').length })`);
+  check('category chips filter', chipState.pressed === 'true' && chipState.n > 0 && chipState.n < chipState.all, `${chip}: ${chipState.n}/${chipState.all}`);
+  await page.eval(`resetFilters()`);
+  await page.eval(`document.body.focus()`);
+  await page.key('/', 'Slash', 191);
+  await page.sleep(50);
+  check('"/" focuses search', (await page.eval(`document.activeElement.id`)) === 'search-input');
+  await page.eval(`document.activeElement.blur()`);
 
   for (const tab of ['ui', 'wireblock']) {
     await page.eval(`switchTab('${tab}')`);
@@ -130,12 +170,31 @@ try {
     return text;
   })()`);
   check('copy button copies <use> markup', !!copied && /<use[^>]+#/.test(copied), (copied || '').slice(0, 80).replace(/\s+/g, ' '));
+  const copyBtn = await page.eval(`(() => { const b = document.querySelector('#pictograph-grid .card .copy-btn'); return { icon: !!b.querySelector('.copy-icon'), text: b.textContent.trim(), copied: b.classList.contains('copied') }; })()`);
+  check('copy button confirms and keeps its icon', copyBtn.icon && copyBtn.copied && /copied/i.test(copyBtn.text), JSON.stringify(copyBtn));
+
+  // Card controls: color picker by keyboard, border switch without layout shift
+  const card = `document.querySelector('#pictograph-grid .card')`;
+  const pickerClosedAtLoad = await page.eval(`document.querySelectorAll('#pictograph-grid .color-option').length`);
+  check('color swatches are built only when a picker opens', pickerClosedAtLoad === 0, `${pickerClosedAtLoad} built at load`);
+  await page.eval(`${card}.querySelector('.color-picker-button').click()`);
+  const pickerOpen = await page.eval(`(() => { const c = ${card}; return { expanded: c.querySelector('.color-picker-button').getAttribute('aria-expanded'), focus: document.activeElement.classList.contains('color-option') }; })()`);
+  check('color picker opens and focuses the current color', pickerOpen.expanded === 'true' && pickerOpen.focus, JSON.stringify(pickerOpen));
+  await page.key('ArrowRight', 'ArrowRight', 39);
+  await page.key('Enter', 'Enter', 13);
+  const picked = await page.eval(`(() => { const c = ${card}; return { cls: c.dataset.currentColor, code: c.querySelector('code').textContent, expanded: c.querySelector('.color-picker-button').getAttribute('aria-expanded'), focusBack: document.activeElement === c.querySelector('.color-picker-button') }; })()`);
+  check('arrow keys and Enter choose a color and update the snippet', picked.cls !== 'hs-blue' && picked.code.includes(picked.cls) && picked.expanded === 'false' && picked.focusBack, JSON.stringify({ ...picked, code: undefined }));
+  await page.eval(`${card}.querySelector('.color-picker-button').click()`);
+  await page.key('Escape', 'Escape', 27);
+  check('Escape closes the color picker', (await page.eval(`${card}.querySelector('.color-picker-button').getAttribute('aria-expanded')`)) === 'false');
+  const border = await page.eval(`(() => { const c = ${card}; const h0 = c.querySelector('.code-block').offsetHeight; c.querySelector('input[role=switch]').click(); return { h0, h1: c.querySelector('.code-block').offsetHeight, code: c.querySelector('code').textContent.includes('hs-pictograph-border'), preview: c.querySelector('.preview-area svg').classList.contains('hs-pictograph-border') }; })()`);
+  check('border switch updates preview and snippet without resizing the card', border.code && border.preview && border.h0 === border.h1, JSON.stringify(border));
 
   // Keyboard: the help modal opens from the hero, traps focus, Escape closes and restores focus
   await page.eval(`document.querySelector('.hero-btn-secondary').focus()`);
   await page.key('Enter', 'Enter', 13);
-  await page.sleep(200);
-  check('help modal takes focus', await page.eval(`document.getElementById('help-modal').contains(document.activeElement)`));
+  const helpFocused = await page.waitFor(`document.getElementById('help-modal').contains(document.activeElement)`, 10000).catch(() => false);
+  check('help modal takes focus', helpFocused, helpFocused ? '' : await page.eval(`JSON.stringify({ display: document.getElementById('help-modal').style.display, active: document.activeElement.outerHTML.slice(0, 80) })`));
   for (let i = 0; i < 5; i++) await page.key('Tab', 'Tab', 9);
   check('focus stays in the modal', await page.eval(`document.getElementById('help-modal').contains(document.activeElement)`));
   await page.key('Escape', 'Escape', 27);
@@ -149,10 +208,12 @@ try {
   check('help modal opens', await page.eval(`document.getElementById('help-modal').style.display === 'flex'`));
   await page.key('Escape', 'Escape', 27);
 
-  const errors = page.consoleErrors.filter(e => !/favicon/.test(e));
+  const errors = page.consoleErrors.filter(e => !/favicon|runtime.lastError/.test(e));
   check('no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
 } catch (e) {
-  check('smoke test ran to completion', false, e.message);
+  const state = await page.eval(`JSON.stringify({ url: location.href, config: typeof currentConfig !== 'undefined' && !!currentConfig,
+    cards: document.querySelectorAll('.card').length, error: document.getElementById('error-container')?.textContent || '' })`).catch(() => '');
+  check('smoke test ran to completion', false, `${e.message} ${state} ${page.consoleErrors.slice(0, 3).join(' | ')}`);
 } finally {
   await page.close();
   server.close();

@@ -319,13 +319,39 @@ def icon_entries(results, cfg, sprite_name) -> list[dict]:
             continue
         if (sprite_of(cfg, r.folder) or cfg["sprite_name"]) != sprite_name:
             continue
-        is_bg = not cfg["categories"][r.folder].get("in_sprite")
-        out.append({
+        cat = cfg["categories"][r.folder]
+        is_bg = not cat.get("in_sprite")
+        entry = {
             "id": r.public_id,
             "viewBox": r.view_box,
             "type": r.asset_type,
             "path": f"{base}{r.filename[:-4]}.svg" if is_bg else None,
-        })
+        }
+        if not is_bg and not cat.get("vendored") and r.root is not None:
+            # "mono" artwork follows the CSS color class entirely; "multi" keeps fixed colors.
+            colors, servers, unknown, _current = svgsafe.collect_colors(r.root)
+            entry["palette"] = "multi" if (colors or servers or unknown) else "mono"
+        out.append(entry)
+    return out
+
+
+def load_search_files(cfg: dict, meta: dict) -> dict:
+    """Optional search data (AI descriptions, synonyms): validated JSON, copied byte-for-byte."""
+    out = {}
+    for key, rel in (cfg.get("search_files") or {}).items():
+        path = REPO_ROOT / rel
+        if not path.exists():
+            continue
+        raw = path.read_bytes()
+        try:
+            data = json.loads(raw)
+        except ValueError as e:
+            meta["errors"].append(f"{rel} isn't valid JSON: {e}")
+            continue
+        if not isinstance(data, dict):
+            meta["errors"].append(f"{rel} must be a JSON object.")
+            continue
+        out[key] = (Path(rel).name, raw)
     return out
 
 
@@ -395,8 +421,11 @@ def run_build(*, config_path=None, src_dir=None, out_dir: Path, site: bool = Fal
         lib_outputs.append({"lib": lib, "sprite": lib_sprite, "icons": lib_icons, "tags": lib_tags,
                             "license": license_bytes})
 
+    search_files = load_search_files(cfg, meta)
     h = hashlib.sha256(sprite_bytes + json.dumps(icons, sort_keys=True).encode() +
                        json.dumps(cfg["colors"], sort_keys=True).encode() + (tags_raw or b""))
+    for _key, (_name, raw) in sorted(search_files.items()):
+        h.update(raw)
     for lo in lib_outputs:
         h.update(lo["sprite"] + json.dumps(lo["icons"], sort_keys=True).encode() + (lo["tags"] or b""))
     build_id = h.hexdigest()[:12]
@@ -429,6 +458,8 @@ def run_build(*, config_path=None, src_dir=None, out_dir: Path, site: bool = Fal
             entry["homepage"] = src.get("homepage") or src.get("repository")
             entry["licenseName"] = src.get("license")
         config["libraries"].append(entry)
+    if search_files:
+        config["search"] = {key: f"./dist/{name}" for key, (name, _raw) in sorted(search_files.items())}
     if repo_url:
         config["repository"] = {
             "url": repo_url.rstrip("/"),
@@ -446,6 +477,8 @@ def run_build(*, config_path=None, src_dir=None, out_dir: Path, site: bool = Fal
         json.dump(config, f, indent=2)
     if tags_raw is not None:
         (dist / Path(cfg["tags_file"]).name).write_bytes(tags_raw)
+    for _key, (name, raw) in search_files.items():
+        (dist / name).write_bytes(raw)
     for lo in lib_outputs:
         name = lo["lib"]["sprite"]
         (dist / f"{name}.svg").write_bytes(lo["sprite"])

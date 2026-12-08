@@ -10896,5 +10896,2781 @@
       "marketing",
       "dental"
     ]
+  },
+  "Business_Affordable-v2": {
+    "tags": [
+      "affordable",
+      "payment",
+      "mobile",
+      "phone",
+      "qr code",
+      "scan",
+      "checkout",
+      "pay",
+      "approved",
+      "budget",
+      "low cost",
+      "savings"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Approval": {
+    "tags": [
+      "approval",
+      "approve",
+      "thumbs up",
+      "like",
+      "agree",
+      "yes",
+      "accepted",
+      "good",
+      "positive",
+      "endorse",
+      "feedback"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Clinicians-Choice-Dual-Force": {
+    "tags": [
+      "clinicians choice",
+      "dual force",
+      "brand",
+      "hands",
+      "ring",
+      "support",
+      "care",
+      "product line",
+      "dental brand"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Business_Credit-Finance-Euro": {
+    "tags": [
+      "credit",
+      "finance",
+      "euro",
+      "idea",
+      "lightbulb",
+      "money",
+      "funding",
+      "loan",
+      "europe",
+      "eu",
+      "financial solution"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Credit-Finance-UK": {
+    "tags": [
+      "credit",
+      "finance",
+      "pound",
+      "sterling",
+      "idea",
+      "lightbulb",
+      "money",
+      "funding",
+      "loan",
+      "uk",
+      "britain",
+      "financial solution"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-Budget-Management": {
+    "tags": [
+      "dashboard",
+      "budget",
+      "management",
+      "shopping bag",
+      "spend",
+      "account",
+      "purchasing",
+      "cost control",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-My-Lists-and-Favourites": {
+    "tags": [
+      "dashboard",
+      "lists",
+      "favourites",
+      "favorites",
+      "bookmark",
+      "saved",
+      "wishlist",
+      "shopping list",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-My-Organisation": {
+    "tags": [
+      "dashboard",
+      "organisation",
+      "organization",
+      "network",
+      "hierarchy",
+      "team",
+      "structure",
+      "locations",
+      "users",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-My-Reports": {
+    "tags": [
+      "dashboard",
+      "reports",
+      "reporting",
+      "analytics",
+      "chart",
+      "bar graph",
+      "data",
+      "statistics",
+      "insights",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-Order-from-History": {
+    "tags": [
+      "dashboard",
+      "order history",
+      "reorder",
+      "past orders",
+      "calendar",
+      "schedule",
+      "dates",
+      "repeat order",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-Settings-and-Preferences": {
+    "tags": [
+      "dashboard",
+      "settings",
+      "preferences",
+      "gear",
+      "cog",
+      "configuration",
+      "options",
+      "account settings",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-Statements-and-Payments": {
+    "tags": [
+      "dashboard",
+      "statements",
+      "payments",
+      "invoices",
+      "billing",
+      "dollar",
+      "money",
+      "account balance",
+      "pay bill",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Dashboard-User-Guide": {
+    "tags": [
+      "dashboard",
+      "user guide",
+      "help",
+      "manual",
+      "instructions",
+      "documentation",
+      "book",
+      "how to",
+      "support",
+      "my account"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Date-and-Time": {
+    "tags": [
+      "date",
+      "time",
+      "calendar",
+      "clock",
+      "schedule",
+      "appointment",
+      "deadline",
+      "booking",
+      "hours",
+      "timing"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Design-Studio": {
+    "tags": [
+      "design studio",
+      "design",
+      "3d",
+      "layout",
+      "planning",
+      "office design",
+      "cabinetry",
+      "cursor",
+      "cad",
+      "interior"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Direct-Debit-EU": {
+    "tags": [
+      "direct debit",
+      "eu",
+      "euro",
+      "laptop",
+      "recurring payment",
+      "automatic payment",
+      "online payment",
+      "banking",
+      "europe"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Direct-Debit-UK": {
+    "tags": [
+      "direct debit",
+      "uk",
+      "pound",
+      "sterling",
+      "laptop",
+      "recurring payment",
+      "automatic payment",
+      "online payment",
+      "banking"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Direct-Debit-US": {
+    "tags": [
+      "direct debit",
+      "us",
+      "dollar",
+      "laptop",
+      "recurring payment",
+      "automatic payment",
+      "ach",
+      "online payment",
+      "banking"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Equipment-Financing-EU": {
+    "tags": [
+      "equipment financing",
+      "eu",
+      "euro",
+      "dental chair",
+      "leasing",
+      "loan",
+      "finance",
+      "documents",
+      "europe"
+    ],
+    "categories": [
+      "business",
+      "dental"
+    ]
+  },
+  "Business_Equipment-Financing-UK": {
+    "tags": [
+      "equipment financing",
+      "uk",
+      "pound",
+      "sterling",
+      "dental chair",
+      "leasing",
+      "loan",
+      "finance",
+      "documents"
+    ],
+    "categories": [
+      "business",
+      "dental"
+    ]
+  },
+  "Business_Field-Sales-Consultant": {
+    "tags": [
+      "field sales",
+      "consultant",
+      "sales team",
+      "representative",
+      "rep",
+      "people",
+      "team",
+      "service",
+      "support",
+      "account manager"
+    ],
+    "categories": [
+      "business",
+      "service"
+    ]
+  },
+  "Business_Finance-Packages-UK": {
+    "tags": [
+      "finance packages",
+      "uk",
+      "pound",
+      "sterling",
+      "documents",
+      "paperwork",
+      "contract",
+      "financing",
+      "loan",
+      "offers"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Flyers-Catalogs": {
+    "tags": [
+      "flyers",
+      "catalogs",
+      "catalogues",
+      "brochures",
+      "print",
+      "leaflets",
+      "documents",
+      "marketing materials",
+      "promotions"
+    ],
+    "categories": [
+      "business",
+      "marketing"
+    ]
+  },
+  "Business_Hands-on-Experience": {
+    "tags": [
+      "hands on",
+      "experience",
+      "training",
+      "workshop",
+      "practical",
+      "demonstration",
+      "service",
+      "engineering",
+      "support"
+    ],
+    "categories": [
+      "business",
+      "service"
+    ]
+  },
+  "Business_Local-Events": {
+    "tags": [
+      "local events",
+      "events",
+      "calendar",
+      "location",
+      "map pin",
+      "seminar",
+      "meetup",
+      "venue",
+      "schedule",
+      "near me"
+    ],
+    "categories": [
+      "business",
+      "marketing"
+    ]
+  },
+  "Business_Online-Demos": {
+    "tags": [
+      "online demos",
+      "demo",
+      "webinar",
+      "video call",
+      "laptop",
+      "virtual",
+      "presentation",
+      "remote",
+      "meeting"
+    ],
+    "categories": [
+      "business",
+      "marketing"
+    ]
+  },
+  "Business_Play": {
+    "tags": [
+      "play",
+      "video",
+      "watch",
+      "media",
+      "start",
+      "player",
+      "button",
+      "stream",
+      "tutorial"
+    ],
+    "categories": [
+      "business",
+      "design-elements"
+    ]
+  },
+  "Business_Practice-Green": {
+    "tags": [
+      "green practice",
+      "sustainability",
+      "eco",
+      "environment",
+      "recycle",
+      "leaf",
+      "renewable",
+      "carbon",
+      "environmentally friendly"
+    ],
+    "categories": [
+      "business",
+      "hs-cares"
+    ]
+  },
+  "Business_Practice-Management-Software": {
+    "tags": [
+      "practice management software",
+      "software",
+      "dashboard",
+      "monitor",
+      "analytics",
+      "charts",
+      "computer",
+      "digital",
+      "system"
+    ],
+    "categories": [
+      "business",
+      "product"
+    ]
+  },
+  "Business_Practice-Pink": {
+    "tags": [
+      "pink",
+      "heart",
+      "care",
+      "love",
+      "support",
+      "awareness",
+      "wellbeing",
+      "compassion",
+      "charity"
+    ],
+    "categories": [
+      "business",
+      "hs-cares"
+    ]
+  },
+  "Business_Practice-Sales-and-Valuations-EU": {
+    "tags": [
+      "practice sales",
+      "valuations",
+      "eu",
+      "euro",
+      "buy",
+      "sell",
+      "transition",
+      "property",
+      "documents",
+      "europe"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Practice-Sales-and-Valuations-UK": {
+    "tags": [
+      "practice sales",
+      "valuations",
+      "uk",
+      "pound",
+      "sterling",
+      "buy",
+      "sell",
+      "transition",
+      "property",
+      "documents"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Practice-Start-up-Financing": {
+    "tags": [
+      "start up",
+      "new practice",
+      "financing",
+      "key",
+      "property",
+      "open practice",
+      "building",
+      "real estate",
+      "loan"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Price-Check": {
+    "tags": [
+      "price check",
+      "pricing",
+      "compare",
+      "checklist",
+      "pound",
+      "sterling",
+      "cost",
+      "quote",
+      "audit"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Product-Search": {
+    "tags": [
+      "product search",
+      "search",
+      "find",
+      "box",
+      "package",
+      "lookup",
+      "catalog",
+      "inventory",
+      "magnifier"
+    ],
+    "categories": [
+      "business",
+      "product"
+    ]
+  },
+  "Business_Property-Design": {
+    "tags": [
+      "property design",
+      "architecture",
+      "building",
+      "pencil",
+      "ruler",
+      "floor plan",
+      "office design",
+      "construction",
+      "planning"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Recruitment": {
+    "tags": [
+      "recruitment",
+      "hiring",
+      "talent",
+      "candidate",
+      "search",
+      "man",
+      "jobs",
+      "careers",
+      "hr",
+      "staffing"
+    ],
+    "categories": [
+      "business",
+      "corporate"
+    ]
+  },
+  "Business_Recruitment-2": {
+    "tags": [
+      "recruitment",
+      "hiring",
+      "talent",
+      "candidate",
+      "search",
+      "woman",
+      "jobs",
+      "careers",
+      "hr",
+      "staffing"
+    ],
+    "categories": [
+      "business",
+      "corporate"
+    ]
+  },
+  "Business_Requests": {
+    "tags": [
+      "requests",
+      "questions",
+      "faq",
+      "help",
+      "support",
+      "chat",
+      "inquiry",
+      "ask",
+      "conversation"
+    ],
+    "categories": [
+      "business",
+      "service"
+    ]
+  },
+  "Business_Resources": {
+    "tags": [
+      "resources",
+      "cloud",
+      "documents",
+      "downloads",
+      "library",
+      "files",
+      "storage",
+      "online resources",
+      "knowledge"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Sales-UK": {
+    "tags": [
+      "sales",
+      "uk",
+      "pound",
+      "sterling",
+      "money bag",
+      "revenue",
+      "savings",
+      "income",
+      "finance"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_Site-Administrator": {
+    "tags": [
+      "site administrator",
+      "admin",
+      "user",
+      "settings",
+      "account",
+      "management",
+      "permissions",
+      "profile",
+      "it"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Business_SunSchein": {
+    "tags": [
+      "sunschein",
+      "sale",
+      "promotion",
+      "price tag",
+      "pound",
+      "discount",
+      "deal",
+      "offer",
+      "special"
+    ],
+    "categories": [
+      "business",
+      "marketing"
+    ]
+  },
+  "Business_Unlock-Savings": {
+    "tags": [
+      "unlock",
+      "savings",
+      "open",
+      "padlock",
+      "access",
+      "discount",
+      "exclusive",
+      "deal",
+      "security"
+    ],
+    "categories": [
+      "business"
+    ]
+  },
+  "Corporate_Web-Price-Specials": {
+    "tags": [
+      "web price specials",
+      "online deals",
+      "discount",
+      "price",
+      "dollar",
+      "click",
+      "ecommerce",
+      "promotion",
+      "sale"
+    ],
+    "categories": [
+      "corporate",
+      "marketing"
+    ]
+  },
+  "Dental_3D-Imaging": {
+    "tags": [
+      "3d imaging",
+      "cbct",
+      "scan",
+      "tooth",
+      "mesh",
+      "digital dentistry",
+      "imaging",
+      "model",
+      "radiography"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_3D-Printing-PP": {
+    "tags": [
+      "3d printing",
+      "printer",
+      "tooth",
+      "digital dentistry",
+      "lab",
+      "additive manufacturing",
+      "model",
+      "prosthetics"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Aligners": {
+    "tags": [
+      "aligners",
+      "clear aligners",
+      "orthodontics",
+      "trays",
+      "invisible braces",
+      "teeth straightening",
+      "retainer"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Aligners-2": {
+    "tags": [
+      "aligners",
+      "clear aligners",
+      "orthodontics",
+      "tray",
+      "invisible braces",
+      "teeth straightening",
+      "retainer"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Articulators": {
+    "tags": [
+      "articulators",
+      "lab",
+      "bite",
+      "jaw",
+      "occlusion",
+      "hinge",
+      "dental lab",
+      "instrument",
+      "prosthetics"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Bite-Corrector": {
+    "tags": [
+      "bite corrector",
+      "applicator",
+      "occlusion",
+      "bite",
+      "orthodontic",
+      "tool",
+      "adjustment"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Bonding-Agents": {
+    "tags": [
+      "bonding agents",
+      "adhesive",
+      "curing light",
+      "bonding",
+      "restorative",
+      "composite",
+      "implant",
+      "tooth"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Brackets": {
+    "tags": [
+      "brackets",
+      "braces",
+      "orthodontics",
+      "wire",
+      "teeth",
+      "ortho",
+      "alignment",
+      "straightening"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Disposables": {
+    "tags": [
+      "disposables",
+      "single use",
+      "consumables",
+      "cups",
+      "capsule",
+      "supplies",
+      "infection control"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Education-Patient": {
+    "tags": [
+      "patient education",
+      "education",
+      "training",
+      "presentation",
+      "teaching",
+      "seminar",
+      "growth chart",
+      "learning"
+    ],
+    "categories": [
+      "dental",
+      "service"
+    ]
+  },
+  "Dental_Elastomerics": {
+    "tags": [
+      "elastomerics",
+      "power chain",
+      "elastics",
+      "orthodontics",
+      "ligatures",
+      "o-rings",
+      "braces"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Emergency-Products": {
+    "tags": [
+      "emergency products",
+      "emergency",
+      "clipboard",
+      "tooth",
+      "first aid",
+      "urgent care",
+      "checklist",
+      "records"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Endodontic": {
+    "tags": [
+      "endodontic",
+      "endo",
+      "root canal",
+      "tooth",
+      "pulp",
+      "canal",
+      "molar",
+      "endodontics"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Equipment-Technology": {
+    "tags": [
+      "equipment",
+      "technology",
+      "dental chair",
+      "operatory",
+      "light",
+      "monitor",
+      "unit",
+      "treatment centre"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Finishing-Polishing": {
+    "tags": [
+      "finishing",
+      "polishing",
+      "disc",
+      "bur",
+      "restorative",
+      "smoothing",
+      "abrasive",
+      "composite"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Handpieces": {
+    "tags": [
+      "handpieces",
+      "drill",
+      "handpiece",
+      "turbine",
+      "high speed",
+      "dental drill",
+      "instrument",
+      "hose"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Lab-Products": {
+    "tags": [
+      "lab products",
+      "dentures",
+      "dental lab",
+      "prosthetics",
+      "teeth",
+      "model",
+      "laboratory",
+      "false teeth"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Medical-Diagnostics-Emergency": {
+    "tags": [
+      "medical diagnostics",
+      "emergency",
+      "kit",
+      "first aid",
+      "case",
+      "emergency kit",
+      "diagnostics",
+      "tooth"
+    ],
+    "categories": [
+      "dental",
+      "medical"
+    ]
+  },
+  "Dental_Milling": {
+    "tags": [
+      "milling",
+      "cad cam",
+      "mill",
+      "lab",
+      "machine",
+      "crowns",
+      "digital dentistry",
+      "manufacturing"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Office-Management-Supplies": {
+    "tags": [
+      "office management",
+      "supplies",
+      "sanitizer",
+      "pen",
+      "tape",
+      "office supplies",
+      "stationery",
+      "admin"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Oral-Hygiene": {
+    "tags": [
+      "oral hygiene",
+      "floss",
+      "toothbrush",
+      "interdental",
+      "brush",
+      "cleaning",
+      "prevention",
+      "teeth care"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Patient-Monitoring": {
+    "tags": [
+      "patient monitoring",
+      "monitor",
+      "heartbeat",
+      "vital signs",
+      "ecg",
+      "pulse",
+      "screen",
+      "health tracking"
+    ],
+    "categories": [
+      "dental",
+      "medical"
+    ]
+  },
+  "Dental_Porcelain": {
+    "tags": [
+      "porcelain",
+      "veneers",
+      "crowns",
+      "ceramics",
+      "cosmetic",
+      "lab",
+      "teeth",
+      "aesthetic"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Post-Production": {
+    "tags": [
+      "post production",
+      "cleaning",
+      "finishing",
+      "lab",
+      "3d print",
+      "curing",
+      "washing",
+      "model"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Practice-Marketing": {
+    "tags": [
+      "practice marketing",
+      "marketing",
+      "website",
+      "online",
+      "digital marketing",
+      "advertising",
+      "profile",
+      "screen"
+    ],
+    "categories": [
+      "dental",
+      "marketing"
+    ]
+  },
+  "Dental_Rotary-Kits": {
+    "tags": [
+      "rotary kits",
+      "burs",
+      "bur block",
+      "drill bits",
+      "rotary instruments",
+      "kit",
+      "organizer"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Sterilizer": {
+    "tags": [
+      "sterilizer",
+      "sterilization",
+      "autoclave",
+      "steam",
+      "heat",
+      "infection control",
+      "clean",
+      "decontamination"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Surgical-Implants": {
+    "tags": [
+      "surgical implants",
+      "implant",
+      "surgery",
+      "screw",
+      "crown",
+      "oral surgery",
+      "instrument"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Sustainable-Equipment": {
+    "tags": [
+      "sustainable equipment",
+      "eco",
+      "green",
+      "dental chair",
+      "sustainability",
+      "environment",
+      "leaf",
+      "energy efficient"
+    ],
+    "categories": [
+      "dental",
+      "hs-cares"
+    ]
+  },
+  "Dental_Tooth-Paste": {
+    "tags": [
+      "toothpaste",
+      "tube",
+      "paste",
+      "oral hygiene",
+      "fluoride",
+      "brushing",
+      "cleaning"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Wax": {
+    "tags": [
+      "wax",
+      "dental wax",
+      "lab",
+      "modeling",
+      "sticks",
+      "orthodontic wax",
+      "impression"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_Wipes": {
+    "tags": [
+      "wipes",
+      "disinfecting wipes",
+      "cleaning",
+      "infection control",
+      "sanitize",
+      "surface",
+      "disinfectant"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "Dental_X-Ray-Pano": {
+    "tags": [
+      "x-ray",
+      "panoramic",
+      "pano",
+      "imaging",
+      "radiography",
+      "scan",
+      "opg",
+      "teeth",
+      "machine"
+    ],
+    "categories": [
+      "dental",
+      "product"
+    ]
+  },
+  "HS-Cares_Access-to-Care": {
+    "tags": [
+      "access to care",
+      "heart",
+      "padlock",
+      "unlock",
+      "healthcare access",
+      "charity",
+      "community",
+      "giving"
+    ],
+    "categories": [
+      "hs-cares"
+    ]
+  },
+  "HS-Cares_Empowering-Health-Care-Professionals": {
+    "tags": [
+      "empowering",
+      "health care professionals",
+      "shield",
+      "protection",
+      "medical cross",
+      "support",
+      "safety"
+    ],
+    "categories": [
+      "hs-cares",
+      "medical"
+    ]
+  },
+  "HS-Cares_Promoting-Holistic-Health-Care": {
+    "tags": [
+      "holistic",
+      "health care",
+      "wellbeing",
+      "lotus",
+      "hands",
+      "wellness",
+      "mind body",
+      "care"
+    ],
+    "categories": [
+      "hs-cares"
+    ]
+  },
+  "Medical_Aesthetics": {
+    "tags": [
+      "aesthetics",
+      "mirror",
+      "beauty",
+      "cosmetic",
+      "skin care",
+      "appearance",
+      "dermatology"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Analyzer": {
+    "tags": [
+      "analyzer",
+      "device",
+      "handheld",
+      "glucose meter",
+      "testing",
+      "diagnostics",
+      "point of care",
+      "meter"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Athletics-Schools": {
+    "tags": [
+      "athletics",
+      "schools",
+      "sports medicine",
+      "injury",
+      "first aid",
+      "soccer",
+      "athlete",
+      "school nurse"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Bowel-Gastric-Management": {
+    "tags": [
+      "bowel",
+      "gastric",
+      "stomach",
+      "digestive",
+      "gastroenterology",
+      "gi",
+      "ostomy",
+      "management"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Care-Settings": {
+    "tags": [
+      "care settings",
+      "hospital",
+      "clinic",
+      "healthcare facility",
+      "building",
+      "medical centre",
+      "care home"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Carts": {
+    "tags": [
+      "carts",
+      "trolley",
+      "cart",
+      "mobile",
+      "storage",
+      "wheels",
+      "crash cart",
+      "equipment"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Casting-Splinting-Surgical": {
+    "tags": [
+      "casting",
+      "splinting",
+      "cast",
+      "splint",
+      "fracture",
+      "orthopedic",
+      "arm",
+      "bandage"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Chemical-Solutions": {
+    "tags": [
+      "chemical solutions",
+      "chemicals",
+      "beaker",
+      "lab",
+      "liquids",
+      "reagents",
+      "solution",
+      "measuring"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Clinical-Analyzers": {
+    "tags": [
+      "clinical analyzers",
+      "analysis",
+      "clipboard",
+      "diagnostics",
+      "lab",
+      "results",
+      "heartbeat",
+      "testing"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Cold-Storage": {
+    "tags": [
+      "cold storage",
+      "refrigerator",
+      "fridge",
+      "vaccine storage",
+      "cold chain",
+      "freezer",
+      "temperature"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Custom-Procedure-kits": {
+    "tags": [
+      "custom procedure kits",
+      "kits",
+      "procedure",
+      "first aid",
+      "box",
+      "custom",
+      "surgical kit"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Cytology-History": {
+    "tags": [
+      "cytology",
+      "histology",
+      "cells",
+      "petri dish",
+      "lab",
+      "pathology",
+      "microscope",
+      "specimen"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Diagnostic-Procedure-Kits": {
+    "tags": [
+      "diagnostic procedure kits",
+      "thermometer",
+      "otoscope",
+      "reflex hammer",
+      "exam",
+      "diagnostics",
+      "instruments"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Diagnostic-Tools": {
+    "tags": [
+      "diagnostic tools",
+      "stethoscope",
+      "otoscope",
+      "exam",
+      "diagnostics",
+      "doctor",
+      "instruments",
+      "check up"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Electrodes": {
+    "tags": [
+      "electrodes",
+      "ecg",
+      "ekg",
+      "pads",
+      "heart monitor",
+      "cardiac",
+      "sensor",
+      "pulse"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_ENT": {
+    "tags": [
+      "ent",
+      "ear",
+      "nose",
+      "throat",
+      "otolaryngology",
+      "head",
+      "profile",
+      "hearing"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Garments-Apparel": {
+    "tags": [
+      "garments",
+      "apparel",
+      "scrubs",
+      "clothing",
+      "uniform",
+      "gown",
+      "shirt",
+      "workwear"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Gynecology": {
+    "tags": [
+      "gynecology",
+      "gynaecology",
+      "uterus",
+      "ovaries",
+      "womens health",
+      "reproductive",
+      "obgyn"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Home-Health": {
+    "tags": [
+      "home health",
+      "home care",
+      "house",
+      "heart",
+      "care at home",
+      "community",
+      "wellbeing",
+      "patients"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Hypodermics": {
+    "tags": [
+      "hypodermics",
+      "syringe",
+      "needle",
+      "injection",
+      "vaccine",
+      "shot",
+      "inject"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Instruments-Medical": {
+    "tags": [
+      "instruments",
+      "medical instruments",
+      "syringe",
+      "scalpel",
+      "scissors",
+      "surgical",
+      "tools"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_IV-Irrigation": {
+    "tags": [
+      "iv",
+      "irrigation",
+      "drip",
+      "fluid",
+      "infusion",
+      "intravenous",
+      "bag",
+      "saline"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Lab-Supplies": {
+    "tags": [
+      "lab supplies",
+      "test tubes",
+      "laboratory",
+      "samples",
+      "vials",
+      "specimens",
+      "testing"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Lighting": {
+    "tags": [
+      "lighting",
+      "exam light",
+      "lamp",
+      "surgical light",
+      "illumination",
+      "procedure light"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_LIS": {
+    "tags": [
+      "lis",
+      "laboratory information system",
+      "tablets",
+      "pills",
+      "lab",
+      "software",
+      "information"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Med-Diagnostic-Emergency": {
+    "tags": [
+      "diagnostic",
+      "emergency",
+      "first aid",
+      "stethoscope",
+      "kit",
+      "urgent care",
+      "emergency kit"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Med-Surg-Supplies": {
+    "tags": [
+      "med surg",
+      "medical surgical supplies",
+      "stethoscope",
+      "scissors",
+      "supplies",
+      "hospital",
+      "instruments"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Medical-Equipment": {
+    "tags": [
+      "medical equipment",
+      "exam table",
+      "lamp",
+      "equipment",
+      "treatment room",
+      "examination",
+      "bed"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Minor-Procedure-kits": {
+    "tags": [
+      "minor procedure kits",
+      "kits",
+      "procedure",
+      "first aid",
+      "compact",
+      "essentials",
+      "surgical kit"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_OR-Basics": {
+    "tags": [
+      "or basics",
+      "operating room",
+      "theatre",
+      "surgery",
+      "operating table",
+      "surgical light",
+      "kit"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_OR-Procedure-Kits": {
+    "tags": [
+      "or procedure kits",
+      "operating room",
+      "surgery",
+      "syringe",
+      "scalpel",
+      "suture",
+      "scissors",
+      "kit"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Orthotics": {
+    "tags": [
+      "orthotics",
+      "prosthetics",
+      "leg",
+      "foot",
+      "orthopedic",
+      "brace",
+      "limb",
+      "mobility"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Pandemic-Preparedness": {
+    "tags": [
+      "pandemic preparedness",
+      "pandemic",
+      "covid",
+      "preparedness",
+      "emergency",
+      "ppe",
+      "kit",
+      "outbreak"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Pharma-Supplies": {
+    "tags": [
+      "pharma supplies",
+      "pharmaceuticals",
+      "pills",
+      "medication",
+      "blister pack",
+      "bottle",
+      "drugs",
+      "pharmacy"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Physical-Therapy": {
+    "tags": [
+      "physical therapy",
+      "physiotherapy",
+      "rehab",
+      "massage",
+      "therapist",
+      "patient",
+      "treatment",
+      "recovery"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Practice-Marketing": {
+    "tags": [
+      "practice marketing",
+      "marketing",
+      "medical cross",
+      "growth",
+      "branding",
+      "leaves",
+      "promotion"
+    ],
+    "categories": [
+      "medical",
+      "marketing"
+    ]
+  },
+  "Medical_Proficiency-Testing": {
+    "tags": [
+      "proficiency testing",
+      "checklist",
+      "clipboard",
+      "quality control",
+      "compliance",
+      "audit",
+      "testing",
+      "accreditation"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Respiratory": {
+    "tags": [
+      "respiratory",
+      "lungs",
+      "breathing",
+      "pulmonary",
+      "airway",
+      "asthma",
+      "oxygen"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Screen": {
+    "tags": [
+      "screen",
+      "privacy screen",
+      "divider",
+      "partition",
+      "curtain",
+      "mobile",
+      "ward"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Specialties": {
+    "tags": [
+      "specialties",
+      "puzzle",
+      "pieces",
+      "solutions",
+      "fit",
+      "specialty care",
+      "integration"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Stat-Kits": {
+    "tags": [
+      "stat kits",
+      "first aid",
+      "emergency",
+      "kit",
+      "box",
+      "urgent",
+      "stat"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Surgical-Gloves": {
+    "tags": [
+      "surgical gloves",
+      "gloves",
+      "ppe",
+      "sterile",
+      "hand protection",
+      "latex",
+      "nitrile"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Surgical-Instruments": {
+    "tags": [
+      "surgical instruments",
+      "scissors",
+      "scalpel",
+      "forceps",
+      "surgery",
+      "tools",
+      "instruments"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Tables-Stools": {
+    "tags": [
+      "tables",
+      "stools",
+      "exam table",
+      "furniture",
+      "seating",
+      "treatment room",
+      "stool"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Telehealth": {
+    "tags": [
+      "telehealth",
+      "telemedicine",
+      "virtual visit",
+      "doctor",
+      "video consultation",
+      "online",
+      "remote care",
+      "screen"
+    ],
+    "categories": [
+      "medical"
+    ]
+  },
+  "Medical_Ultrasound": {
+    "tags": [
+      "ultrasound",
+      "probe",
+      "transducer",
+      "imaging",
+      "sonography",
+      "scan",
+      "gel"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Urology-Supplies": {
+    "tags": [
+      "urology supplies",
+      "catheter",
+      "urine bag",
+      "collection",
+      "drainage",
+      "continence",
+      "urology"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Medical_Wound-Closure": {
+    "tags": [
+      "wound closure",
+      "suture",
+      "stitches",
+      "needle holder",
+      "forceps",
+      "wound care",
+      "surgery"
+    ],
+    "categories": [
+      "medical",
+      "product"
+    ]
+  },
+  "Product-Categories_Acclean": {
+    "tags": [
+      "acclean",
+      "toothbrush",
+      "brand",
+      "oral hygiene",
+      "brushing",
+      "disposable",
+      "prophy"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Air-Abrasion-Units": {
+    "tags": [
+      "air abrasion",
+      "sandblasting",
+      "abrasion unit",
+      "spray",
+      "nozzle",
+      "micro etching",
+      "prep"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Anaesthetics-and-Needles": {
+    "tags": [
+      "anaesthetics",
+      "anesthetics",
+      "needles",
+      "syringe",
+      "cartridge",
+      "local anaesthetic",
+      "injection",
+      "numbing"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Articulating": {
+    "tags": [
+      "articulating paper",
+      "articulating",
+      "occlusion",
+      "bite",
+      "marking",
+      "tooth",
+      "check bite"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Articulators": {
+    "tags": [
+      "articulators",
+      "lab",
+      "jaw",
+      "occlusion",
+      "bite",
+      "frame",
+      "prosthetics",
+      "dental lab"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Biohorizons": {
+    "tags": [
+      "biohorizons",
+      "brand",
+      "implants",
+      "packaging",
+      "implantology",
+      "card"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Bite-Registration-Material": {
+    "tags": [
+      "bite registration",
+      "impression",
+      "occlusion",
+      "teeth",
+      "material",
+      "bite",
+      "lab"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_BPM": {
+    "tags": [
+      "bpm",
+      "blood pressure",
+      "monitor",
+      "cuff",
+      "sphygmomanometer",
+      "hypertension",
+      "vitals"
+    ],
+    "categories": [
+      "product",
+      "medical"
+    ]
+  },
+  "Product-Categories_Cements-and-Liners": {
+    "tags": [
+      "cements",
+      "liners",
+      "luting",
+      "syringe",
+      "capsule",
+      "restorative",
+      "base",
+      "material"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Clinicians-Choice": {
+    "tags": [
+      "clinicians choice",
+      "brand",
+      "interdental brush",
+      "brush",
+      "oral hygiene",
+      "cleaning"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Containers": {
+    "tags": [
+      "containers",
+      "jar",
+      "storage",
+      "tub",
+      "pot",
+      "lid",
+      "supplies"
+    ],
+    "categories": [
+      "product"
+    ]
+  },
+  "Product-Categories_Curing-Lights-2": {
+    "tags": [
+      "curing lights",
+      "curing light",
+      "led",
+      "polymerization",
+      "composite",
+      "light cure",
+      "wand"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Decontamination-Equipment": {
+    "tags": [
+      "decontamination",
+      "equipment",
+      "cleaning",
+      "washer disinfector",
+      "instruments",
+      "infection control",
+      "sterilization"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Disclosing-Products": {
+    "tags": [
+      "disclosing",
+      "plaque disclosing",
+      "tooth",
+      "magnifier",
+      "detect",
+      "oral hygiene",
+      "plaque"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Disposable-Essentials": {
+    "tags": [
+      "disposable essentials",
+      "disposables",
+      "glove",
+      "single use",
+      "consumables",
+      "ppe"
+    ],
+    "categories": [
+      "product"
+    ]
+  },
+  "Product-Categories_Disposables-Essentials": {
+    "tags": [
+      "disposables essentials",
+      "disposables",
+      "paper roll",
+      "couch roll",
+      "single use",
+      "consumables"
+    ],
+    "categories": [
+      "product"
+    ]
+  },
+  "Product-Categories_Endo-Equipment": {
+    "tags": [
+      "endo equipment",
+      "endodontic",
+      "motor",
+      "apex locator",
+      "console",
+      "root canal",
+      "handpiece"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Finishing-and-Polishing": {
+    "tags": [
+      "finishing",
+      "polishing",
+      "brush",
+      "handpiece",
+      "prophy",
+      "smoothing",
+      "restorative"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Gynaecology": {
+    "tags": [
+      "gynaecology",
+      "gynecology",
+      "speculum",
+      "exam",
+      "womens health",
+      "obgyn",
+      "instrument"
+    ],
+    "categories": [
+      "product",
+      "medical"
+    ]
+  },
+  "Product-Categories_HS-Brand": {
+    "tags": [
+      "hs brand",
+      "henry schein brand",
+      "own brand",
+      "badge",
+      "quality",
+      "logo",
+      "private label"
+    ],
+    "categories": [
+      "product",
+      "corporate"
+    ]
+  },
+  "Product-Categories_Implants": {
+    "tags": [
+      "implants",
+      "dental implant",
+      "screw",
+      "crown",
+      "implantology",
+      "surgery"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Isolite": {
+    "tags": [
+      "isolite",
+      "brand",
+      "isolation",
+      "mouthpiece",
+      "suction",
+      "dry field",
+      "illumination"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Ivoclar": {
+    "tags": [
+      "ivoclar",
+      "brand",
+      "teeth",
+      "restorative",
+      "lab",
+      "ceramics",
+      "dentures"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Kerr": {
+    "tags": [
+      "kerr",
+      "brand",
+      "bottle",
+      "dropper",
+      "restorative",
+      "adhesive",
+      "materials"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Laboratory": {
+    "tags": [
+      "laboratory",
+      "lab",
+      "furnace",
+      "oven",
+      "machine",
+      "ceramics",
+      "dental lab",
+      "equipment"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Magnifiers-Loupes": {
+    "tags": [
+      "magnifiers",
+      "loupes",
+      "magnification",
+      "glasses",
+      "vision",
+      "optics",
+      "eyewear"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Optident": {
+    "tags": [
+      "optident",
+      "brand",
+      "mirror",
+      "smile",
+      "cosmetic",
+      "whitening",
+      "teeth"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Orthodontics": {
+    "tags": [
+      "orthodontics",
+      "braces",
+      "brackets",
+      "teeth",
+      "ortho",
+      "alignment",
+      "straightening"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Preventive-Whitening": {
+    "tags": [
+      "preventive",
+      "whitening",
+      "teeth whitening",
+      "bright smile",
+      "bleaching",
+      "cosmetic",
+      "prevention"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Prophy-Units-Inserts": {
+    "tags": [
+      "prophy",
+      "prophylaxis",
+      "units",
+      "inserts",
+      "scaler",
+      "cleaning",
+      "handpiece",
+      "hygiene"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Recliners": {
+    "tags": [
+      "recliners",
+      "chair",
+      "seating",
+      "recliner",
+      "patient chair",
+      "comfort",
+      "furniture"
+    ],
+    "categories": [
+      "product"
+    ]
+  },
+  "Product-Categories_Restorative-Orthodontic": {
+    "tags": [
+      "restorative",
+      "orthodontic",
+      "teeth",
+      "brackets",
+      "braces",
+      "restoration",
+      "ortho"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Retraction-Materials": {
+    "tags": [
+      "retraction materials",
+      "retraction cord",
+      "gingival",
+      "tooth",
+      "impression",
+      "gum",
+      "cord"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Reveal-Starter": {
+    "tags": [
+      "reveal",
+      "starter kit",
+      "box",
+      "kit",
+      "package",
+      "storage",
+      "starter"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_SDI": {
+    "tags": [
+      "sdi",
+      "brand",
+      "curing",
+      "tray",
+      "restorative",
+      "materials"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Silicone": {
+    "tags": [
+      "silicone",
+      "impression tray",
+      "impression material",
+      "tray",
+      "vps",
+      "bite",
+      "mould"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Smilers-Grey": {
+    "tags": [
+      "smilers",
+      "grey",
+      "gray",
+      "teeth",
+      "smile",
+      "denture teeth",
+      "lab"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Solventum": {
+    "tags": [
+      "solventum",
+      "3m",
+      "brand",
+      "capsule",
+      "restorative",
+      "materials"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Sonic-Units-and-Inserts": {
+    "tags": [
+      "sonic units",
+      "inserts",
+      "scaler",
+      "sonic",
+      "ultrasonic",
+      "handpiece",
+      "hygiene",
+      "cleaning"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Spares-Accessories": {
+    "tags": [
+      "spares",
+      "accessories",
+      "parts",
+      "replacement",
+      "tubing",
+      "fittings",
+      "hose"
+    ],
+    "categories": [
+      "product"
+    ]
+  },
+  "Product-Categories_Specimen-Cups": {
+    "tags": [
+      "specimen cups",
+      "sample",
+      "urine",
+      "collection",
+      "lab",
+      "containers",
+      "testing"
+    ],
+    "categories": [
+      "product",
+      "medical"
+    ]
+  },
+  "Product-Categories_Surgical": {
+    "tags": [
+      "surgical",
+      "safety glasses",
+      "eye protection",
+      "instrument",
+      "surgery",
+      "ppe",
+      "laser"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_White-Dental-Beauty": {
+    "tags": [
+      "white dental beauty",
+      "brand",
+      "whitening",
+      "syringes",
+      "gel",
+      "cosmetic",
+      "teeth whitening"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Product-Categories_Winged-Sets": {
+    "tags": [
+      "winged sets",
+      "butterfly needle",
+      "infusion set",
+      "needle",
+      "blood draw",
+      "iv",
+      "phlebotomy"
+    ],
+    "categories": [
+      "product",
+      "medical"
+    ]
+  },
+  "Product-Categories_X-Ray": {
+    "tags": [
+      "x-ray",
+      "radiograph",
+      "film",
+      "teeth",
+      "imaging",
+      "bitewing",
+      "sensor",
+      "radiography"
+    ],
+    "categories": [
+      "product",
+      "dental"
+    ]
+  },
+  "Solutions_Operational-Solutions": {
+    "tags": [
+      "operational solutions",
+      "gears",
+      "process",
+      "workflow",
+      "automation",
+      "efficiency",
+      "operations",
+      "cycle"
+    ],
+    "categories": [
+      "solutions",
+      "business"
+    ]
+  },
+  "Solutions_Operational-Solutions-1": {
+    "tags": [
+      "operational solutions",
+      "megaphone",
+      "announcement",
+      "marketing",
+      "people",
+      "outreach",
+      "communication",
+      "network"
+    ],
+    "categories": [
+      "solutions",
+      "business"
+    ]
+  },
+  "Team-Schein-Values_Open-Communication": {
+    "tags": [
+      "open communication",
+      "team schein",
+      "values",
+      "speech bubbles",
+      "conversation",
+      "feedback",
+      "chat",
+      "star"
+    ],
+    "categories": [
+      "team-schein",
+      "corporate"
+    ]
   }
 }

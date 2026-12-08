@@ -39,9 +39,9 @@ Configured in `python/pipeline-config.json` → `categories`.
 
 | Folder | Type | Prefix | In GEP sprite | Recolor |
 |---|---|---|---|---|
-| `svg/pictographs` | pictograph | `pictograph_` | yes | single colour → `currentColor` |
-| `svg/ui icons` | UI | `UI_` | yes | single colour → `currentColor` |
-| `svg/wireblocks` | wireblock | `wireblock_` | yes | single colour → `currentColor` |
+| `svg/pictographs` | pictograph | `pictograph_` | yes | single color → `currentColor` |
+| `svg/ui icons` | UI | `UI_` | yes | single color → `currentColor` |
+| `svg/wireblocks` | wireblock | `wireblock_` | yes | single color → `currentColor` |
 | `svg/non-scaling` | background | (full name kept) | no; served from the DAM | none |
 | `svg/tabler` | tabler | (none; ids get `tabler-`) | separate sprite | none (already `currentColor`) |
 
@@ -55,14 +55,14 @@ The public id is the file name without the prefix and `.svg`. Ids must be unique
 - Editor metadata and namespaces (Illustrator, Inkscape, Sketch, Figma) are removed.
 - Referenced internal ids are namespaced to `<publicId>--<id>` so they can't clash inside the sprite; unreferenced ids are dropped.
 - Effective root presentation attributes are moved to a wrapping `<g>` (the sprite drops root attributes).
-- A single fixed colour becomes `currentColor`.
+- A single fixed color becomes `currentColor`.
 - Whitespace between elements is removed.
 - `vector-effect="non-scaling-stroke"` is added to the same elements as the original generator, so strokes keep their weight at any size.
 - A missing `viewBox` is derived only from a numeric `width` and `height`.
 
-**Needs review (allowed, a person confirms):** multicolour art, `currentColor` mixed with a fixed colour (for example white knockouts), live text, exact duplicates of another asset, and visual differences found by the browser check.
+**Needs review (allowed, a person confirms):** multicolor art, `currentColor` mixed with a fixed color (for example white knockouts), live text, exact duplicates of another asset, and visual differences found by the browser check.
 
-**Never done automatically:** guessing a `viewBox`, flattening multicolour art, renaming public ids, deleting assets, editing tags.
+**Never done automatically:** guessing a `viewBox`, flattening multicolor art, renaming public ids, deleting assets, editing tags.
 
 **Limits** (`pipeline-config.json` → `limits`): 300 KB per file, 4,000 elements, depth 40, 300,000 characters of path data, `viewBox` dimensions up to 10,000.
 
@@ -77,6 +77,15 @@ The public id is the file name without the prefix and `.svg`. Ids must be unique
 Tabler uses a 2 px stroke on a 24 px grid, which differs from GEP pictographs. Brand approval is needed before Tabler icons are used on customer-facing pages.
 
 To update: `python python/vendor_tabler.py --version <x.y.z>`, then open a pull request.
+
+## Search data and AI tagging
+
+Two extra files feed the site search. The build validates them (they must be JSON objects of the expected shape), copies them to `dist/` and lists them under `search` in the config:
+
+- `dist/icon-ai.json`: AI-written description, tags, synonyms and categories per asset, made by `python/ai_tags.py`. Human tags in `icon-tags.json` always take precedence.
+- `dist/search-synonyms.json`: groups of interchangeable search words, edited by hand.
+
+`ai_tags.py` renders previews with `tools/render-icons.mjs` (headless Edge or Chrome, `node tools/render-icons.mjs <sprite> <ids.json> <out-dir> [--size N] [--sheet N]`), then calls the Claude API (`claude-opus-5-5`, with server-side fallback to another model if it is overloaded). It needs `pip install -r requirements-ai.txt` and `ant auth login` (or `ANTHROPIC_API_KEY`). It runs locally only; CI never calls the API. Search engine unit tests: `node --test "tests/js/*.test.mjs"`.
 
 ## Figma imports
 

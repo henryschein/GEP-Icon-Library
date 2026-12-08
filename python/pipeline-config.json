@@ -3,6 +3,10 @@
   "sprite_name": "hs-icons-master",
   "source_dir": "svg",
   "tags_file": "dist/icon-tags.json",
+  "search_files": {
+    "ai": "dist/icon-ai.json",
+    "synonyms": "dist/search-synonyms.json"
+  },
   "public_sprite_url": "https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg",
   "background_base_url": "https://assets.henryschein.com/",
   "default_branch": "main",

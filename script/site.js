@@ -22,9 +22,10 @@
         'pictograph-4': ['Business_Handshake-Partner', 'Business_Financial', 'Corporate_Training'],
         'wireblock': ['Business-Concepts_3D', 'Business-Concepts_Connect', 'Business-Concepts_Growth'],
         'ui': ['thumbs-up', 'arrow-circle-right', 'Go-Forward-Fill'],
+        'hero-wire': ['Business-Concepts_Future-Plans', 'Business-Concepts_Connection', 'Business-Concepts_Focus'],
     };
     const SHOWCASE_TYPES = { 'pictograph': 'pictograph', 'pictograph-2': 'pictograph', 'pictograph-3': 'pictograph',
-        'pictograph-4': 'pictograph', 'wireblock': 'wireblock', 'ui': 'UI' };
+        'pictograph-4': 'pictograph', 'wireblock': 'wireblock', 'ui': 'UI', 'hero-wire': 'wireblock' };
 
     let config = null;
 
@@ -98,10 +99,11 @@
     // ---------------------------------------------------------------- library chrome
     function updateCount(tab, shown, query, category) {
         const el = document.getElementById('result-count');
-        if (!el || !config) return;
+        const cfg = config || (typeof currentConfig !== "undefined" ? currentConfig : null);
+        if (!el || !cfg) return;
         const type = TAB_TYPES[tab];
-        const total = config.icons.filter(i => i.type === type).length ||
-            ((config.libraries || []).find(l => l.type === type) || {}).count || 0;
+        const total = cfg.icons.filter(i => i.type === type).length ||
+            ((cfg.libraries || []).find(l => l.type === type) || {}).count || 0;
         const filtered = (query && query.trim()) || (category && category !== 'all');
         el.textContent = filtered
             ? `${shown.toLocaleString()} of ${plural(type, total)} match`
@@ -191,6 +193,13 @@
 
     document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('explore-library')?.addEventListener('click', explore);
+        // Small screens: facets fold away behind a "Filters" button.
+        const toggle = document.getElementById('filters-toggle');
+        toggle?.addEventListener('click', () => {
+            const bar = document.getElementById('filter-container');
+            const open = bar.classList.toggle('show-facets');
+            toggle.setAttribute('aria-expanded', String(open));
+        });
         // Focus handling for the existing modals, without changing how they open or close.
         wrap('openHelpModal', (opener) => activate('help-modal', opener));
         wrap('closeHelpModal', () => restore('help-modal'));

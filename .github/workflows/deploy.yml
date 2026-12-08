@@ -73,6 +73,9 @@ jobs:
       - name: Unit tests
         run: python -m pytest -q tests/python
 
+      - name: Search engine tests
+        run: node --test "tests/js/*.test.mjs"
+
       - name: Browser smoke test
         run: node tests/browser/smoke.mjs _site
 
