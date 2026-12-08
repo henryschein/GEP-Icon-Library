@@ -1,8 +1,8 @@
 // Browser smoke test for the built site.
 // usage: node tests/browser/smoke.mjs <site-dir> [screenshot-dir]
 // Serves <site-dir> under /gep-icon-library/ (like a GitHub Pages project site) to prove URLs are
-// subpath-safe, then checks the hero, cards, search, tabs, copy, keyboard focus, three viewport
-// sizes and reduced motion. Exits 0 on success, 1 on failure, 0 with a notice if no browser exists.
+// subpath-safe, then checks the hero, cards, search, filters (rail, chips and the mobile drawer),
+// tabs, copy, the implementation guide, keyboard focus, three viewport sizes and reduced motion. Exits 0 on success, 1 on failure, 0 with a notice if no browser exists.
 import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
@@ -65,6 +65,7 @@ try {
         stats: document.getElementById('hero-stats').textContent,
         showcaseW: Math.round(box.width),
         code: document.getElementById('showcase-code').textContent,
+        guide: document.getElementById('guide-example').textContent,
         h1: document.querySelectorAll('h1').length,
       };
     })()`);
@@ -73,6 +74,7 @@ try {
     if (label === 'desktop') {
       check('hero stats come from data', /\d/.test(m.stats) && /pictograph/.test(m.stats), m.stats);
       check('showcase snippet shows real markup', /<use href=".*#[\w-]+"><\/use>/.test(m.code));
+      check('guide example shows real markup', /<use href=".*#[\w-]+"><\/use>/.test(m.guide));
       check('exactly one h1', m.h1 === 1);
     }
     if (shots) {
@@ -128,12 +130,30 @@ try {
   check('search state is in the URL', /[?&]q=drill/.test(await page.eval('location.search')));
   await page.eval(`resetFilters()`);
   await page.sleep(100);
-  const chip = await page.eval(`(() => { const b = document.querySelector('#category-chips .chip'); b.click(); return b.dataset.category; })()`);
+  const chip = await page.eval(`(() => { const b = document.querySelector('#category-chips input[type=checkbox]'); b.click(); return b.dataset.category; })()`);
   await page.sleep(150);
-  const chipState = await page.eval(`({ pressed: document.querySelector('#category-chips [data-category="${chip}"]').getAttribute('aria-pressed'),
+  const chipState = await page.eval(`({ checked: document.querySelector('#category-chips [data-category="${chip}"]').checked,
     n: filteredIconsGlobal.length, all: currentConfig.icons.filter(i => i.type === 'pictograph').length })`);
-  check('category chips filter', chipState.pressed === 'true' && chipState.n > 0 && chipState.n < chipState.all, `${chip}: ${chipState.n}/${chipState.all}`);
+  check('category checkboxes filter', chipState.checked && chipState.n > 0 && chipState.n < chipState.all, `${chip}: ${chipState.n}/${chipState.all}`);
+
+  // Active filter chips stay in sync with the rail; Clear filters keeps the search, Reset all clears it
+  await page.eval(`(() => { const i = document.getElementById('search-input'); i.value = 'glove'; runFilters(); })()`);
+  await page.sleep(150);
+  const chips = await page.eval(`[...document.querySelectorAll('#active-filters .filter-chip')].map(b => b.getAttribute('aria-label'))`);
+  check('active filter chip has an accessible label', chips.length === 1 && /^Remove filter: /.test(chips[0]), chips.join(', '));
+  await page.eval(`document.querySelector('#active-filters .filter-chip').click()`);
+  await page.sleep(150);
+  const unchecked = await page.eval(`({ boxes: document.querySelectorAll('#category-chips input:checked').length, chips: document.querySelectorAll('#active-filters .filter-chip').length, q: document.getElementById('search-input').value })`);
+  check('removing a chip unchecks the rail and keeps the search', unchecked.boxes === 0 && unchecked.chips === 0 && unchecked.q === 'glove', JSON.stringify(unchecked));
+  await page.eval(`(() => { document.querySelector('#category-chips input[type=checkbox]').click(); })()`);
+  await page.sleep(100);
+  await page.eval(`document.getElementById('clear-filters').click()`);
+  await page.sleep(150);
+  const cleared = await page.eval(`({ boxes: document.querySelectorAll('#category-chips input:checked').length, q: document.getElementById('search-input').value, hidden: document.getElementById('clear-filters').hidden })`);
+  check('Clear filters keeps the search text', cleared.boxes === 0 && cleared.q === 'glove' && cleared.hidden, JSON.stringify(cleared));
   await page.eval(`resetFilters()`);
+  await page.sleep(100);
+  check('Reset all clears the search', (await page.eval(`document.getElementById('search-input').value`)) === '');
   await page.eval(`document.body.focus()`);
   await page.key('/', 'Slash', 191);
   await page.sleep(50);
@@ -170,8 +190,8 @@ try {
     return text;
   })()`);
   check('copy button copies <use> markup', !!copied && /<use[^>]+#/.test(copied), (copied || '').slice(0, 80).replace(/\s+/g, ' '));
-  const copyBtn = await page.eval(`(() => { const b = document.querySelector('#pictograph-grid .card .copy-btn'); return { icon: !!b.querySelector('.copy-icon'), text: b.textContent.trim(), copied: b.classList.contains('copied') }; })()`);
-  check('copy button confirms and keeps its icon', copyBtn.icon && copyBtn.copied && /copied/i.test(copyBtn.text), JSON.stringify(copyBtn));
+  const copyBtn = await page.eval(`(() => { const b = document.querySelector('#pictograph-grid .card .copy-btn'); return { text: b.textContent.trim(), copied: b.classList.contains('copied') }; })()`);
+  check('copy button confirms', copyBtn.copied && /copied/i.test(copyBtn.text), JSON.stringify(copyBtn));
 
   // Card controls: color picker by keyboard, border switch without layout shift
   const card = `document.querySelector('#pictograph-grid .card')`;
@@ -187,11 +207,25 @@ try {
   await page.eval(`${card}.querySelector('.color-picker-button').click()`);
   await page.key('Escape', 'Escape', 27);
   check('Escape closes the color picker', (await page.eval(`${card}.querySelector('.color-picker-button').getAttribute('aria-expanded')`)) === 'false');
-  const border = await page.eval(`(() => { const c = ${card}; const h0 = c.querySelector('.code-block').offsetHeight; c.querySelector('input[role=switch]').click(); return { h0, h1: c.querySelector('.code-block').offsetHeight, code: c.querySelector('code').textContent.includes('hs-pictograph-border'), preview: c.querySelector('.preview-area svg').classList.contains('hs-pictograph-border') }; })()`);
-  check('border switch updates preview and snippet without resizing the card', border.code && border.preview && border.h0 === border.h1, JSON.stringify(border));
+  const border = await page.eval(`(() => { const c = ${card}; const h0 = c.querySelector('.code-block').offsetHeight; c.querySelector('input[id^="border-"]').click(); return { h0, h1: c.querySelector('.code-block').offsetHeight, code: c.querySelector('code').textContent.includes('hs-pictograph-border'), preview: c.querySelector('.preview-area svg').classList.contains('hs-pictograph-border') }; })()`);
+  check('Add border updates preview and snippet without resizing the card', border.code && border.preview && border.h0 === border.h1, JSON.stringify(border));
+
+  // Implementation guide: a dialog with the master CSS and sprite details
+  await page.eval(`document.getElementById('guide-btn').focus(); document.getElementById('guide-btn').click()`);
+  await page.sleep(150);
+  const guide = await page.eval(`({ open: document.getElementById('guide-modal').style.display === 'flex', focus: document.getElementById('guide-modal').contains(document.activeElement),
+    sprite: /\.svg/.test(document.getElementById('sprite-info').textContent), css: document.getElementById('master-css-code').textContent.length > 100 })`);
+  check('implementation guide opens with CSS and sprite info', guide.open && guide.focus && guide.sprite && guide.css, JSON.stringify(guide));
+  const cssCopy = await page.eval(`(async () => { let n = 0; navigator.clipboard.writeText = async (t) => { n = t.length; };
+    document.getElementById('copy-master-css').click(); await new Promise(r => setTimeout(r, 200));
+    return { n, label: document.getElementById('copy-master-css').textContent.trim() }; })()`);
+  check('Copy master CSS copies the collapsed stylesheet', cssCopy.n > 100 && /copied/i.test(cssCopy.label), JSON.stringify(cssCopy));
+  await page.key('Escape', 'Escape', 27);
+  await page.sleep(100);
+  check('guide closes and restores focus', await page.eval(`document.getElementById('guide-modal').style.display === 'none' && document.activeElement.id === 'guide-btn'`));
 
   // Keyboard: the help modal opens from the hero, traps focus, Escape closes and restores focus
-  await page.eval(`document.querySelector('.hero-btn-secondary').focus()`);
+  await page.eval(`document.getElementById('about-btn').focus()`);
   await page.key('Enter', 'Enter', 13);
   const helpFocused = await page.waitFor(`document.getElementById('help-modal').contains(document.activeElement)`, 10000).catch(() => false);
   check('help modal takes focus', helpFocused, helpFocused ? '' : await page.eval(`JSON.stringify({ display: document.getElementById('help-modal').style.display, active: document.activeElement.outerHTML.slice(0, 80) })`));
@@ -199,14 +233,35 @@ try {
   check('focus stays in the modal', await page.eval(`document.getElementById('help-modal').contains(document.activeElement)`));
   await page.key('Escape', 'Escape', 27);
   await page.sleep(100);
-  check('Escape closes and restores focus', await page.eval(`document.getElementById('help-modal').style.display === 'none' && document.activeElement.classList.contains('hero-btn-secondary')`));
+  check('Escape closes and restores focus', await page.eval(`document.getElementById('help-modal').style.display === 'none' && document.activeElement.id === 'about-btn'`));
   check('no contributor entry points on the site', await page.eval(`!/contribute/i.test(document.body.innerText)`));
 
   // Help modal still opens from the header button
-  await page.eval(`document.querySelector('.hero-btn-secondary').click()`);
+  await page.eval(`document.getElementById('about-btn').click()`);
   await page.sleep(100);
   check('help modal opens', await page.eval(`document.getElementById('help-modal').style.display === 'flex'`));
   await page.key('Escape', 'Escape', 27);
+
+  // Below 1024px the same filter panel becomes a drawer
+  await page.viewport(390, 844, { reducedMotion: true });
+  await page.goto(base);
+  await page.waitFor(`document.querySelectorAll('#pictograph-grid .card').length > 0`);
+  check('mobile: filter rail is hidden until opened', await page.eval(`getComputedStyle(document.getElementById('filter-panel')).visibility === 'hidden'`));
+  await page.eval(`document.getElementById('filters-toggle').focus(); document.getElementById('filters-toggle').click()`);
+  await page.sleep(100);
+  const drawer = await page.eval(`({ open: document.getElementById('filter-panel').classList.contains('is-open'), focus: document.activeElement.id,
+    modal: document.getElementById('filter-panel').getAttribute('aria-modal'), lock: document.body.style.overflow })`);
+  check('mobile: Filters opens the drawer and moves focus', drawer.open && drawer.focus === 'filters-close' && drawer.modal === 'true' && drawer.lock === 'hidden', JSON.stringify(drawer));
+  await page.key('Tab', 'Tab', 9, 8);
+  check('mobile: focus stays in the drawer', await page.eval(`document.getElementById('filter-panel').contains(document.activeElement)`));
+  await page.eval(`document.querySelector('#category-chips input[type=checkbox]').click()`);
+  await page.sleep(100);
+  check('mobile: Filters button shows the active count', (await page.eval(`document.getElementById('filter-count').textContent`)) === '1');
+  await page.key('Escape', 'Escape', 27);
+  await page.sleep(100);
+  const closed = await page.eval(`({ open: document.getElementById('filter-panel').classList.contains('is-open'), focus: document.activeElement.id, lock: document.body.style.overflow })`);
+  check('mobile: Escape closes the drawer and restores focus', !closed.open && closed.focus === 'filters-toggle' && closed.lock === '', JSON.stringify(closed));
+  check('mobile: no horizontal overflow with filters', (await page.eval(`document.documentElement.scrollWidth - innerWidth`)) <= 0);
 
   const errors = page.consoleErrors.filter(e => !/favicon|runtime.lastError/.test(e));
   check('no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));

@@ -17,16 +17,15 @@
         @font-face {
             font-family: "Azo Sans Regular";
             src: url('https://assets.henryschein.com/AzoSans-Regular.woff2') format("woff2");
-            font-display: block;
+            font-display: swap;
         }
 
         @font-face {
             font-family: "Azo Sans Bold";
             src: url('https://assets.henryschein.com/AzoSans-Bold.woff2') format("woff2");
-            font-display: block;
+            font-display: swap;
         }
     </style>
-    <link rel="stylesheet" href="./styles/hs-bootstrap.css?v=20260709">
     <link rel="stylesheet" href="./styles/main.css?v=20260709">
     <link rel="stylesheet" href="./styles/site.css?v=20260709">
     <script src="./script/highlight.js?v=20260709"></script>
@@ -59,7 +58,7 @@
                 </p>
                 <div class="hero-actions">
                     <a class="hero-btn hero-btn-primary" href="#library" id="explore-library">Explore the library</a>
-                    <button type="button" class="hero-btn hero-btn-secondary" onclick="openHelpModal(this)">How it works</button>
+                    <button type="button" class="hero-btn hero-btn-secondary" id="about-btn" onclick="openHelpModal(this)">How it works</button>
                 </div>
                 <p class="hero-stats" id="hero-stats" hidden></p>
             </div>
@@ -109,29 +108,182 @@
         </div>
     </header>
 
-    <section class="setup-bar" id="implementation" aria-labelledby="setup-title">
-        <h2 class="visually-hidden" id="setup-title">Using the library in a page</h2>
-        <ol class="setup-steps">
-            <li class="setup-step">
-                <span class="step-num" aria-hidden="true">1</span>
-                <div class="step-text">
-                    <strong>Add the master CSS once</strong>
-                    <span>Sizes and <code class="inline-code">hs-*</code> color classes for every asset.</span>
+    <div class="controls" hidden>
+        <label for="config-file">Config File (relative to this HTML file):</label>
+        <input type="text" id="config-file" value="./dist/hs-icons-master-config.json?v=20260709"
+               placeholder="e.g., hs-icons-master-config.json">
+        <button onclick="loadConfig()">Load Sprite</button>
+    </div>
+
+    <div id="error-container" class="shell"></div>
+    <div id="sprite-container" style="display: none;"></div>
+
+    <main id="library" class="shell workspace" tabindex="-1">
+        <!-- One set of filter controls: a rail on wide screens, a drawer (dialog) below 1024px. -->
+        <aside class="filter-panel" id="filter-panel" aria-labelledby="filters-title">
+            <div class="filter-panel-head">
+                <h2 class="filter-panel-title" id="filters-title">Filters</h2>
+                <button type="button" class="text-btn" id="clear-filters" onclick="clearFilters()" hidden>Clear filters</button>
+                <button type="button" class="icon-btn filter-panel-close" id="filters-close" aria-label="Close filters">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                </button>
+            </div>
+
+            <div class="filter-panel-body" id="filter-container" hidden>
+                <div class="facet" id="facet-collection">
+                    <label class="facet-title" for="collection-filter">Collection</label>
+                    <select id="collection-filter" onchange="filterIcons()"><option value="all">All collections</option></select>
                 </div>
-                <button type="button" class="setup-btn" onclick="copyToClipboard('master-css-code', this)">Copy master CSS</button>
-            </li>
-            <li class="setup-step">
-                <span class="step-num" aria-hidden="true">2</span>
-                <div class="step-text">
-                    <strong>Reference assets from the sprite</strong>
-                    <span id="sprite-info">Loading sprite information...</span>
+                <div class="facet" id="facet-palette">
+                    <label class="facet-title" for="palette-filter">Color</label>
+                    <select id="palette-filter" onchange="filterIcons()">
+                        <option value="all">Any</option>
+                        <option value="mono">Single color (recolorable)</option>
+                        <option value="multi">Multicolor</option>
+                    </select>
                 </div>
-            </li>
-        </ol>
-        <details class="setup-css">
-            <summary>View the master CSS</summary>
-            <div class="code-block">
-                <code id="master-css-code" style="max-height: 280px; overflow-y: auto;">
+                <div class="facet" id="facet-style" hidden>
+                    <label class="facet-title" for="style-filter">Style</label>
+                    <select id="style-filter" onchange="filterIcons()">
+                        <option value="all">Outline and filled</option>
+                        <option value="outline">Outline</option>
+                        <option value="filled">Filled</option>
+                    </select>
+                </div>
+                <div class="facet" id="facet-shape" hidden>
+                    <label class="facet-title" for="shape-filter">Shape</label>
+                    <select id="shape-filter" onchange="filterIcons()">
+                        <option value="all">Any</option>
+                        <option value="square">Square</option>
+                        <option value="wide">Wide</option>
+                        <option value="tall">Tall</option>
+                    </select>
+                </div>
+                <div class="facet" id="facet-background" hidden>
+                    <label class="check"><input type="checkbox" id="background-filter" onchange="filterIcons()"><span>Has a background version</span></label>
+                </div>
+
+                <fieldset class="facet facet-categories" id="category-chips-wrap" hidden>
+                    <legend class="facet-title">Categories</legend>
+                    <p class="facet-hint" id="category-hint">Matches any selected category. Counts reflect the current search and filters.</p>
+                    <div class="check-list" id="category-chips" aria-describedby="category-hint"></div>
+                    <button type="button" class="text-btn facet-more" id="category-more" aria-expanded="false" aria-controls="category-chips" onclick="toggleCategoryList()" hidden>Show all categories</button>
+                </fieldset>
+
+                <div class="facet facet-maintenance">
+                    <label class="check"><input type="checkbox" id="untagged-filter" onchange="filterIcons()"><span>Only assets missing tags</span></label>
+                </div>
+            </div>
+        </aside>
+        <div class="filter-scrim" id="filter-scrim" hidden></div>
+
+        <section class="results" aria-labelledby="library-title">
+            <div class="results-head">
+                <div>
+                    <h2 class="library-title" id="library-title">Library</h2>
+                    <p class="library-count" id="result-count" aria-live="polite"></p>
+                </div>
+                <button type="button" class="btn" id="guide-btn" onclick="openGuideModal(this)">Implementation guide</button>
+            </div>
+
+            <nav class="tab-navigation" id="tab-navigation" style="display: none;" aria-label="Asset family">
+                <button type="button" class="tab-btn active" aria-pressed="true" onclick="return switchTab('pictograph');"><span class="tab-label">Pictographs</span></button>
+                <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('ui');"><span class="tab-label">UI icons</span></button>
+                <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('wireblock');"><span class="tab-label">Wireblocks</span></button>
+                <button type="button" class="tab-btn" aria-pressed="false" id="tabler-tab-btn" onclick="return switchTab('tabler');" hidden><span class="tab-label">Tabler icons</span></button>
+            </nav>
+
+            <div class="toolbar" role="search" aria-label="Search the library">
+                <div class="search-field">
+                    <label class="visually-hidden" for="search-input">Search</label>
+                    <svg class="search-field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+                    <input type="search" id="search-input" placeholder="Search icons, tags, or descriptions"
+                           oninput="filterIcons()" autocomplete="off" spellcheck="false">
+                    <kbd class="search-key" aria-hidden="true">/</kbd>
+                    <button type="button" class="icon-btn search-help" id="search-help" aria-expanded="false" aria-controls="search-tips" aria-label="Search tips">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4M12 16.8v.2"/></svg>
+                    </button>
+                </div>
+                <button type="button" class="btn filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filter-panel">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+                    Filters <span class="filter-count" id="filter-count" hidden></span>
+                </button>
+                <div class="toolbar-field">
+                    <label for="sort-filter">Sort by</label>
+                    <select id="sort-filter" onchange="filterIcons()">
+                        <option value="relevance">Best match</option>
+                        <option value="az">Name A–Z</option>
+                        <option value="za">Name Z–A</option>
+                        <option value="collection">Collection</option>
+                    </select>
+                </div>
+                <div class="toolbar-field">
+                    <label for="page-size-filter">Show</label>
+                    <select id="page-size-filter" onchange="updatePageSize()">
+                        <option value="20" selected>20</option>
+                        <option value="50">50</option>
+                        <option value="100">100</option>
+                        <option value="200">200</option>
+                        <option value="all">All</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="search-tips" id="search-tips" hidden>
+                <p>Search matches names, tags, descriptions and related words, and forgives small typos.</p>
+                <ul>
+                    <li><code class="inline-code">"oral hygiene"</code> matches an exact phrase.</li>
+                    <li><code class="inline-code">glove -surgical</code> leaves out a word.</li>
+                    <li>Press <kbd>/</kbd> to jump to search and <kbd>Esc</kbd> to clear it.</li>
+                </ul>
+            </div>
+
+            <div class="results-status">
+                <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+                <div class="related-tags" id="related-tags" hidden></div>
+                <div class="active-filters" id="active-filters" hidden></div>
+            </div>
+
+            <div id="pictograph-tab" class="tab-content active">
+                <div id="pictograph-grid" class="grid"></div>
+            </div>
+            <div id="ui-tab" class="tab-content">
+                <div id="ui-grid" class="grid"></div>
+            </div>
+            <div id="wireblock-tab" class="tab-content">
+                <div id="wireblock-grid" class="grid"></div>
+            </div>
+            <!-- Tabler: third-party set, loaded on first use -->
+            <div id="tabler-tab" class="tab-content">
+                <p class="library-note" id="tabler-note"></p>
+                <div id="tabler-grid" class="grid"></div>
+            </div>
+
+            <div id="no-results" class="no-results" style="display: none;">
+                <h3>No matching assets</h3>
+                <p>Try different words, or remove a filter.</p>
+                <button type="button" onclick="resetFilters()" class="btn">Reset search and filters</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Implementation guide -->
+    <div id="guide-modal" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+        <div class="modal-content guide-modal-content">
+            <div class="modal-header">
+                <h2 id="guide-title">Implementation guide</h2>
+                <button class="modal-close" onclick="closeGuideModal()" aria-label="Close">&times;</button>
+            </div>
+            <div class="modal-body guide-body">
+                <ol class="guide-steps">
+                    <li>
+                        <h3>Add the master CSS once</h3>
+                        <p>It sets asset sizes and the <code class="inline-code">hs-*</code> color classes.</p>
+                        <button type="button" class="btn btn-primary" id="copy-master-css" onclick="copyToClipboard('master-css-code', this)"><span class="btn-text" aria-live="polite">Copy master CSS</span></button>
+                        <details class="guide-css">
+                            <summary>View master CSS</summary>
+                            <div class="code-block">
+                                <code id="master-css-code">
 /* ==========================================================================
  GEP ICON SYSTEM - Master CSS
  ========================================================================== */
@@ -278,142 +430,22 @@
  .hs-bg-black        { background-color: #000000; }
  .hs-bg-white        { background-color: #FFFFFF; }
                 </code>
-            </div>
-        </details>
-    </section>
-
-    <div class="controls" hidden>
-        <label for="config-file">Config File (relative to this HTML file):</label>
-        <input type="text" id="config-file" value="./dist/hs-icons-master-config.json?v=20260709"
-               placeholder="e.g., hs-icons-master-config.json">
-        <button onclick="loadConfig()">Load Sprite</button>
-    </div>
-
-    <div id="error-container"></div>
-    <div id="sprite-container" style="display: none;"></div>
-
-
-    <main id="library" class="library" aria-labelledby="library-title" tabindex="-1">
-    <div class="library-head">
-        <div>
-            <h2 class="library-title" id="library-title">Browse the library</h2>
-            <p class="library-count" id="result-count" aria-live="polite"></p>
-        </div>
-    </div>
-
-    <!-- Tab Navigation -->
-    <div class="tab-navigation" id="tab-navigation" style="display: none;" aria-label="Asset type">
-        <button type="button" class="tab-btn active" aria-pressed="true" onclick="return switchTab('pictograph');"><span class="tab-label">Pictographs</span></button>
-        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('ui');"><span class="tab-label">UI Icons</span></button>
-        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('wireblock');"><span class="tab-label">Wireblocks</span></button>
-        <button type="button" class="tab-btn" aria-pressed="false" id="tabler-tab-btn" onclick="return switchTab('tabler');" hidden><span class="tab-label">Tabler Icons</span></button>
-    </div>
-
-    <!-- Filter Bar (appears below tabs) -->
-    <div id="filter-container" class="filter-bar" style="display: none;" role="search" aria-label="Search and filter assets">
-        <div class="filter-row">
-            <div class="filter-group filter-search">
-                <label for="search-input">Search</label>
-                <div class="search-box">
-                    <svg class="search-box-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                    <input class="filter-input" type="search" id="search-input" placeholder="Search by meaning: tooth cleaning, payment, x-ray..."
-                           oninput="filterIcons()" autocomplete="off" spellcheck="false" aria-describedby="search-tips">
-                    <kbd class="search-key" aria-hidden="true">/</kbd>
-                </div>
-                <p class="search-tips" id="search-tips">Matches names, tags, descriptions and related words, and forgives typos. Use <code class="inline-code">"quotes"</code> for an exact phrase and <code class="inline-code">-word</code> to exclude.</p>
-            </div>
-            <div class="filter-group filter-compact">
-                <label for="sort-filter">Sort</label>
-                <select id="sort-filter" onchange="filterIcons()">
-                    <option value="relevance">Best match</option>
-                    <option value="az">Name A–Z</option>
-                    <option value="za">Name Z–A</option>
-                    <option value="collection">Collection</option>
-                </select>
-            </div>
-            <div class="filter-group filter-compact">
-                <label for="page-size-filter">Show</label>
-                <select id="page-size-filter" onchange="updatePageSize()">
-                    <option value="20" selected>20 items</option>
-                    <option value="50">50 items</option>
-                    <option value="100">100 items</option>
-                    <option value="200">200 items</option>
-                    <option value="all">Show All</option>
-                </select>
+                            </div>
+                        </details>
+                    </li>
+                    <li>
+                        <h3>Reference assets from the sprite</h3>
+                        <p id="sprite-info">Loading sprite information...</p>
+                    </li>
+                    <li>
+                        <h3>Copy an asset's markup</h3>
+                        <p>Each card's <strong>Copy</strong> button gives markup like this, with the color and border you chose:</p>
+                        <div class="code-block"><code id="guide-example"></code></div>
+                    </li>
+                </ol>
             </div>
         </div>
-
-        <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="facet-row category-chips-wrap">Filters</button>
-        <div class="filter-row filter-facets" id="facet-row">
-            <div class="filter-group facet" id="facet-collection">
-                <label for="collection-filter">Collection</label>
-                <select id="collection-filter" onchange="filterIcons()"><option value="all">All collections</option></select>
-            </div>
-            <div class="filter-group facet" id="facet-palette">
-                <label for="palette-filter">Color</label>
-                <select id="palette-filter" onchange="filterIcons()">
-                    <option value="all">Any</option>
-                    <option value="mono">Single color (recolorable)</option>
-                    <option value="multi">Multicolor</option>
-                </select>
-            </div>
-            <div class="filter-group facet" id="facet-style" hidden>
-                <label for="style-filter">Style</label>
-                <select id="style-filter" onchange="filterIcons()">
-                    <option value="all">Outline and filled</option>
-                    <option value="outline">Outline</option>
-                    <option value="filled">Filled</option>
-                </select>
-            </div>
-            <div class="filter-group facet" id="facet-shape" hidden>
-                <label for="shape-filter">Shape</label>
-                <select id="shape-filter" onchange="filterIcons()">
-                    <option value="all">Any</option>
-                    <option value="square">Square</option>
-                    <option value="wide">Wide</option>
-                    <option value="tall">Tall</option>
-                </select>
-            </div>
-            <div class="filter-group facet facet-toggles">
-                <span class="facet-label" aria-hidden="true">Only show</span>
-                <label class="facet-toggle" id="facet-background" hidden><input type="checkbox" id="background-filter" onchange="filterIcons()"> With background version</label>
-                <label class="facet-toggle"><input type="checkbox" id="untagged-filter" onchange="filterIcons()"> Missing tags</label>
-            </div>
-        </div>
-
-        <fieldset class="filter-row category-chips" id="category-chips-wrap">
-            <legend>Categories <span class="legend-note">(pick any)</span></legend>
-            <div class="chip-list" id="category-chips"></div>
-        </fieldset>
-
-        <div class="filter-row filter-status">
-            <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
-            <div class="related-tags" id="related-tags" hidden></div>
-            <button type="button" class="clear-filters" id="clear-filters" onclick="resetFilters()" hidden>Clear search and filters</button>
-        </div>
     </div>
-
-    <!-- Pictographs Tab -->
-    <div id="pictograph-tab" class="tab-content active">
-        <div id="pictograph-grid" class="grid"></div>
-    </div>
-
-    <!-- UI Icons Tab -->
-    <div id="ui-tab" class="tab-content">
-        <div id="ui-grid" class="grid"></div>
-    </div>
-
-    <!-- Wireblocks Tab -->
-    <div id="wireblock-tab" class="tab-content">
-        <div id="wireblock-grid" class="grid"></div>
-    </div>
-
-    <!-- Tabler Icons Tab (third-party set, loaded on first use) -->
-    <div id="tabler-tab" class="tab-content">
-        <p class="library-note" id="tabler-note"></p>
-        <div id="tabler-grid" class="grid"></div>
-    </div>
-    </main>
 
     <!-- Background Generator Modal -->
     <div id="background-modal" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -437,7 +469,7 @@
             <div class="modal-body help-modal-body">
                 <div class="help-section">
                     <h3>What is this tool?</h3>
-                    <p>The GEP Icon Library is the single source of truth for the Henry Schein Global eCommerce Platform (GEP) icon set. It brings pictographs, UI icons and wireblocks together in one searchable interface, served from a single SVG sprite. The counts at the top of the page come straight from the published sprite.</p>
+                    <p>The GEP Icon Library is the single source of truth for the Henry Schein Global eCommerce Platform (GEP) icon set. It brings pictographs, UI icons and wireblocks together in one searchable interface, served from a single SVG sprite. The asset counts on the page come straight from the published sprite.</p>
                 </div>
 
                 <div class="help-section">
@@ -504,9 +536,9 @@
                     <ol>
                         <li><strong>Browse:</strong> Use the tabs to switch between asset types.</li>
                         <li><strong>Search:</strong> Type keywords in the search box—JSON-based tagging ensures accurate, fast results.</li>
-                        <li><strong>Filter:</strong> Use the category dropdown to narrow results by specific use cases.</li>
-                        <li><strong>Preview:</strong> Click any icon to view it in different sizes and colors.</li>
-                        <li><strong>Copy Code:</strong> Click "Copy SVG Code" to get production-ready markup with proper classes and structure.</li>
+                        <li><strong>Filter:</strong> Use the filters beside the results to narrow by collection, color and category.</li>
+                        <li><strong>Preview:</strong> Pick a brand color on any card to preview the asset in it.</li>
+                        <li><strong>Copy code:</strong> Use a card's <strong>Copy</strong> button to get production-ready markup with the right classes.</li>
                         <li><strong>Customize:</strong> Change the color by modifying the CSS class (e.g., <code>hs-blue</code>, <code>hs-green</code>, <code>hs-red</code>). One icon, infinite colors.</li>
                     </ol>
                 </div>
@@ -522,7 +554,7 @@
                         <li><strong>Color Classes:</strong> 30+ color variations across 6 brand colors, each with shade and tint levels. Examples: <code>.hs-blue</code>, <code>.hs-blue-s1</code> (shade), <code>.hs-blue-t1</code> through <code>.hs-blue-t4</code> (tints)</li>
                         <li><strong>Grayscale Options:</strong> <code>.hs-dark-gray</code>, <code>.hs-gray</code>, <code>.hs-light-gray-1</code>, <code>.hs-light-gray-2</code>, <code>.hs-black</code>, and <code>.hs-white</code> for neutral applications.</li>
                     </ul>
-                    <p>Copy the master CSS from the setup bar below the header and include it in your project's stylesheet. The CSS is optimized for performance and adheres to GEP standards.</p>
+                    <p>Copy the master CSS from the <strong>Implementation guide</strong> beside the library heading and include it in your project's stylesheet.</p>
                 </div>
 
                 <div class="help-section help-footer">
@@ -533,14 +565,6 @@
     </div>
 
 
-    <div id="no-results" class="no-results-container" style="display: none;">
-        <div class="no-results-content">
-            <img alt="" src="https://cd.henryschein.com/-/media/feature/henryschein/accountmanagement/dashboard/nodatafounddesign/nodatafoundicon.svg?h=104&amp;iar=0&amp;w=104&amp;hash=5A176C8A596314980D03AA13177D8874" />
-            <h3>No icons found</h3>
-            <p>Try adjusting your search or filters to find what you're looking for.</p>
-            <button onclick="resetFilters()" class="reset-link">Clear all filters</button>
-        </div>
-    </div>
     <button id="backToTop" class="back-to-top" title="Go to top" aria-label="Back to top">
         <span class="icon-arrow"></span>
     </button>

@@ -362,8 +362,9 @@ function getSearchIndex() {
     return searchIndex;
 }
 
+const UPPER_WORDS = new Set(['hs', 'ui', 'ppe', 'asc', 'ems', 'uk', 'us', 'eu', 'cad', 'cam']);
 function titleCase(s) {
-    return String(s).split(/[-\s]+/).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    return String(s).split(/[-\s]+/).map(w => UPPER_WORDS.has(w.toLowerCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 }
 
 function readFilters() {
@@ -422,34 +423,94 @@ function setupFacetsForTab() {
 // Kept for compatibility: called once the config and tags are loaded.
 function setupFilters() {
     setupFacetsForTab();
-    document.getElementById('filter-container').style.display = 'flex';
+    document.getElementById('filter-container').hidden = false;
 }
 
+const CATEGORY_LIMIT = 8;
+let categoriesExpanded = false;
+
+// Categories match with OR (an asset in any selected category). Counts are for the current
+// search and other filters, before the category selection itself is applied.
 function renderCategoryChips(idx, hits) {
     const wrap = document.getElementById('category-chips');
     const counts = new Map();
     hits.forEach(h => idx.docs[h.i].categories.forEach(c => counts.set(c, (counts.get(c) || 0) + 1)));
     selectedCategories.forEach(c => { if (!counts.has(c)) counts.set(c, 0); });
     const list = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-    wrap.replaceChildren(...list.map(([c, n]) => {
+    const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.category : null;
+    const visible = categoriesExpanded ? list : list.filter(([c], i) => i < CATEGORY_LIMIT || selectedCategories.has(c));
+    wrap.replaceChildren(...visible.map(([c, n]) => {
+        const label = document.createElement('label');
+        label.className = 'check';
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.checked = selectedCategories.has(c);
+        input.dataset.category = c;
+        input.addEventListener('change', () => {
+            input.checked ? selectedCategories.add(c) : selectedCategories.delete(c);
+            runFilters();
+        });
+        const name = document.createElement('span');
+        name.textContent = titleCase(c);
+        const count = document.createElement('span');
+        count.className = 'check-count';
+        count.textContent = n.toLocaleString();
+        label.append(input, name, count);
+        return label;
+    }));
+    if (focused) wrap.querySelector(`[data-category="${CSS.escape(focused)}"]`)?.focus();
+    const more = document.getElementById('category-more');
+    more.hidden = list.length <= CATEGORY_LIMIT;
+    more.textContent = categoriesExpanded ? 'Show fewer' : `Show all ${list.length} categories`;
+    more.setAttribute('aria-expanded', String(categoriesExpanded));
+    document.getElementById('category-chips-wrap').hidden = list.length === 0;
+}
+
+function toggleCategoryList() {
+    categoriesExpanded = !categoriesExpanded;
+    runFilters();
+    document.getElementById('category-more').focus();
+}
+
+// Filters other than search and sort, as removable chips. Each entry knows how to undo itself.
+function activeFilterList(f) {
+    const list = [];
+    const optionText = (id) => { const el = document.getElementById(id); return el.options[el.selectedIndex].text.replace(/\s*\(\d[\d,]*\)$/, ''); };
+    const resetSelect = (id) => () => { document.getElementById(id).value = 'all'; };
+    if (f.collection !== 'all') list.push({ label: `Collection: ${optionText('collection-filter')}`, clear: resetSelect('collection-filter') });
+    if (f.palette !== 'all') list.push({ label: `Color: ${optionText('palette-filter')}`, clear: resetSelect('palette-filter') });
+    if (f.style !== 'all') list.push({ label: `Style: ${optionText('style-filter')}`, clear: resetSelect('style-filter') });
+    if (f.shape !== 'all') list.push({ label: `Shape: ${optionText('shape-filter')}`, clear: resetSelect('shape-filter') });
+    if (f.background) list.push({ label: 'Has a background version', clear: () => { document.getElementById('background-filter').checked = false; } });
+    selectedCategories.forEach(c => list.push({ label: titleCase(c), clear: () => selectedCategories.delete(c) }));
+    if (f.untagged) list.push({ label: 'Missing tags', clear: () => { document.getElementById('untagged-filter').checked = false; } });
+    return list;
+}
+
+function renderActiveFilters(list) {
+    const box = document.getElementById('active-filters');
+    box.hidden = list.length === 0;
+    if (!list.length) { box.replaceChildren(); return; }
+    const chips = list.map(item => {
         const b = document.createElement('button');
         b.type = 'button';
-        b.className = 'chip';
-        b.setAttribute('aria-pressed', String(selectedCategories.has(c)));
-        b.dataset.category = c;
-        b.append(titleCase(c), ' ');
-        const count = document.createElement('span');
-        count.className = 'chip-count';
-        count.textContent = n;
-        b.append(count);
+        b.className = 'filter-chip';
+        b.setAttribute('aria-label', `Remove filter: ${item.label}`);
+        b.append(item.label);
+        b.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 7 7 17"/></svg>');
         b.addEventListener('click', () => {
-            selectedCategories.has(c) ? selectedCategories.delete(c) : selectedCategories.add(c);
+            item.clear();
             runFilters();
-            document.querySelector(`#category-chips [data-category="${CSS.escape(c)}"]`)?.focus();
+            (document.querySelector('#active-filters .filter-chip') || document.getElementById('search-input')).focus();
         });
         return b;
-    }));
-    document.getElementById('category-chips-wrap').hidden = list.length === 0;
+    });
+    const clear = document.createElement('button');
+    clear.type = 'button';
+    clear.className = 'text-btn';
+    clear.textContent = 'Clear filters';
+    clear.addEventListener('click', () => { clearFilters(); document.getElementById('search-input').focus(); });
+    box.replaceChildren(...chips, clear);
 }
 
 function renderFeedback(res, f, shown) {
@@ -575,7 +636,13 @@ function runFilters() {
     renderRelated(idx, hits, res);
     updateTabCounts(idx, f.q, f);
     const active = filtersActive(f);
-    document.getElementById('clear-filters').hidden = !active;
+    const applied = activeFilterList(f);
+    renderActiveFilters(applied);
+    document.getElementById('clear-filters').hidden = applied.length === 0;
+    const badge = document.getElementById('filter-count');
+    badge.hidden = applied.length === 0;
+    badge.textContent = applied.length;
+    badge.setAttribute('aria-label', `${applied.length} active`);
     syncUrl(f);
 
     const noResults = document.getElementById('no-results');
@@ -595,16 +662,22 @@ function runFilters() {
     }
 }
 
-// Helper to clear everything
-function resetFilters() {
-    document.getElementById('search-input').value = '';
-    ['sort-filter', 'collection-filter', 'palette-filter', 'style-filter', 'shape-filter'].forEach(id => {
+// Clears the sidebar filters but keeps the search text and sort order.
+function clearFilters() {
+    ['collection-filter', 'palette-filter', 'style-filter', 'shape-filter'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.selectedIndex = 0;
     });
     ['background-filter', 'untagged-filter'].forEach(id => { const el = document.getElementById(id); if (el) el.checked = false; });
     selectedCategories.clear();
     runFilters();
+}
+
+// Clears everything: search, sort and filters.
+function resetFilters() {
+    document.getElementById('search-input').value = '';
+    document.getElementById('sort-filter').selectedIndex = 0;
+    clearFilters();
 }
 
 // Keyboard: "/" jumps to search from anywhere; Escape clears the search box.
@@ -643,7 +716,7 @@ function handleLoadMore() {
     const originalText = btn.innerHTML;
     
     // Quick visual feedback
-    btn.innerHTML = "Loading...";
+    btn.textContent = "Loading…";
     btn.style.opacity = "0.7";
     btn.style.pointerEvents = "none";
 
@@ -716,7 +789,8 @@ function updateLoadMoreButton() {
     
     if (!btn) {
         btn = document.createElement('button');
-        btn.className = 'load-more-btn';
+        btn.type = 'button';
+        btn.className = 'btn load-more-btn';
         btn.onclick = handleLoadMore;
         // Append to tab content (after the grid)
         tabContent.appendChild(btn);
@@ -724,7 +798,7 @@ function updateLoadMoreButton() {
 
     if (remaining > 0) {
         btn.style.display = 'block';
-        btn.innerHTML = `Load More (${remaining} remaining)`;
+        btn.textContent = `Show more (${remaining.toLocaleString()} remaining)`;
     } else {
         btn.style.display = 'none';
     }
@@ -883,7 +957,7 @@ function loadActualContent(card, item) {
                 </div>
 
             <div id="second-wireblock-controls-${safeId}" style="display: none; margin-top: 20px; padding-top: 15px; border-top: 2px dashed #E6EBF1;">
-                <h4 style="margin: 0 0 15px 0; font-size: 13px; font-weight: bold; color: #002F6E; text-transform: uppercase; letter-spacing: 0.5px;">Second Wireblock (::after)</h4>
+                <h4 style="margin: 0 0 15px 0; font-size: 13px; font-weight: bold; color: #002F6E; text-transform: uppercase;">Second Wireblock (::after)</h4>
                 <div class="grid" style="margin-bottom: 0;">
                     <div style="margin-bottom: 15px;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
@@ -966,12 +1040,12 @@ function loadActualContent(card, item) {
                     </div>
                 </div>
             </div>
-            <p class="small mb-0">Put the following CSS into a RichText component within a style tag at the top of your page in Sitecore to apply the background wireblock mask:</p>
+            <p style="margin: 0; font-size: 80%;">Put the following CSS into a RichText component within a style tag at the top of your page in Sitecore to apply the background wireblock mask:</p>
 
-            <div class="code-block">
-                <button class="copy-btn" onclick="copyToClipboard('code-${safeId}', this)">
-                    <svg class="checkmark-svg" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                    <span class="btn-text">Copy CSS</span>
+            <div class="code-block code-dark">
+                <button type="button" class="copy-btn" onclick="copyToClipboard('code-${safeId}', this)">
+                    <svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span class="btn-text" aria-live="polite">Copy CSS</span>
                 </button>
                 <code id="code-${safeId}"></code>
             </div>
@@ -990,57 +1064,47 @@ function loadActualContent(card, item) {
         const isWireblock = item.type === 'wireblock';
         
         card.innerHTML = `
-            <span class="label">${item.id}</span>
-            <div class="type-badge-wrapper"><div class="type-badge ${typeClass}">${typeDisplay}</div></div>
+            <div class="card-head">
+                <span class="label">${item.id.replace(/([_-])/g, '$1<wbr>')}</span>
+                <span class="type-badge ${typeClass}" title="${cardTypeLabel(item)}">${CARD_TYPE_LABELS[item.type] || typeDisplay}</span>
+            </div>
             <div class="preview-area" id="preview-${safeId}" style="color: #0072BC;">
                 <svg><use href="${renderSpriteUrl(item)}#${item.id}"></use></svg>
             </div>
 
             <div class="card-controls">
-                <div class="card-row">
-                    ${createColorPicker(safeId, 'icon', 'hs-blue', 'updateIcon')}
-                    ${item.type === 'pictograph' ? `
-                    <label class="switch" title="Adds the hs-pictograph-border class">
-                        <input type="checkbox" role="switch" id="border-${safeId}" onchange="updateIconBorder('${safeId}')">
-                        <span class="switch-track" aria-hidden="true"></span>
-                        <span class="switch-label">Border</span>
-                    </label>` : ''}
-                </div>
+                ${createColorPicker(safeId, 'icon', 'hs-blue', 'updateIcon')}
+                ${item.type === 'pictograph' ? `
+                <div class="card-check" title="Adds the hs-pictograph-border class">
+                    <input type="checkbox" id="border-${safeId}" aria-labelledby="border-label-${safeId}" onchange="updateIconBorder('${safeId}')">
+                    <span id="border-label-${safeId}">Add border</span>
+                </div>` : ''}
 
                 ${isWireblock ? `
-                <button type="button" class="card-btn card-btn-teal" onclick="openBackgroundGenerator('${item.id}')">
-                    ${ICON_SPARKLE}<span>Generate background</span>
-                </button>` : ''}
+                <button type="button" class="card-btn card-btn-teal card-btn-block" onclick="openBackgroundGenerator('${item.id}')">Generate background</button>` : ''}
 
                 <div class="download-row" role="group" aria-label="Download ${item.id}">
-                    <button type="button" class="card-btn card-btn-primary" onclick="downloadSVG('${item.id}', '${safeId}', this)">
-                        ${ICON_DOWNLOAD}<span class="btn-text">SVG</span>
-                    </button>
+                    <button type="button" class="card-btn card-btn-primary" aria-label="Download SVG" onclick="downloadSVG('${item.id}', '${safeId}', this)"><svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg><span class="btn-text">SVG</span></button>
                     <div class="png-group">
-                        <select id="size-${safeId}" class="png-size" aria-label="PNG size">
-                            <option value="1024">1024 px</option>
-                            <option value="512" selected>512 px</option>
-                            <option value="256">256 px</option>
-                            <option value="128">128 px</option>
-                            <option value="64">64 px</option>
+                        <select id="size-${safeId}" class="png-size" aria-label="PNG size in pixels">
+                            <option value="1024">1024</option>
+                            <option value="512" selected>512</option>
+                            <option value="256">256</option>
+                            <option value="128">128</option>
+                            <option value="64">64</option>
                         </select>
-                        <button type="button" class="card-btn card-btn-dark" onclick="downloadPNG('${item.id}', '${safeId}', this)">
-                            ${ICON_DOWNLOAD}<span class="btn-text">PNG</span>
-                        </button>
+                        <button type="button" class="card-btn card-btn-dark" aria-label="Download PNG" onclick="downloadPNG('${item.id}', '${safeId}', this)"><svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg><span class="btn-text">PNG</span></button>
                     </div>
                 </div>
             </div>
 
-            <div class="code-block">
-                <div class="code-head">
-                    <span class="code-lang">HTML</span>
-                    <button type="button" class="copy-btn" onclick="copyToClipboard('code-${safeId}', this)">
-                        ${ICON_COPY}
-                        <svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        <span class="btn-text" aria-live="polite">Copy</span>
-                    </button>
-                </div>
+            <div class="code-block code-dark">
+                <button type="button" class="copy-btn" aria-label="Copy markup" onclick="copyToClipboard('code-${safeId}', this)">
+                    <svg class="checkmark-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span class="btn-text" aria-live="polite">Copy</span>
+                </button>
                 <code id="code-${safeId}"></code>
+                ${item.type === 'pictograph' ? `<code class="code-ghost" id="code-ghost-${safeId}" aria-hidden="true"></code>` : ''}
             </div>
         `;
         card.classList.remove('is-loading');
@@ -1052,10 +1116,12 @@ function loadActualContent(card, item) {
     }
 }
 
-// Small inline icons for card buttons (stroked with currentColor by CSS).
-const ICON_DOWNLOAD = '<svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>';
-const ICON_COPY = '<svg class="btn-icon copy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
-const ICON_SPARKLE = '<svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>';
+const CARD_TYPE_LABELS = { pictograph: 'Pictograph', UI: 'UI icon', wireblock: 'Wireblock', tabler: 'Tabler icon' };
+function cardTypeLabel(item) {
+    const group = typeof GEPSearch !== 'undefined' ? GEPSearch.groupOf(item) : '';
+    const type = CARD_TYPE_LABELS[item.type] || titleCase(item.type || 'asset');
+    return group ? `${type} · ${titleCase(group)}` : type;
+}
 
 // ---------------------------------------------------------------- color picker
 // The swatch grid is built the first time a picker opens. Building it for every card up front
@@ -1223,6 +1289,10 @@ function updateIcon(id, cls, hex) {
         if (typeof hljs !== 'undefined') {
             hljs.highlightElement(codeElement);
         }
+        // The bordered snippet, laid out invisibly under the real one, keeps the panel at its taller
+        // height so turning Add border on or off never resizes the card.
+        const ghost = document.getElementById(`code-ghost-${safeId}`);
+        if (ghost) ghost.textContent = raw.replace(borderClass, '').replace(`${cls}"`, `${cls} hs-pictograph-border"`);
     }
 }
 
@@ -1743,7 +1813,7 @@ function switchTab(tab, opts = {}) {
 
 function copyToClipboard(id, btn) {
     const el = document.getElementById(id);
-    const textToCopy = el.innerText;
+    const textToCopy = el.textContent; // textContent, not innerText: the master CSS sits in a collapsed <details>
 
     // 1. Try the modern Navigator API
     if (navigator.clipboard && window.isSecureContext) {
@@ -1779,9 +1849,11 @@ function fallbackCopy(text, btn) {
             handleCopySuccess(btn);
         } else {
             console.error('Fallback copy failed');
+            flashButton(btn, 'Copy failed', 'failed');
         }
     } catch (err) {
         console.error('Fallback copy error', err);
+        flashButton(btn, 'Copy failed', 'failed');
     }
 
     document.body.removeChild(textArea);
@@ -2013,6 +2085,26 @@ document.addEventListener('keydown', (e) => {
         closeBackgroundModal();
     }
 });
+// Implementation guide dialog
+function openGuideModal() {
+    document.getElementById('guide-modal').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function closeGuideModal() {
+    document.getElementById('guide-modal').style.display = 'none';
+    document.body.style.overflow = '';
+}
+
+document.addEventListener('click', (e) => {
+    if (e.target === document.getElementById('guide-modal')) closeGuideModal();
+});
+
+document.addEventListener('keydown', (e) => {
+    const guide = document.getElementById('guide-modal');
+    if (e.key === 'Escape' && guide && guide.style.display === 'flex') closeGuideModal();
+});
+
 // Open help/about modal
 function openHelpModal() {
     const modal = document.getElementById('help-modal');

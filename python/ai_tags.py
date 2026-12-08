@@ -218,6 +218,7 @@ def main(argv=None) -> int:
     client = anthropic.Anthropic()
     system = [{"type": "text", "text": system_prompt(vocabulary, tags), "cache_control": {"type": "ephemeral"}}]
     schema = output_schema(vocabulary)
+    saved = 0
     with tempfile.TemporaryDirectory(prefix="gep-ai-") as tmp:
         tmp = Path(tmp)
         render([i["id"] for i in assets], tmp)
@@ -267,9 +268,13 @@ def main(argv=None) -> int:
                     record(ai, item["id"], item, MODEL, vocabulary)
                     got += 1
             save_ai(ai)  # save after every batch so an interrupted run loses nothing
+            saved += got
             cached = getattr(response.usage, "cache_read_input_tokens", 0) or 0
             print(f"Batch {n}/{len(batches)}: {got}/{len(batch)} assets (cache read {cached} tokens)")
-    print(f"Saved {AI_FILE.relative_to(ROOT)}. Next: python python/ai_tags.py --apply, then review the diff.")
+    if not saved:
+        print("Nothing was saved.")
+        return 1
+    print(f"Saved {saved} asset(s) to {AI_FILE.relative_to(ROOT)}. Next: python python/ai_tags.py --apply, then review the diff.")
     return 0
 
 

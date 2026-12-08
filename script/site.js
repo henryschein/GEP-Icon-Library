@@ -1,10 +1,11 @@
-/* Page shell for the GEP Icon Library: hero showcase, live counts, extra icon
-   sets and modal focus handling. Card rendering, filtering and exports live in main.js.
+/* Page shell for the GEP Icon Library: hero showcase, live counts, extra icon sets, the filter
+   drawer on small screens, the search tips disclosure and dialog focus handling. Card rendering, filtering and exports live in main.js.
    main.js calls window.onLibraryConfigLoaded / window.onLibraryFiltered when data changes. */
 (function () {
     'use strict';
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, summary, [tabindex]:not([tabindex="-1"])';
     const TYPE_LABELS = {
         pictograph: ['pictograph', 'pictographs'],
         UI: ['UI icon', 'UI icons'],
@@ -74,7 +75,9 @@
         const code = document.getElementById('showcase-code');
         if (code) {
             const url = snippetSpriteUrl().replace(/^.*\/(dist\/[^/]+)$/, '…/$1');
-            code.textContent = `<svg class="hs-pictograph hs-blue">\n  <use href="${url}#${picks.pictograph}"></use>\n</svg>`;
+            code.textContent = `<svg class="hs-pictograph hs-blue">
+  <use href="${url}#${picks.pictograph}"></use>
+</svg>`;
             if (typeof hljs !== 'undefined') { code.className = 'language-xml'; hljs.highlightElement(code); }
         }
         showcase.hidden = false;
@@ -94,6 +97,15 @@
         if (!parts.length) return;
         el.innerHTML = parts.join('<span class="dot" aria-hidden="true">·</span>');
         el.hidden = false;
+    }
+
+    // Example markup in the implementation guide, with the real sprite URL.
+    function renderGuideExample(cfg) {
+        const code = document.getElementById('guide-example');
+        const id = (cfg.icons.find(i => i.type === 'pictograph') || {}).id;
+        if (!code || !id) return;
+        code.textContent = `<svg class="hs-pictograph hs-blue">\n  <use href="${snippetSpriteUrl()}#${id}"></use>\n</svg>`;
+        if (typeof hljs !== 'undefined') { code.className = 'language-xml'; hljs.highlightElement(code); }
     }
 
     // ---------------------------------------------------------------- library chrome
@@ -133,6 +145,7 @@
         }
     }
 
+    // "Explore the library": scroll to the library and put the cursor in the search box.
     function explore(event) {
         event.preventDefault();
         const target = document.getElementById('library');
@@ -143,9 +156,63 @@
         history.replaceState(null, '', '#library');
     }
 
+    // ---------------------------------------------------------------- filter drawer (below 1024px)
+    // The sidebar element itself becomes a dialog, so there is one set of controls and one state.
+    const drawerQuery = window.matchMedia('(max-width: 1023px)');
+    let drawerOpener = null;
+
+    function drawerOpen() { return document.getElementById('filter-panel').classList.contains('is-open'); }
+
+    function openDrawer() {
+        const panel = document.getElementById('filter-panel');
+        drawerOpener = document.activeElement;
+        panel.classList.add('is-open');
+        panel.setAttribute('role', 'dialog');
+        panel.setAttribute('aria-modal', 'true');
+        document.getElementById('filter-scrim').hidden = false;
+        document.getElementById('filters-toggle').setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('filters-close').focus();
+    }
+
+    function closeDrawer() {
+        const panel = document.getElementById('filter-panel');
+        if (!panel.classList.contains('is-open')) return;
+        panel.classList.remove('is-open');
+        panel.removeAttribute('role');
+        panel.removeAttribute('aria-modal');
+        document.getElementById('filter-scrim').hidden = true;
+        document.getElementById('filters-toggle').setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        if (drawerOpener && document.contains(drawerOpener)) drawerOpener.focus();
+        drawerOpener = null;
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (!drawerOpen()) return;
+        const panel = document.getElementById('filter-panel');
+        if (e.key === 'Escape' && !document.querySelector('.color-dropdown.open')) { e.preventDefault(); closeDrawer(); return; }
+        if (e.key !== 'Tab') return;
+        const items = Array.from(panel.querySelectorAll(FOCUSABLE)).filter(el => el.offsetParent !== null);
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        else if (!panel.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+    });
+    drawerQuery.addEventListener('change', () => { if (!drawerQuery.matches) closeDrawer(); });
+
+    // ---------------------------------------------------------------- search tips disclosure
+    function toggleTips() {
+        const btn = document.getElementById('search-help');
+        const tips = document.getElementById('search-tips');
+        const open = tips.hidden;
+        tips.hidden = !open;
+        btn.setAttribute('aria-expanded', String(open));
+    }
+
     // ---------------------------------------------------------------- modals: focus in, trap, restore
     const openers = {};
-    const FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, summary, [tabindex]:not([tabindex="-1"])';
 
     function activate(id, opener) {
         const modal = document.getElementById(id);
@@ -187,21 +254,21 @@
         config = cfg;
         renderStats(cfg);
         renderShowcase(cfg);
+        renderGuideExample(cfg);
         setupLibraries(cfg);
     };
     window.onLibraryFiltered = updateCount;
 
     document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('explore-library')?.addEventListener('click', explore);
-        // Small screens: facets fold away behind a "Filters" button.
-        const toggle = document.getElementById('filters-toggle');
-        toggle?.addEventListener('click', () => {
-            const bar = document.getElementById('filter-container');
-            const open = bar.classList.toggle('show-facets');
-            toggle.setAttribute('aria-expanded', String(open));
-        });
+        document.getElementById('filters-toggle')?.addEventListener('click', openDrawer);
+        document.getElementById('filters-close')?.addEventListener('click', closeDrawer);
+        document.getElementById('filter-scrim')?.addEventListener('click', closeDrawer);
+        document.getElementById('search-help')?.addEventListener('click', toggleTips);
         // Focus handling for the existing modals, without changing how they open or close.
         wrap('openHelpModal', (opener) => activate('help-modal', opener));
+        wrap('openGuideModal', (opener) => activate('guide-modal', opener));
+        wrap('closeGuideModal', () => restore('guide-modal'));
         wrap('closeHelpModal', () => restore('help-modal'));
         wrap('openBackgroundGenerator', () => activate('background-modal', document.activeElement));
         wrap('closeBackgroundModal', () => restore('background-modal'));
