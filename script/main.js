@@ -4,9 +4,70 @@ let observer = null;
 let debounceTimer;
 let currentTab = 'pictograph'; // Track current tab - default to Pictographs
 
-// 1. CALCULATE DYNAMIC BASE PATH
-const baseUrl = window.location.href.substring(0, window.location.href.lastIndexOf('/') + 1);
+// 1. CALCULATE DYNAMIC BASE PATH (works at a domain root, a GitHub Pages project path or a nested folder)
+const baseUrl = new URL('.', window.location.href).href;
 let iconTagsData = null; // Will store the icon-tags.json data
+
+// Build-time version (cache-busting) and per-library sprite data
+let assetVersion = '';            // '?v=<buildId>' once the config is loaded
+const spriteTexts = {};           // sprite file URL -> sprite text (for SVG/PNG downloads)
+const loadedLibraries = {};       // library type -> Promise
+const iconIndex = new Map();      // id -> icon entry
+
+function resolveUrl(path) {
+    return new URL(path, baseUrl).href;
+}
+
+// URL used to render previews on this page (versioned so a new build is never served from a stale cache)
+function renderSpriteUrl(item) {
+    return (item && item.spriteUrl ? item.spriteUrl : currentConfig.spriteUrl) + assetVersion;
+}
+
+// URL shown in copy-ready code. Pages that use the icons reference the production sprite, because
+// SVG <use> only works with a same-origin file.
+function snippetSpriteUrl(item) {
+    if (item && item.publicSpriteUrl) return item.publicSpriteUrl;
+    if (item && item.spriteUrl) return item.spriteUrl;
+    return currentConfig.publicSpriteUrl || currentConfig.spriteUrl;
+}
+
+async function getSpriteText(item) {
+    const url = item && item.spriteUrl ? item.spriteUrl : currentConfig.spriteFile;
+    if (spriteTexts[url] === undefined) {
+        const response = await fetch(url + assetVersion);
+        spriteTexts[url] = await response.text();
+    }
+    return spriteTexts[url];
+}
+
+// Loads an extra icon set (e.g. Tabler Icons) with its own sprite the first time its tab opens.
+function loadLibrary(type) {
+    const lib = (currentConfig.libraries || []).find(l => l.type === type);
+    if (!lib) return Promise.resolve(false);
+    if (!loadedLibraries[type]) {
+        loadedLibraries[type] = (async () => {
+            const cfg = await (await fetch(resolveUrl(lib.config) + assetVersion)).json();
+            const spriteUrl = resolveUrl(cfg.spriteUrl);
+            cfg.icons.forEach(icon => {
+                icon.spriteUrl = spriteUrl;
+                icon.publicSpriteUrl = cfg.publicSpriteUrl || null;
+                currentConfig.icons.push(icon);
+                iconIndex.set(icon.id, icon);
+            });
+            if (lib.tags) {
+                try {
+                    const tags = await (await fetch(resolveUrl(lib.tags) + assetVersion)).json();
+                    iconTagsData = iconTagsData || {};
+                    for (const [id, entry] of Object.entries(tags)) {
+                        if (!iconTagsData[id]) iconTagsData[id] = entry; // never overrides curated GEP tags
+                    }
+                } catch (e) { console.log('Library tags not available:', e.message); }
+            }
+            return true;
+        })().catch(e => { delete loadedLibraries[type]; throw e; });
+    }
+    return loadedLibraries[type];
+}
 
 
 
@@ -136,7 +197,7 @@ function formatColorLabel(cls) {
 // *** UPDATED: Load tags and categories from separate icon-tags.json file ***
 async function loadIconTags() {
     try {
-        const response = await fetch('./dist/icon-tags.json');
+        const response = await fetch('./dist/icon-tags.json' + assetVersion);
         if (response.ok) {
             iconTagsData = await response.json();
             console.log('Loaded icon tags & categories from icon-tags.json');
@@ -162,13 +223,17 @@ async function loadConfig() {
         if (currentConfig.spriteFile.startsWith('.')) {
             currentConfig.spriteFile = currentConfig.spriteFile.replace(/^\./, baseUrl).replace(/\/+/g, '/').replace(':/', '://');
         }
-        
+        assetVersion = currentConfig.buildId ? `?v=${encodeURIComponent(currentConfig.buildId)}` : '';
+        currentConfig.icons.forEach(icon => iconIndex.set(icon.id, icon));
+
         const spriteInfo = document.getElementById('sprite-info');
         if (spriteInfo) {
-            spriteInfo.innerHTML = `
-              
-                Sprite URL: <a href="${currentConfig.spriteUrl}">${currentConfig.spriteUrl}</a>
-            `;
+            const shown = snippetSpriteUrl();
+            spriteInfo.textContent = 'Sprite URL: ';
+            const link = document.createElement('a');
+            link.href = shown;
+            link.textContent = shown;
+            spriteInfo.appendChild(link);
         }
 
         // INITIALIZE GLOBAL LIST
@@ -210,19 +275,28 @@ async function loadConfig() {
             masterCss.className = 'language-css';
             hljs.highlightElement(masterCss);
         }
+
+        // Let the page shell (hero, counts, extra tabs) know the data is ready.
+        if (typeof window.onLibraryConfigLoaded === 'function') window.onLibraryConfigLoaded(currentConfig);
         
     } catch (e) { 
         console.error("Config load failed", e);
         const errorContainer = document.getElementById('error-container');
         if (errorContainer) {
-            errorContainer.innerHTML = `<div style="color: red; padding: 20px;">Error loading config: ${e.message}</div>`;
+            const box = document.createElement('div');
+            box.style.cssText = 'color: red; padding: 20px;';
+            box.textContent = `Error loading config: ${e.message}`;
+            errorContainer.replaceChildren(box);
         }
     }
 }
 
 async function loadSprite() {
-    const response = await fetch(currentConfig.spriteFile);
+    const response = await fetch(currentConfig.spriteFile + assetVersion);
     spriteText = await response.text();
+    spriteTexts[currentConfig.spriteFile] = spriteText;
+    // The sprite comes from this site's own validated build. It is kept for downloads only;
+    // previews reference the sprite file through <use>.
     document.getElementById('sprite-container').innerHTML = spriteText;
 }
 
@@ -290,6 +364,7 @@ function filterIcons() {
             if (currentTab === 'ui' && i.type !== 'UI') return false;
             if (currentTab === 'pictograph' && i.type !== 'pictograph') return false;
             if (currentTab === 'wireblock' && i.type !== 'wireblock') return false;
+            if (currentTab === 'tabler' && i.type !== 'tabler') return false;
             
             // *** UPDATED: Category filter from icon-tags.json ***
             if (c !== 'all' && iconTagsData && iconTagsData[i.id]) {
@@ -326,6 +401,7 @@ function filterIcons() {
 
         const noResults = document.getElementById('no-results');
         const currentGrid = document.getElementById(`${currentTab}-grid`);
+        if (typeof window.onLibraryFiltered === 'function') window.onLibraryFiltered(currentTab, filteredIconsGlobal.length, q, c);
 
         if (filteredIconsGlobal.length === 0) {
             noResults.style.display = 'block';
@@ -718,7 +794,7 @@ function loadActualContent(card, item) {
             <span class="label">${item.id}</span>
             <div class="type-badge-wrapper"><div class="type-badge ${typeClass}">${typeDisplay}</div></div>
             <div class="preview-area" id="preview-${safeId}" style="color: #0072BC;">
-                <svg><use href="${currentConfig.spriteUrl}#${item.id}"></use></svg>
+                <svg><use href="${renderSpriteUrl(item)}#${item.id}"></use></svg>
             </div>
             
             ${createColorPicker(safeId, 'icon', 'hs-blue', 'updateIcon')}
@@ -902,7 +978,9 @@ function updateIcon(id, cls, hex) {
     const codeElement = document.getElementById(`code-${safeId}`);
     if (codeElement) {
         const borderClass = hasBorder ? ' hs-pictograph-border' : '';
-        const raw = `<svg class="hs-pictograph ${cls}${borderClass}">\n  <use href="${currentConfig.spriteUrl}#${id}"></use>\n</svg>`;
+        const item = iconIndex.get(id);
+        const baseClass = item && item.type === 'tabler' ? 'hs-icon' : 'hs-pictograph';
+        const raw = `<svg class="${baseClass} ${cls}${borderClass}">\n  <use href="${snippetSpriteUrl(item)}#${id}"></use>\n</svg>`;
         
         // Remove existing highlighting classes before re-highlighting
         codeElement.className = '';
@@ -1390,6 +1468,7 @@ function switchTab(tab) {
     const clickedBtn = Array.from(document.querySelectorAll('.tab-btn')).find(btn => 
         btn.getAttribute('onclick').includes(`'${tab}'`)
     );
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.setAttribute('aria-pressed', String(btn === clickedBtn)));
     if (clickedBtn) clickedBtn.classList.add('active');
     
     // Update tab content visibility
@@ -1403,8 +1482,19 @@ function switchTab(tab) {
     document.getElementById('search-input').value = '';
     document.getElementById('category-filter').value = 'all';
     
-    // Filter and render for the new tab
-    filterIcons();
+    // Filter and render for the new tab (extra libraries load on first use)
+    if ((currentConfig.libraries || []).some(l => l.type === tab)) {
+        const grid = document.getElementById(`${tab}-grid`);
+        if (grid && !loadedLibraries[tab]) grid.setAttribute('aria-busy', 'true');
+        loadLibrary(tab).then(() => {
+            if (grid) grid.removeAttribute('aria-busy');
+            if (currentTab === tab) filterIcons();
+        }).catch(e => {
+            if (grid) grid.textContent = `Couldn't load this icon set (${e.message}).`;
+        });
+    } else {
+        filterIcons();
+    }
     
     return false;
 }
@@ -1468,7 +1558,8 @@ function handleCopySuccess(btn) {
 }
 
 // UPDATED downloadSVG function - includes border if checkbox is checked
-function downloadSVG(iconId, safeId) {
+async function downloadSVG(iconId, safeId) {
+    const spriteText = await getSpriteText(iconIndex.get(iconId));
     if (!spriteText) return;
     
     // Get color from card dataset
@@ -1484,6 +1575,7 @@ function downloadSVG(iconId, safeId) {
     if (!match) return;
 
     const viewBox = match[0].match(/viewBox="([^"]*)"/)?.[1] || '0 0 110 110';
+    const sizeAttrs = iconIndex.get(iconId)?.type === 'tabler' ? 'width="24" height="24"' : 'width="110" height="110"';
     let content = match[1]
         .replace(/fill:\s*currentColor/g, `fill:${colorHex}`)
         .replace(/stroke:\s*currentColor/g, `stroke:${colorHex}`)
@@ -1497,7 +1589,7 @@ function downloadSVG(iconId, safeId) {
     }
 
     const svgString = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/2000/svg" viewBox="${viewBox}" width="110" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/2000/svg" viewBox="${viewBox}" ${sizeAttrs}>
 ${borderElement}${content}
 </svg>`;
 
@@ -1527,7 +1619,8 @@ function downloadMaskSVG(id, path) {
 }
 
 // UPDATED downloadPNG function - includes border if checkbox is checked
-function downloadPNG(iconId, safeId) {
+async function downloadPNG(iconId, safeId) {
+    const spriteText = await getSpriteText(iconIndex.get(iconId));
     // Get color from card dataset
     const card = document.getElementById(`card-${safeId}`);
     const colorClass = card.dataset.currentColor || 'hs-blue';

@@ -1,0 +1,248 @@
+{
+ "_comment": "Manual decisions for Figma exports whose rendering is similar (85-98.5%) to an existing pictograph. Used by python/import_figma.py --decisions. Reviewed 2026-12-08 from side-by-side renderings.",
+ "decisions": {
+  "Dental_Education-Patient": {
+   "action": "add",
+   "note": "different artwork from ThriveLive_World-Class-Education, reviewed by eye"
+  },
+  "HS-Cares_Promoting-Holistic-Health-Care": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Mask, reviewed by eye"
+  },
+  "Product-Categories_Ivoclar": {
+   "action": "add",
+   "note": "different artwork from Business_Education-Compliance, reviewed by eye"
+  },
+  "Medical_Garments-Apparel": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Unisex-Top, reviewed by eye"
+  },
+  "Product-Categories_Sonic-Units-and-Inserts": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Composites-Restoratives, reviewed by eye"
+  },
+  "Business_Partnership-Community": {
+   "action": "existing",
+   "match": "Business_Handshake-Partner",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Product-Medical-Dental": {
+   "action": "existing",
+   "match": "Business_Product-Dental-Medical",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Sales-US": {
+   "action": "existing",
+   "match": "Business_Economical",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Corporate_WW-Business-Standards": {
+   "action": "existing",
+   "match": "Business_Worldwide-Business-Standards",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_X-Rray-Digital": {
+   "action": "existing",
+   "match": "ThriveLive_Software-Training",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Medical_Hypodermics": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Composites-Restoratives, reviewed by eye"
+  },
+  "Product-Categories_Finishing-and-Polishing": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Mixing-Units, reviewed by eye"
+  },
+  "Dental_Vacuum": {
+   "action": "existing",
+   "match": "Product-Categories_Milling-Accessories",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Product-Categories_Clinicians-Choice": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Mixing-Units, reviewed by eye"
+  },
+  "Dental_Bite-Corrector": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Lancets, reviewed by eye"
+  },
+  "Product-Categories_Pit-and-Fissure-Sealants": {
+   "action": "existing",
+   "match": "Product-Categories_Pit-Fissure-Sealants",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Hands-on-Experience": {
+   "action": "add",
+   "note": "different artwork from Business_Physician-Office, reviewed by eye"
+  },
+  "Business_Equipment-Maintenance": {
+   "action": "existing",
+   "match": "Service-First_Preventive-Maintenance",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Service-Contracts": {
+   "action": "existing",
+   "match": "Service-First_Preventive-Maintenance",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Service-First_Preventative-Maintenance": {
+   "action": "existing",
+   "match": "Service-First_Preventive-Maintenance",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Online-Demos": {
+   "action": "add",
+   "note": "different artwork from Solutions_Technology-Solutions, reviewed by eye"
+  },
+  "Business_Finance-Packages-UK": {
+   "action": "add",
+   "note": "different artwork from Business_Fulfillment, reviewed by eye"
+  },
+  "Product-Categories_Impressions": {
+   "action": "existing",
+   "match": "Product-Categories_Impression-Tray",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Credit-Finance-Euro": {
+   "action": "add",
+   "note": "different artwork from Business_Financial, reviewed by eye"
+  },
+  "Business_Flyers-Catalogs": {
+   "action": "add",
+   "note": "different artwork from Business_Fulfillment, reviewed by eye"
+  },
+  "Medical_Exam-Room": {
+   "action": "existing",
+   "match": "Product-Categories_Capital-Equipment",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Product-Categories_Endodontics": {
+   "action": "existing",
+   "match": "Product-Categories_Obturation",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Medical_IV-Irrigation": {
+   "action": "add",
+   "note": "different artwork from Product-Categories_Blood-Tubing-Sets, reviewed by eye"
+  },
+  "Business_Credit-Finance-UK": {
+   "action": "add",
+   "note": "different artwork from Business_Financial, reviewed by eye"
+  },
+  "Business_Continuing-Education": {
+   "action": "existing",
+   "match": "Business_Education",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_E-Books": {
+   "action": "existing",
+   "match": "Business_Education",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_3D-Printing": {
+   "action": "existing",
+   "match": "Product-Categories_Laboratory-Lab-Vision",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_Endodontic-File": {
+   "action": "existing",
+   "match": "Product-Categories_Obturation",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Product-Categories_EdgeEndo": {
+   "action": "existing",
+   "match": "Product-Categories_Obturation",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Negotiation-Optimization": {
+   "action": "existing",
+   "match": "Business_Natural-Disasters-72",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_Retraction": {
+   "action": "existing",
+   "match": "Product-Categories_Characterization",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Direct-Debit-UK": {
+   "action": "add",
+   "note": "different artwork from Business_Inventory-Management, reviewed by eye"
+  },
+  "Business_Direct-Debit-EU": {
+   "action": "add",
+   "note": "different artwork from Business_Inventory-Management, reviewed by eye"
+  },
+  "Business_Direct-Debit-US": {
+   "action": "add",
+   "note": "different artwork from Business_Inventory-Management, reviewed by eye"
+  },
+  "Business_Credit-Finance-US": {
+   "action": "existing",
+   "match": "Business_Financial",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_SunSchein": {
+   "action": "add",
+   "note": "different artwork from Business_Private-Brand, reviewed by eye"
+  },
+  "Product-Categories_Barrier": {
+   "action": "existing",
+   "match": "Product-Categories_Surface-Barriers",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Product-Categories_Impression-Equipment": {
+   "action": "existing",
+   "match": "Product-Categories_Mixing-Units",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Demo": {
+   "action": "existing",
+   "match": "Corporate_Training",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_Equipment-Parts-Accessories": {
+   "action": "existing",
+   "match": "ThriveLive_Clinical-and-Technology",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Business_Practice-Sales-and-Valuations-UK": {
+   "action": "add",
+   "note": "\u00a3 version; differs from the \u20ac (EU) version, reviewed by eye"
+  },
+  "Business_Sales-UK": {
+   "action": "add",
+   "note": "\u00a3 version; differs from Business_Economical ($), reviewed by eye"
+  },
+  "Business_Practice-Sales-Transitions": {
+   "action": "existing",
+   "match": "Business_Handshake-Partner",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Corporate_Partners": {
+   "action": "existing",
+   "match": "Business_Handshake-Partner",
+   "note": "same artwork, reviewed by eye"
+  },
+  "Dental_Air-Abrasion-Units": {
+   "action": "duplicate",
+   "match": "Product-Categories_Air-Abrasion-Units",
+   "note": "same artwork exported under Dental and Product Categories, reviewed by eye"
+  },
+  "Dental_Surgical": {
+   "action": "duplicate",
+   "match": "Product-Categories_Surgical",
+   "note": "same artwork exported under Dental and Product Categories, reviewed by eye"
+  },
+  "Dental_X-Rray-Pano": {
+   "action": "add",
+   "rename": "Dental_X-Ray-Pano",
+   "note": "typo in the Figma layer name ('X-Rray') corrected because public ids are permanent"
+  },
+  "Product-Categories_Pit-And-Fissure-Sealants": {
+   "action": "existing",
+   "match": "Product-Categories_Pit-Fissure-Sealants",
+   "note": "same artwork, reviewed by eye"
+  }
+ }
+}

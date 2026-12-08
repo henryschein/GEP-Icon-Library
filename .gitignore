@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build outputs (CI builds these; never commit them)
+_site/
+build/
+qa/
+
+# Raw design-tool exports: import them with python/import_figma.py, which writes cleaned files to svg/
+new-icons/
+
+# Editor / OS
+.DS_Store
+Thumbs.db

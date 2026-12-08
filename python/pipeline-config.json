@@ -1,0 +1,132 @@
+{
+  "_comment": "Asset pipeline configuration. Read by python/build.py. See docs/ASSET-PIPELINE.md.",
+  "sprite_name": "hs-icons-master",
+  "source_dir": "svg",
+  "tags_file": "dist/icon-tags.json",
+  "public_sprite_url": "https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg",
+  "background_base_url": "https://assets.henryschein.com/",
+  "default_branch": "main",
+  "categories": {
+    "pictographs": {
+      "type": "pictograph",
+      "prefix": "pictograph_",
+      "in_sprite": true,
+      "non_scaling_stroke": true,
+      "recolor": "currentColor"
+    },
+    "ui icons": {
+      "type": "UI",
+      "prefix": "UI_",
+      "in_sprite": true,
+      "non_scaling_stroke": true,
+      "recolor": "currentColor"
+    },
+    "wireblocks": {
+      "type": "wireblock",
+      "prefix": "wireblock_",
+      "in_sprite": true,
+      "non_scaling_stroke": true,
+      "recolor": "currentColor"
+    },
+    "tabler": {
+      "_comment": "Third-party Tabler Icons (MIT). Vendored by python/vendor_tabler.py; don't upload here by hand.",
+      "type": "tabler",
+      "label": "Tabler Icons",
+      "prefix": null,
+      "id_namespace": "tabler-",
+      "in_sprite": true,
+      "sprite": "hs-icons-tabler",
+      "non_scaling_stroke": false,
+      "recolor": "none",
+      "vendored": true,
+      "tags_file": "third-party/tabler-icons/tags.json",
+      "license_file": "third-party/tabler-icons/LICENSE",
+      "source_file": "third-party/tabler-icons/source.json"
+    },
+    "non-scaling": {
+      "type": "background",
+      "prefix": null,
+      "in_sprite": false,
+      "non_scaling_stroke": false,
+      "recolor": "none",
+      "name_pattern": "^HS_US_EN_Wireblock_non-scaling-stroke-\\d+_.+$"
+    }
+  },
+  "limits": {
+    "max_file_bytes": 307200,
+    "max_elements": 4000,
+    "max_depth": 40,
+    "max_path_data_chars": 300000,
+    "max_viewbox_dimension": 10000
+  },
+  "duplicate_policy": {
+    "exact_content": "needs_review",
+    "similar_geometry": "advisory",
+    "similarity_threshold": 0.92
+  },
+  "colors": {
+    "Quick Colors: Primary": {
+      "hs-blue": "#0072BC",
+      "hs-dark-blue": "#002F6E",
+      "hs-light-blue": "#3DB5E6",
+      "hs-green": "#008996",
+      "hs-red": "#ED1C24",
+      "hs-orange": "#F28B00",
+      "hs-violet": "#831A5B"
+    },
+    "Primary Blues": {
+      "hs-blue": "#0072BC",
+      "hs-blue-s1": "#0061a0",
+      "hs-blue-t4": "#80B9DE",
+      "hs-blue-t3": "#B3D5EB",
+      "hs-blue-t2": "#E6F1F9",
+      "hs-blue-t1": "#F5F9FC",
+      "hs-dark-blue": "#002F6E",
+      "hs-dark-blue-s1": "#00285e",
+      "hs-dark-blue-t4": "#8098B7",
+      "hs-dark-blue-t3": "#B3C1D4",
+      "hs-dark-blue-t2": "#E6EBF1",
+      "hs-dark-blue-t1": "#F5F7F9",
+      "hs-light-blue": "#3DB5E6",
+      "hs-light-blue-s1": "#349ac4",
+      "hs-light-blue-t4": "#9FDBF3",
+      "hs-light-blue-t3": "#C5E9F8",
+      "hs-light-blue-t2": "#ECF8FD",
+      "hs-light-blue-t1": "#F7FCFE"
+    },
+    "Brand Accents": {
+      "hs-green": "#008996",
+      "hs-green-s1": "#007480",
+      "hs-green-t4": "#80C5CB",
+      "hs-green-t3": "#B3DCE0",
+      "hs-green-t2": "#E6F4F5",
+      "hs-green-t1": "#F5FAFB",
+      "hs-red": "#ED1C24",
+      "hs-red-s1": "#c9181f",
+      "hs-red-t4": "#F78E92",
+      "hs-red-t3": "#FABBB0",
+      "hs-red-t2": "#FEE9EA",
+      "hs-red-t1": "#FFF6F6",
+      "hs-orange": "#F28B00",
+      "hs-orange-s1": "#ce7600",
+      "hs-orange-t1": "#FFFAF5",
+      "hs-orange-t2": "#FEF4E6",
+      "hs-orange-t3": "#FBDCB3",
+      "hs-orange-t4": "#F9C680",
+      "hs-violet": "#831A5B",
+      "hs-violet-s1": "#6f164d",
+      "hs-violet-t4": "#C28DAE",
+      "hs-violet-t3": "#DABACE",
+      "hs-violet-t2": "#F3E9EF",
+      "hs-violet-t1": "#FAF6F8"
+    },
+    "Neutrals": {
+      "hs-dark-gray": "#474F50",
+      "hs-gray": "#6B6F70",
+      "hs-light-gray-1": "#F7F7F6",
+      "hs-light-gray-2": "#E6E6E6",
+      "hs-black": "#000000",
+      "hs-white": "#FFFFFF"
+    }
+  }
+}

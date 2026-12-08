@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>GEP Icon Guide</title>
+    <title>GEP Icon Library</title>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://fonts.gstatic.com">
     <link rel="icon" type="image/png" href="./meta/favicon-96x96.png" sizes="96x96" />
@@ -28,41 +28,108 @@
     </style>
     <link rel="stylesheet" href="./styles/hs-bootstrap.css?v=20260709">
     <link rel="stylesheet" href="./styles/main.css?v=20260709">
+    <link rel="stylesheet" href="./styles/site.css?v=20260709">
     <script src="./script/highlight.js?v=20260709"></script>
     <script src="./script/main.js?v=20260709" defer></script>
+    <script src="./script/site.js?v=20260709" defer></script>
 
 </head>
 
 <body>
-    <div class="header">
-        <div class="full-background">
-            <div class="container-lg mt-4 mb-4" style="max-width: 1400px">
-                <div class="row g-3 p-3 mt-3 mb-5">
-                    <div class="col-12 col-sm-6 p-2 d-flex flex-column justify-content-center" style="z-index: 1">
-                        <h1>
-                            GEP Icon Guide &amp; Generator
-                            <button class="help-icon-btn" onclick="openHelpModal()" title="About this tool" aria-label="About this tool">
-                                <svg class="help-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
-                                    <path d="M12 16v.01M12 12c0-1.5 1.5-2 2-2.5s1-1 1-2c0-1.5-1.5-2.5-3-2.5s-3 1-3 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </button>
-                        </h1>
-                        <p id="sprite-info">Loading sprite information...</p>
+    <a class="skip-link" href="#library">Skip to the library</a>
+
+    <header class="hero" id="top">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <p class="hero-eyebrow">GEP Design Resources</p>
+                <h1 class="hero-title">
+                    GEP Icon Library
+                    <button class="help-icon-btn" onclick="openHelpModal(this)" title="About this tool" aria-label="About this tool">
+                        <svg class="help-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 16v.01M12 12c0-1.5 1.5-2 2-2.5s1-1 1-2c0-1.5-1.5-2.5-3-2.5s-3 1-3 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </h1>
+                <p class="hero-headline">Find the right asset. Make it yours.</p>
+                <p class="hero-lede">
+                    Browse pictographs, UI icons and wireblocks in one place. Preview them in GEP brand colors,
+                    build wireblock backgrounds, then copy ready-to-use markup or download SVG and PNG files.
+                </p>
+                <div class="hero-actions">
+                    <a class="hero-btn hero-btn-primary" href="#library" id="explore-library">Explore the library</a>
+                    <button type="button" class="hero-btn hero-btn-secondary" onclick="openHelpModal(this)">How it works</button>
+                </div>
+                <p class="hero-stats" id="hero-stats" hidden></p>
+            </div>
+
+            <div class="hero-showcase" id="hero-showcase" role="img" aria-label="Examples from the library: a pictograph shown in several brand colors, UI icons at several sizes, and a wireblock used as a page background." hidden>
+                <div class="sc-layout">
+                    <div class="sc-layout-chrome"><span></span><span></span><span></span></div>
+                    <div class="sc-layout-hero hs-bg-dark-blue">
+                        <svg class="sc-wire hs-light-blue" data-showcase="wireblock"><use></use></svg>
+                        <div class="sc-layout-text">
+                            <span class="sc-line sc-line-lg"></span>
+                            <span class="sc-line"></span>
+                            <span class="sc-line sc-line-sm"></span>
+                            <span class="sc-pill"></span>
+                        </div>
                     </div>
+                    <div class="sc-layout-cards">
+                        <div class="sc-mini-card"><svg class="hs-blue" data-showcase="pictograph-2"><use></use></svg><span class="sc-line"></span></div>
+                        <div class="sc-mini-card"><svg class="hs-green" data-showcase="pictograph-3"><use></use></svg><span class="sc-line"></span></div>
+                        <div class="sc-mini-card"><svg class="hs-violet" data-showcase="pictograph-4"><use></use></svg><span class="sc-line"></span></div>
+                    </div>
+                </div>
 
-                    <div class="col-12 col-sm-6 p-2">
+                <div class="sc-panel sc-colors">
+                    <p class="sc-label">One asset, any brand color</p>
+                    <div class="sc-swatches">
+                        <figure class="hs-blue"><svg data-showcase="pictograph"><use></use></svg><figcaption>hs-blue</figcaption></figure>
+                        <figure class="hs-dark-blue"><svg data-showcase="pictograph"><use></use></svg><figcaption>hs-dark-blue</figcaption></figure>
+                        <figure class="hs-light-blue"><svg data-showcase="pictograph"><use></use></svg><figcaption>hs-light-blue</figcaption></figure>
+                        <figure class="hs-green"><svg data-showcase="pictograph"><use></use></svg><figcaption>hs-green</figcaption></figure>
+                    </div>
+                </div>
 
-                        <label style="font-size: 11px; text-transform: uppercase; color: #fff; margin-bottom: 5px; display: block; opacity: 0.8;">
-                            Master System CSS
-                        </label>
-                        <div class="code-block" style="margin-top: 0;">
+                <div class="sc-panel sc-sizes">
+                    <p class="sc-label">UI icon sizes</p>
+                    <div class="sc-size-row hs-dark-blue">
+                        <figure><svg class="hs-icon hs-icon-sm" data-showcase="ui"><use></use></svg><figcaption>16</figcaption></figure>
+                        <figure><svg class="hs-icon" data-showcase="ui"><use></use></svg><figcaption>24</figcaption></figure>
+                        <figure><svg class="hs-icon hs-icon-md" data-showcase="ui"><use></use></svg><figcaption>32</figcaption></figure>
+                        <figure><svg class="hs-icon hs-icon-lg" data-showcase="ui"><use></use></svg><figcaption>48</figcaption></figure>
+                    </div>
+                </div>
 
-                            <button class="copy-btn" onclick="copyToClipboard('master-css-code', this)">
-                                Copy
-                                CSS
-                            </button>
-                            <code id="master-css-code" style="max-height: 180px; overflow-y: auto;">
+                <pre class="sc-code"><code id="showcase-code"></code></pre>
+            </div>
+        </div>
+    </header>
+
+    <section class="setup-bar" id="implementation" aria-labelledby="setup-title">
+        <h2 class="visually-hidden" id="setup-title">Using the library in a page</h2>
+        <ol class="setup-steps">
+            <li class="setup-step">
+                <span class="step-num" aria-hidden="true">1</span>
+                <div class="step-text">
+                    <strong>Add the master CSS once</strong>
+                    <span>Sizes and <code class="inline-code">hs-*</code> color classes for every asset.</span>
+                </div>
+                <button type="button" class="setup-btn" onclick="copyToClipboard('master-css-code', this)">Copy master CSS</button>
+            </li>
+            <li class="setup-step">
+                <span class="step-num" aria-hidden="true">2</span>
+                <div class="step-text">
+                    <strong>Reference assets from the sprite</strong>
+                    <span id="sprite-info">Loading sprite information...</span>
+                </div>
+            </li>
+        </ol>
+        <details class="setup-css">
+            <summary>View the master CSS</summary>
+            <div class="code-block">
+                <code id="master-css-code" style="max-height: 280px; overflow-y: auto;">
 /* ==========================================================================
  GEP ICON SYSTEM - Master CSS
  ========================================================================== */
@@ -208,13 +275,10 @@
  .hs-bg-light-gray-2 { background-color: #E6E6E6; }
  .hs-bg-black        { background-color: #000000; }
  .hs-bg-white        { background-color: #FFFFFF; }
-                            </code>
-                        </div>
-                    </div>
-                </div>
+                </code>
             </div>
-        </div>
-    </div>
+        </details>
+    </section>
 
     <div class="controls" hidden>
         <label for="config-file">Config File (relative to this HTML file):</label>
@@ -227,28 +291,37 @@
     <div id="sprite-container" style="display: none;"></div>
 
 
+    <main id="library" class="library" aria-labelledby="library-title" tabindex="-1">
+    <div class="library-head">
+        <div>
+            <h2 class="library-title" id="library-title">Browse the library</h2>
+            <p class="library-count" id="result-count" aria-live="polite"></p>
+        </div>
+    </div>
+
     <!-- Tab Navigation -->
-    <div class="tab-navigation" id="tab-navigation" style="display: none;">
-        <button type="button" class="tab-btn active" onclick="return switchTab('pictograph');">Pictographs</button>
-        <button type="button" class="tab-btn" onclick="return switchTab('ui');">UI Icons</button>
-        <button type="button" class="tab-btn" onclick="return switchTab('wireblock');">Wireblocks</button>
+    <div class="tab-navigation" id="tab-navigation" style="display: none;" aria-label="Asset type">
+        <button type="button" class="tab-btn active" aria-pressed="true" onclick="return switchTab('pictograph');">Pictographs</button>
+        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('ui');">UI Icons</button>
+        <button type="button" class="tab-btn" aria-pressed="false" onclick="return switchTab('wireblock');">Wireblocks</button>
+        <button type="button" class="tab-btn" aria-pressed="false" id="tabler-tab-btn" onclick="return switchTab('tabler');" hidden>Tabler Icons</button>
     </div>
 
     <!-- Filter Bar (appears below tabs) -->
     <div id="filter-container" class="filter-bar" style="display: none;">
         <div class="filter-group">
-            <label>Search</label>
-            <input class="filter-input" type="text" id="search-input" placeholder="Search by name..."
-                   oninput="filterIcons()">
+            <label for="search-input">Search</label>
+            <input class="filter-input" type="search" id="search-input" placeholder="Search by name, tag or category..."
+                   oninput="filterIcons()" autocomplete="off">
         </div>
         <div class="filter-group">
-            <label>Category</label>
+            <label for="category-filter">Category</label>
             <select id="category-filter" onchange="filterIcons()">
                 <option value="all">All Categories</option>
             </select>
         </div>
         <div class="filter-group">
-            <label>Show</label>
+            <label for="page-size-filter">Show</label>
             <select id="page-size-filter" onchange="updatePageSize()">
                 <option value="20" selected>20 items</option>
                 <option value="50">50 items</option>
@@ -274,12 +347,19 @@
         <div id="wireblock-grid" class="grid"></div>
     </div>
 
+    <!-- Tabler Icons Tab (third-party set, loaded on first use) -->
+    <div id="tabler-tab" class="tab-content">
+        <p class="library-note" id="tabler-note"></p>
+        <div id="tabler-grid" class="grid"></div>
+    </div>
+    </main>
+
     <!-- Background Generator Modal -->
-    <div id="background-modal" class="modal" style="display: none;">
+    <div id="background-modal" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-content">
             <div class="modal-header">
                 <h2 id="modal-title">Background Wireblock Generator</h2>
-                <button class="modal-close" onclick="closeBackgroundModal()">&times;</button>
+                <button class="modal-close" onclick="closeBackgroundModal()" aria-label="Close">&times;</button>
             </div>
             <div class="modal-body">
                 <div id="modal-background-container"></div>
@@ -287,23 +367,23 @@
         </div>
     </div>
     <!-- Help/About Modal -->
-    <div id="help-modal" class="modal" style="display: none;">
+    <div id="help-modal" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="help-title">
         <div class="modal-content help-modal-content">
             <div class="modal-header">
-                <h2>About the GEP Icon Guide &amp; Generator</h2>
-                <button class="modal-close" onclick="closeHelpModal()">&times;</button>
+                <h2 id="help-title">About the GEP Icon Library</h2>
+                <button class="modal-close" onclick="closeHelpModal()" aria-label="Close">&times;</button>
             </div>
             <div class="modal-body help-modal-body">
                 <div class="help-section">
                     <h3>What is this tool?</h3>
-                    <p>The GEP Icon Guide & Generator is a comprehensive, single-source-of-truth system for the Henry Schein Global eCommerce Platform (GEP) icon library. It consolidates over 1,000 iconsâ€”including Pictographs, UI Icons, and Wireblocksâ€”into one unified, searchable interface that eliminates redundancy and drastically reduces site bloat.</p>
+                    <p>The GEP Icon Library is the single source of truth for the Henry Schein Global eCommerce Platform (GEP) icon set. It brings pictographs, UI icons and wireblocks together in one searchable interface, served from a single SVG sprite. The counts at the top of the page come straight from the published sprite.</p>
                 </div>
 
                 <div class="help-section">
                     <h3>What does it do?</h3>
                     <ul>
-                        <li><strong>Browse & Search:</strong> Explore 1,000+ icons with intelligent JSON-based tagging that makes finding the right icon fast and intuitive.</li>
-                        <li><strong>Copy-Ready Code:</strong> Generate production-ready SVG code instantly with proper class names and sizingâ€”no manual markup required.</li>
+                        <li><strong>Browse & Search:</strong> Explore every asset in the sprite with JSON-based tagging that makes finding the right icon fast and intuitive.</li>
+                        <li><strong>Copy-Ready Code:</strong> Generate production-ready SVG code instantly with proper class names and sizing—no manual markup required.</li>
                         <li><strong>Color Variations:</strong> All icons use <code>currentColor</code> inheritance, meaning one SVG adapts to any brand color via CSS classes. No need for separate color variants.</li>
                         <li><strong>Size Options:</strong> Test icons at multiple sizes (16px, 24px, 32px, 48px) to ensure they scale perfectly in your design.</li>
                         <li><strong>Background Patterns:</strong> Generate custom wireblock patterns for backgrounds and headers with live preview and color customization.</li>
@@ -318,9 +398,9 @@
                         <li><strong>Single Source of Truth:</strong> No more icon hunting across folders, DAMs, or legacy files. Every approved icon lives here, ensuring teams always use the current, standardized version.</li>
                         <li><strong>Zero Redundancy:</strong> Traditional icon systems require separate files for each color variant (blue icon, red icon, green icon, etc.). Our system uses one SVG that adapts to any color via CSS, reducing file count by 90%+.</li>
                         <li><strong>Design System Adherence:</strong> All icons maintain consistent stroke weights (1.5px), viewBox dimensions, and styling, ensuring perfect alignment with Henry Schein's brand standards.</li>
-                        <li><strong>Instant Updates:</strong> When an icon is updated or added to the sprite, it's immediately available across all implementationsâ€”no need to re-upload or re-distribute files.</li>
+                        <li><strong>Instant Updates:</strong> When an icon is updated or added to the sprite, it's immediately available across all implementations—no need to re-upload or re-distribute files.</li>
                         <li><strong>Developer Efficiency:</strong> Copy complete, production-ready code in one click. No more writing SVG paths by hand or wrestling with file formats.</li>
-                        <li><strong>Versatility:</strong> Works seamlessly in any environmentâ€”static HTML, React, Angular, Vue, or any framework. The SVG sprite is framework-agnostic.</li>
+                        <li><strong>Versatility:</strong> Works seamlessly in any environment—static HTML, React, Angular, Vue, or any framework. The SVG sprite is framework-agnostic.</li>
                     </ul>
                 </div>
 
@@ -330,7 +410,7 @@
                     <ul>
                         <li><strong>Consistent Stroke Weight:</strong> All icons maintain a 1.5px stroke width, ensuring visual consistency and crisp rendering at all sizes.</li>
                         <li><strong>JSON-Based Metadata:</strong> Icon tags, categories, and relationships are managed through JSON configuration files (<code>icon-tags.json</code>, <code>hs-icons-master-config.json</code>), making the system searchable, scalable, and easy to maintain.</li>
-                        <li><strong>Unified Sprite File:</strong> Instead of managing 1,000+ individual SVG files for different colors and contexts, all icons are embedded in a single sprite. CSS handles color variations via <code>currentColor</code>, meaning one icon = infinite color possibilities.</li>
+                        <li><strong>Unified Sprite File:</strong> Instead of managing hundreds of individual SVG files for different colors and contexts, all icons are embedded in a single sprite. CSS handles color variations via <code>currentColor</code>, meaning one icon = infinite color possibilities.</li>
                         <li><strong>CSS Color Inheritance:</strong> Icons use <code>fill: currentColor</code> and <code>stroke: currentColor</code>, allowing them to inherit color from parent elements or CSS classes. This eliminates the need for separate blue, red, or green versions of the same icon.</li>
                     </ul>
                 </div>
@@ -339,13 +419,13 @@
                     <h3>Behind the Hood: How It Works</h3>
                     <p>The GEP Icon System is powered by automated Python scripts that ensure consistency, quality, and maintainability:</p>
                     <ul>
-                        <li><strong>SVG Optimization Scripts:</strong> Python automation cleans and optimizes raw SVG files, removing unnecessary metadata, normalizing viewBox dimensions, and standardizing stroke weights to exactly 1.5px.</li>
+                        <li><strong>Safe SVG checks:</strong> Every uploaded SVG is parsed as untrusted input. Files with scripts, event handlers, external references or malformed markup are rejected; editor metadata is removed and single-color art is switched to <code>currentColor</code>. Source files are never modified.</li>
                         <li><strong>JSON Generation:</strong> Scripts automatically generate the configuration files (<code>hs-icons-master-config.json</code>, <code>icon-tags.json</code>) that power the search, filtering, and categorization features.</li>
                         <li><strong>Sprite Compilation:</strong> All individual icons are programmatically compiled into a single sprite file, reducing what would be thousands of DAM uploads to just one master file.</li>
                         <li><strong>Tag Management:</strong> Metadata tagging is managed through JSON, allowing new icons to be categorized and made searchable without manual indexing or complex database systems.</li>
-                        <li><strong>Quality Control:</strong> Automated validation ensures every icon meets technical requirements (viewBox, stroke weight, path structure) before being added to the production sprite.</li>
+                        <li><strong>Automated QA:</strong> Every build checks each asset and produces a report with before/after previews, so changes are reviewed before the sprite and this site are rebuilt.</li>
                     </ul>
-                    <p>This automation ensures that the icon system remains consistent, scalable, and adheres to strict standardsâ€”eliminating human error and reducing maintenance overhead.</p>
+                    <p>This automation ensures that the icon system remains consistent, scalable, and adheres to strict standards—eliminating human error and reducing maintenance overhead.</p>
                 </div>
 
                 <div class="help-section">
@@ -354,14 +434,15 @@
                         <li><strong>Pictographs:</strong> Illustrative icons representing concepts, products, and services. Perfect for marketing, navigation, and feature highlights.</li>
                         <li><strong>UI Icons:</strong> Functional interface icons for buttons, controls, and interactive elements. Includes common actions like search, edit, delete, and navigation.</li>
                         <li><strong>Wireblocks:</strong> Decorative geometric patterns and shapes used for backgrounds, dividers, and adding visual interest to layouts.</li>
+                        <li><strong>Tabler Icons (when enabled):</strong> An open-source (MIT) icon set kept in its own sprite, for interface needs the GEP set doesn't cover yet.</li>
                     </ul>
                 </div>
 
                 <div class="help-section">
                     <h3>How to Use</h3>
                     <ol>
-                        <li><strong>Browse:</strong> Use the tabs to switch between Pictographs, UI Icons, and Wireblocks.</li>
-                        <li><strong>Search:</strong> Type keywords in the search boxâ€”JSON-based tagging ensures accurate, fast results.</li>
+                        <li><strong>Browse:</strong> Use the tabs to switch between asset types.</li>
+                        <li><strong>Search:</strong> Type keywords in the search box—JSON-based tagging ensures accurate, fast results.</li>
                         <li><strong>Filter:</strong> Use the category dropdown to narrow results by specific use cases.</li>
                         <li><strong>Preview:</strong> Click any icon to view it in different sizes and colors.</li>
                         <li><strong>Copy Code:</strong> Click "Copy SVG Code" to get production-ready markup with proper classes and structure.</li>
@@ -380,7 +461,7 @@
                         <li><strong>Color Classes:</strong> 30+ color variations across 6 brand colors, each with shade and tint levels. Examples: <code>.hs-blue</code>, <code>.hs-blue-s1</code> (shade), <code>.hs-blue-t1</code> through <code>.hs-blue-t4</code> (tints)</li>
                         <li><strong>Grayscale Options:</strong> <code>.hs-dark-gray</code>, <code>.hs-gray</code>, <code>.hs-light-gray-1</code>, <code>.hs-light-gray-2</code>, <code>.hs-black</code>, and <code>.hs-white</code> for neutral applications.</li>
                     </ul>
-                    <p>Copy the Master CSS from the header and include it in your project's stylesheet. The CSS is optimized for performance and adheres to GEP standards.</p>
+                    <p>Copy the master CSS from the setup bar below the header and include it in your project's stylesheet. The CSS is optimized for performance and adheres to GEP standards.</p>
                 </div>
 
                 <div class="help-section help-footer">
@@ -393,13 +474,13 @@
 
     <div id="no-results" class="no-results-container" style="display: none;">
         <div class="no-results-content">
-            <img src="https://cd.henryschein.com/-/media/feature/henryschein/accountmanagement/dashboard/nodatafounddesign/nodatafoundicon.svg?h=104&amp;iar=0&amp;w=104&amp;hash=5A176C8A596314980D03AA13177D8874" />
+            <img alt="" src="https://cd.henryschein.com/-/media/feature/henryschein/accountmanagement/dashboard/nodatafounddesign/nodatafoundicon.svg?h=104&amp;iar=0&amp;w=104&amp;hash=5A176C8A596314980D03AA13177D8874" />
             <h3>No icons found</h3>
             <p>Try adjusting your search or filters to find what you're looking for.</p>
             <button onclick="resetFilters()" class="reset-link">Clear all filters</button>
         </div>
     </div>
-    <button id="backToTop" class="back-to-top" title="Go to top">
+    <button id="backToTop" class="back-to-top" title="Go to top" aria-label="Back to top">
         <span class="icon-arrow"></span>
     </button>
 

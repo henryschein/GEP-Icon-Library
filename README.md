@@ -6,6 +6,8 @@ A comprehensive icon management system for GEP with visual generation, customiza
 
 This repository is for developers who want to clone, modify, and run the tool locally.
 
+> **Adding icons or wireblocks** is done by the library maintainer: see [docs/ADDING-ASSETS.md](docs/ADDING-ASSETS.md). The build, validation rules, GitHub setup, deployment and rollback are in [docs/ASSET-PIPELINE.md](docs/ASSET-PIPELINE.md).
+
 ## 📋 Overview
 
 GEP Icon Library is a complete icon management solution that allows you to:
@@ -35,14 +37,18 @@ GEP Icon Library is a complete icon management solution that allows you to:
 - Visually manage icon metadata
 - Add/edit categories for each icon
 - Create and assign searchable tags
-- Persist changes to `icon-tags.json`
-- Bulk operations support
+- Saves your edits in this browser (localStorage) until you download `icon-tags.json`
+- Upload an existing `icon-tags.json` to continue from it
+- It can't write to the repository: commit the downloaded file (or upload it in a pull request)
 
-### 3. **Python Sprite Generator**
-- Automated SVG sprite sheet creation
-- Processes icons from organized subdirectories
-- Generates accompanying JSON configuration files
-- Supports batch processing across multiple icon sets
+### 3. **Validated Sprite Build**
+- `python/build.py` builds the sprite, viewer config and QA report from `svg/` (the same build CI runs)
+- Treats every SVG as untrusted: unsafe or broken files are rejected, safe clean-up is applied to the published copy only
+- Deterministic output, cache-busting build id, optional deployable site (`--site`)
+- `python/generate.py` is an interactive wrapper around it
+
+### 4. **Third-party icons**
+- [Tabler Icons](https://tabler.io/icons) (MIT) are vendored in `svg/tabler/` and built into their own sprite, loaded only when the Tabler tab is opened
 
 ---
 
@@ -53,8 +59,14 @@ gep-icon-library/
 ├── index.html              # Main icon viewer & customizer interface
 ├── tag-manager.html        # Tag and category management UI
 ├── python/
-│   ├── generate.py         # Main sprite generation script
-│   └── helpers/            # Utility scripts for icon processing
+│   ├── build.py            # Validated, non-interactive build (used by CI)
+│   ├── generate.py         # Interactive wrapper around build.py
+│   ├── pipeline-config.json# Folders, prefixes, limits, colors
+│   ├── gep_icons/          # Validator, build and report modules
+│   ├── vendor_tabler.py    # Downloads and pins Tabler Icons
+│   ├── import_figma.py     # Imports Figma exports into svg/pictographs
+│   ├── render_report.py    # Re-renders the QA summary
+│   └── helpers/            # Older one-off utility scripts
 │       ├── background.py
 │       ├── category-generator.py
 │       ├── check_icons.py
@@ -66,15 +78,22 @@ gep-icon-library/
 │       ├── recolor_svg-cssmethod.py
 │       └── remove-svg-dimensions.py
 ├── script/
-│   ├── main.js             # Main application logic
+│   ├── main.js             # Main application logic (cards, filters, exports)
+│   ├── site.js             # Hero, counts, Tabler tab, modal focus
 │   └── highlight.js        # Syntax highlighting
 ├── styles/
-│   └── main.css            # Application styling
+│   ├── main.css            # Application styling (cards)
+│   └── site.css            # Hero, setup bar, library heading
 ├── svg/                    # Source icon files
 │   ├── pictographs/
 │   ├── ui icons/
 │   ├── wireblocks/
-│   └── non-scaling/
+│   ├── non-scaling/        # Wireblock backgrounds (served from the DAM)
+│   └── tabler/             # Vendored Tabler Icons (MIT)
+├── dist/                   # Built sprite + config (snapshot for local dev; CI rebuilds)
+├── tests/                  # pytest suite, fixtures, browser smoke + visual checks
+├── docs/                   # Pipeline docs and import records
+├── .github/workflows/      # validate.yml (PRs), deploy.yml (main)
 ├── meta/                   # Metadata & assets
 └── zbackup/               # Backup configurations
 ```
@@ -109,15 +128,17 @@ Before you begin, ensure you have the following installed:
 1. Navigate to `http://localhost:3000/tag-manager.html` (while server is running)
 2. Search for icons by filename
 3. Add categories and tags for organization
-4. Changes are saved to `icon-tags.json`
+4. Edits are kept in this browser until you click **Download icon-tags.json**. Replace `dist/icon-tags.json` with the download and commit it (or upload it in a pull request)
 
-### Generate Sprite Sheet
-1. Navigate to the `python/` directory
-2. Run: `python generate.py`
-3. Follow the prompts to specify:
-   - Sprite file name
-   - Icon categories to include
-4. Output files are generated in the `dist/` folder
+### Build the Sprite
+```bash
+python -m venv .venv
+.venv/Scripts/pip install -r requirements-dev.txt     # macOS/Linux: .venv/bin/pip
+.venv/Scripts/python python/build.py --out . --report-dir qa
+```
+This validates every file in `svg/`, rewrites `dist/` and writes a QA report to `qa/` (`qa/review/index.html` shows before/after previews). Source SVGs are never modified. `python python/generate.py` does the same with a prompt.
+
+Run the tests with `python -m pytest -q tests/python` and, with Node 22+ and Chrome or Edge installed, `python python/build.py --out _site --site && node tests/browser/smoke.mjs _site`.
 
 ---
 
@@ -179,13 +200,13 @@ Each icon entry contains:
 The system includes an extensive GEP color library organized into groups:
 
 ### Quick Colors (Primary)
-- `icon-blue` (#0072BC)
-- `icon-dark-blue` (#002F6E)
-- `icon-light-blue` (#3DB5E6)
-- `icon-green` (#008996)
-- `icon-red` (#ED1C24)
-- `icon-orange` (#F28B00)
-- `icon-violet` (#831A5B)
+- `hs-blue` (#0072BC)
+- `hs-dark-blue` (#002F6E)
+- `hs-light-blue` (#3DB5E6)
+- `hs-green` (#008996)
+- `hs-red` (#ED1C24)
+- `hs-orange` (#F28B00)
+- `hs-violet` (#831A5B)
 
 ### Extended Palette
 Each primary color includes shade variations:
@@ -193,12 +214,12 @@ Each primary color includes shade variations:
 - `-t1` through `-t4`: Tints (lighter variations)
 
 ### Neutrals
-- `icon-dark-gray` (#474F50)
-- `icon-gray` (#6B6F70)
-- `icon-light-gray-1` (#F7F7F6)
-- `icon-light-gray-2` (#E6E6E6)
-- `icon-black` (#000000)
-- `icon-white` (#FFFFFF)
+- `hs-dark-gray` (#474F50)
+- `hs-gray` (#6B6F70)
+- `hs-light-gray-1` (#F7F7F6)
+- `hs-light-gray-2` (#E6E6E6)
+- `hs-black` (#000000)
+- `hs-white` (#FFFFFF)
 
 ---
 
@@ -223,17 +244,19 @@ Each primary color includes shade variations:
 1. **Include Master CSS** from the exported styles
 2. **Use icon classes** in your HTML:
    ```html
-   <svg class="icon icon-blue">
-     <use xlink:href="sprite.svg#IconName"></use>
+   <svg class="hs-pictograph hs-blue">
+     <use href="https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg#Business_24-7"></use>
    </svg>
    ```
 3. **Apply color classes**:
    ```html
-   <svg class="icon icon-blue-t4 icon-lg">
-     <use xlink:href="sprite.svg#IconName"></use>
+   <svg class="hs-icon hs-icon-lg hs-blue-t4">
+     <use href="…/dist/hs-icons-master.svg#thumbs-up"></use>
    </svg>
    ```
-4. **Size modifiers**: `icon-sm`, `icon-md`, `icon-lg`
+4. **Size modifiers**: `hs-icon-sm`, `hs-icon-md`, `hs-icon-lg` (UI icons) and `hs-pictograph-sm`, `-md`, `-lg`
+
+The sprite must be served from the **same origin** as the page (`<use>` doesn't load cross-origin sprites).
 
 ### For Icon Management & Tagging
 
@@ -247,7 +270,7 @@ Each primary color includes shade variations:
    - Enter descriptive keywords
    - Separate with commas
    - Can include visual, functional, and contextual terms
-6. **Save changes** - automatically updates `icon-tags.json`
+6. **Download icon-tags.json** - edits live in your browser until you download the file and commit it to `dist/icon-tags.json`
 
 ---
 
@@ -277,10 +300,9 @@ Each primary color includes shade variations:
    - `svg/wireblocks/` - Wireframe/decorative
    - `svg/non-scaling/` - Icons with non-scaling strokes
 
-4. **Generate sprite sheet** (when adding or updating icons):
+4. **Build the sprite** (when adding or updating icons):
    ```bash
-   cd python
-   python generate.py
+   python python/build.py --out . --report-dir qa
    ```
 
 5. **Start the local server** from the project root directory:
@@ -398,7 +420,7 @@ Add domain-specific language: `medical`, `dental`, `equipment`, `product`
 
 ### Icons not appearing
 - Verify SVG files are in `/svg` subdirectories
-- Check that `generate.py` completed successfully
+- Check that `python/build.py` exited with 0 and read `qa/summary.md`
 - Ensure `dist/` folder contains generated files
 
 ### Search not working
@@ -424,14 +446,9 @@ See [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🤝 Contributing
+## 🤝 Maintenance
 
-To add improvements:
-1. Update source SVG files in `/svg`
-2. Run sprite generation
-3. Add/update tags via tag-manager
-4. Test in index.html viewer
-5. Submit changes with updated assets
+This library is maintained by one person; assets are added only by the maintainer (see [docs/ADDING-ASSETS.md](docs/ADDING-ASSETS.md)). Every pull request runs the **Validate assets** workflow: the build, unit tests and a browser smoke test.
 
 ---
 
@@ -470,7 +487,7 @@ A: Categories are broad organizational buckets (business, medical). Tags are spe
 A: Yes! That's the benefit. An icon can be in "business" AND "product" AND "corporate".
 
 **Q: Will running Python overwrite my categories/tags?**
-A: No! icon-tags.json is completely separate. Python never touches it.
+A: No. The build copies icon-tags.json unchanged; it only checks it and lists untagged assets.
 
 **Q: How do I add a new category?**
 A: Just type it in the category input in the tag manager. It will appear in the dropdown automatically.
@@ -485,4 +502,4 @@ A: Click "Download icon-tags.json" regularly. Save to Git or cloud storage.
 A: Yes! It's just JSON. But the tag manager is safer and easier.
 
 **Q: Why do I need npx serve?**
-A: The application uses JavaScript modules and local file references that require a proper HTTP server. Opening files directly in the browser won't work correctly.
+A: The viewer fetches the sprite and JSON files, which browsers block for `file://` pages. Opening files directly in the browser won't work correctly.
