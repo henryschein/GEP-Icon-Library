@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-tether"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M14.08 20.188c-1.15 1.083 -3.02 1.083 -4.17 0l-6.93 -6.548c-.96 -.906 -1.27 -2.624 -.69 -3.831l2.4 -5.018c.47 -.991 1.72 -1.791 2.78 -1.791h9.06c1.06 0 2.31 .802 2.78 1.79l2.4 5.019c.58 1.207 .26 2.925 -.69 3.83c-3.453 3.293 -3.466 3.279 -6.94 6.549" />
-  <path d="M12 15v-7" />
-  <path d="M8 8h8" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M63.528 88.571c-4.715 4.44-12.382 4.44-17.097 0l-28.413-26.847c-3.936-3.715-5.207-10.758-2.829-15.707l9.84-20.574c1.927-4.063 7.052-7.343 11.398-7.343h37.146c4.346 0 9.471 3.288 11.398 7.339l9.84 20.578c2.378 4.949 1.066 11.992-2.829 15.703c-14.157 13.501-14.211 13.444-28.454 26.851"/><path d="M55 67.3v-28.7"/><path d="M38.6 38.6h32.8"/></svg>

@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-google-play"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" />
-  <path d="M15 9l-10.5 11.5" />
-  <path d="M4.5 3.5l10.5 11.5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.2 21.011v67.978a2.87 2.87 0 0 0 4.305 2.485l59.95-34.522a2.255 2.255 0 0 0 0-3.907l-59.95-34.518a2.87 2.87 0 0 0-4.305 2.489l0-.004"/><path d="M67.3 42.7l-43.05 47.15"/><path d="M24.25 20.15l43.05 47.15"/></svg>

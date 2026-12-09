@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-temperature"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M15 12.964a4.998 4.998 0 1 1 -6 0v-2.964h6v2.964zm0 -7.964v3h-6v-3a3 3 0 0 1 6 0z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M67.3 58.952a20.492 20.492 0 1 1-24.6 0v-12.152h24.6v12.152zm0-32.652v12.3h-24.6v-12.3a12.3 12.3 0 0 1 24.6 0z"/></svg>

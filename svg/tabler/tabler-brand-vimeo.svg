@@ -1,15 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-vimeo"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M3 8.5l1 1s1.5 -1.102 2 -.5c.509 .609 1.863 7.65 2.5 9c.556 1.184 1.978 2.89 4 1.5c2 -1.5 7.5 -5.5 8.5 -11.5c.444 -2.661 -1 -4 -2.5 -4c-2 0 -4.047 1.202 -4.5 4c2.05 -1.254 2.551 1 1.5 3c-1.052 2 -2 3 -2.5 3c-.49 0 -.924 -1.165 -1.5 -3.5c-.59 -2.42 -.5 -6.5 -3 -6.5s-5.5 4.5 -5.5 4.5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.1 40.65l4.1 4.1s6.15-4.518 8.2-2.05c2.087 2.497 7.638 31.365 10.25 36.9c2.28 4.854 8.11 11.849 16.4 6.15c8.2-6.15 30.75-22.55 34.85-47.15c1.82-10.91-4.1-16.4-10.25-16.4c-8.2 0-16.593 4.928-18.45 16.4c8.405-5.141 10.459 4.1 6.15 12.3c-4.313 8.2-8.2 12.3-10.25 12.3c-2.009 0-3.788-4.776-6.15-14.35c-2.419-9.922-2.05-26.65-12.3-26.65s-22.55 18.45-22.55 18.45"/></svg>

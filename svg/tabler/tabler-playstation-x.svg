@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-playstation-x"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 21a9 9 0 0 0 9 -9a9 9 0 0 0 -9 -9a9 9 0 0 0 -9 9a9 9 0 0 0 9 9" />
-  <path d="M8.5 8.5l7 7" />
-  <path d="M8.5 15.5l7 -7" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 91.9a36.9 36.9 0 0 0 36.9-36.9a36.9 36.9 0 0 0-36.9-36.9a36.9 36.9 0 0 0-36.9 36.9a36.9 36.9 0 0 0 36.9 36.9"/><path d="M40.65 40.65l28.7 28.7"/><path d="M40.65 69.35l28.7-28.7"/></svg>

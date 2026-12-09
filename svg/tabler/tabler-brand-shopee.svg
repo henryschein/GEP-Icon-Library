@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-shopee"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M4 7l.867 12.143a2 2 0 0 0 2 1.857h10.276a2 2 0 0 0 2 -1.857l.867 -12.143h-16l-.01 0" />
-  <path d="M8.5 7c0 -1.653 1.5 -4 3.5 -4s3.5 2.347 3.5 4" />
-  <path d="M9.5 17c.413 .462 1 1 2.5 1s2.5 -.897 2.5 -2s-1 -1.5 -2.5 -2s-2 -1.47 -2 -2c0 -1.104 1 -2 2 -2s1.5 0 2.5 1" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.2 34.5l3.555 49.786a8.2 8.2 0 0 0 8.2 7.614h42.132a8.2 8.2 0 0 0 8.2-7.614l3.555-49.786h-65.6l-.041 0"/><path d="M40.65 34.5c0-6.777 6.15-16.4 14.35-16.4s14.35 9.623 14.35 16.4"/><path d="M44.75 75.5c1.693 1.894 4.1 4.1 10.25 4.1s10.25-3.678 10.25-8.2s-4.1-6.15-10.25-8.2s-8.2-6.027-8.2-8.2c0-4.526 4.1-8.2 8.2-8.2s6.15 0 10.25 4.1"/></svg>

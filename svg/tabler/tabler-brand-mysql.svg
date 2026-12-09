@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-mysql"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M13 21c-1.427 -1.026 -3.59 -3.854 -4 -6c-.486 .77 -1.501 2 -2 2c-1.499 -.888 -.574 -3.973 0 -6c-1.596 -1.433 -2.468 -2.458 -2.5 -4c-3.35 -3.44 -.444 -5.27 2.5 -3h1c8.482 .5 6.421 8.07 9 11.5c2.295 .522 3.665 2.254 5 3.5c-2.086 -.2 -2.784 -.344 -3.5 0c.478 1.64 2.123 2.2 3.5 3" />
-  <path d="M9 7h.01" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M59.1 91.9c-5.851-4.207-14.719-15.801-16.4-24.6c-1.993 3.157-6.154 8.2-8.2 8.2c-6.146-3.641-2.353-16.289 0-24.6c-6.544-5.875-10.119-10.078-10.25-16.4c-13.735-14.104-1.82-21.607 10.25-12.3h4.1c34.776 2.05 26.326 33.087 36.9 47.15c9.409 2.14 15.026 9.241 20.5 14.35c-8.553-.82-11.414-1.41-14.35 0c1.96 6.724 8.704 9.02 14.35 12.3"/><path d="M42.7 34.5h.041"/></svg>

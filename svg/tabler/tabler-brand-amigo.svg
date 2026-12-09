@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-amigo"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-  <path d="M9.591 3.635l-7.13 14.082c-1.712 3.38 1.759 5.45 3.69 3.573l1.86 -1.81c3.142 -3.054 4.959 -2.99 8.039 .11l1.329 1.337c2.372 2.387 5.865 .078 4.176 -3.225l-7.195 -14.067c-1.114 -2.18 -3.666 -2.18 -4.77 0" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M46.8 55a8.2 8.2 0 1 0 16.4 0a8.2 8.2 0 1 0-16.4 0"/><path d="M45.123 20.703l-29.233 57.736c-7.019 13.858 7.212 22.345 15.129 14.649l7.626-7.421c12.882-12.521 20.332-12.259 32.96 .451l5.449 5.482c9.725 9.787 24.046 .32 17.122-13.222l-29.499-57.675c-4.567-8.938-15.031-8.938-19.557 0"/></svg>

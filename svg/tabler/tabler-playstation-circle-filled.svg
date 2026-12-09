@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-playstation-circle"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 22a10 10 0 1 1 0 -20a10 10 0 1 1 0 20m-5.5 -10a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M55 96a41 41 0 1 1 0-82a41 41 0 1 1 0 82m-22.55-41a22.55 22.55 0 1 0 45.1 0a22.55 22.55 0 1 0-45.1 0"/></svg>

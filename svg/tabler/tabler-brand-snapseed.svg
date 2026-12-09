@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-snapseed"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M8.152 3.115a.46 .46 0 0 0 -.609 0c-2.943 2.58 -4.529 5.441 -4.543 8.378c0 2.928 1.586 5.803 4.543 8.392a.46 .46 0 0 0 .61 0c2.957 -2.589 4.547 -5.464 4.547 -8.392c0 -2.928 -1.6 -5.799 -4.548 -8.378" />
-  <path d="M8 20l12.09 -.011c.503 0 .91 -.434 .91 -.969v-6.063c0 -.535 -.407 -.968 -.91 -.968h-7.382" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M39.223 18.572a1.886 1.886 0 0 0-2.497 0c-12.066 10.578-18.569 22.308-18.626 34.35c0 12.005 6.503 23.792 18.626 34.407a1.886 1.886 0 0 0 2.501 0c12.124-10.615 18.643-22.402 18.643-34.407c0-12.005-6.56-23.776-18.647-34.35"/><path d="M38.6 87.8l49.569-.045c2.062 0 3.731-1.779 3.731-3.973v-24.858c0-2.193-1.669-3.969-3.731-3.969h-30.266"/></svg>

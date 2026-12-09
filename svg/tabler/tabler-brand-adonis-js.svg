@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-adonis-js"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 3c7.2 0 9 1.8 9 9c0 7.2 -1.8 9 -9 9c-7.2 0 -9 -1.8 -9 -9c0 -7.2 1.8 -9 9 -9" />
-  <path d="M8.863 16.922c1.137 -.422 1.637 -.922 3.137 -.922s2 .5 3.138 .922c.713 .264 1.516 -.102 1.778 -.772c.126 -.32 .11 -.673 -.044 -.983l-3.708 -7.474c-.297 -.598 -1.058 -.859 -1.7 -.583a1.24 1.24 0 0 0 -.627 .583l-3.709 7.474c-.321 .648 -.017 1.415 .679 1.714c.332 .143 .715 .167 1.056 .04l0 .001" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 18.1c29.52 0 36.9 7.38 36.9 36.9c0 29.52-7.38 36.9-36.9 36.9c-29.52 0-36.9-7.38-36.9-36.9c0-29.52 7.38-36.9 36.9-36.9"/><path d="M42.138 75.18c4.662-1.73 6.712-3.78 12.862-3.78s8.2 2.05 12.866 3.78c2.923 1.082 6.216-.418 7.29-3.165c.517-1.312 .451-2.759-.18-4.03l-15.203-30.643c-1.218-2.452-4.338-3.522-6.97-2.39a5.084 5.084 0 0 0-2.571 2.39l-15.207 30.643c-1.316 2.657-.07 5.801 2.784 7.027c1.361 .586 2.931 .685 4.33 .164l0 .004"/></svg>

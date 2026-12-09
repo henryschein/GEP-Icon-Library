@@ -1,18 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-device-nintendo"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M10 20v-16h-3a4 4 0 0 0 -4 4v8a4 4 0 0 0 4 4h3" />
-  <path d="M14 20v-16h3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-3" />
-  <path d="M16.5 15.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" fill="currentColor" />
-  <path d="M5.5 8.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" fill="currentColor" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M46.8 87.8v-65.6h-12.3a16.4 16.4 0 0 0-16.4 16.4v32.8a16.4 16.4 0 0 0 16.4 16.4h12.3"/><path d="M63.2 87.8v-65.6h12.3a16.4 16.4 0 0 1 16.4 16.4v32.8a16.4 16.4 0 0 1-16.4 16.4h-12.3"/><path d="M73.45 69.35a4.1 4.1 0 1 0 8.2 0a4.1 4.1 0 1 0-8.2 0" fill="currentColor"/><path d="M28.35 40.65a4.1 4.1 0 1 0 8.2 0a4.1 4.1 0 1 0-8.2 0" fill="currentColor"/></svg>

@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-chess-knight"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M8 16l-1.447 .724a1 1 0 0 0 -.553 .894v2.382h12v-2.382a1 1 0 0 0 -.553 -.894l-1.447 -.724h-8" />
-  <path d="M9 3l1 3l-3.491 2.148a1 1 0 0 0 .524 1.852h2.967l-2.073 6h7.961l.112 -5c0 -3 -1.09 -5.983 -4 -7c-1.94 -.678 -2.94 -1.011 -3 -1" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M38.6 71.4l-5.933 2.968a4.1 4.1 0 0 0-2.267 3.665v9.766h49.2v-9.766a4.1 4.1 0 0 0-2.267-3.665l-5.933-2.968h-32.8"/><path d="M42.7 18.1l4.1 12.3l-14.313 8.807a4.1 4.1 0 0 0 2.148 7.593h12.165l-8.499 24.6h32.64l.459-20.5c0-12.3-4.469-24.53-16.4-28.7c-7.954-2.78-12.054-4.145-12.3-4.1"/></svg>

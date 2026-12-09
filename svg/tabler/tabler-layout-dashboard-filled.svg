@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-layout-dashboard"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M9 3a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2zm0 12a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-2a2 2 0 0 1 2 -2zm10 -4a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2zm0 -8a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-2a2 2 0 0 1 2 -2z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M42.7 18.1a8.2 8.2 0 0 1 8.2 8.2v24.6a8.2 8.2 0 0 1-8.2 8.2h-16.4a8.2 8.2 0 0 1-8.2-8.2v-24.6a8.2 8.2 0 0 1 8.2-8.2zm0 49.2a8.2 8.2 0 0 1 8.2 8.2v8.2a8.2 8.2 0 0 1-8.2 8.2h-16.4a8.2 8.2 0 0 1-8.2-8.2v-8.2a8.2 8.2 0 0 1 8.2-8.2zm41-16.4a8.2 8.2 0 0 1 8.2 8.2v24.6a8.2 8.2 0 0 1-8.2 8.2h-16.4a8.2 8.2 0 0 1-8.2-8.2v-24.6a8.2 8.2 0 0 1 8.2-8.2zm0-32.8a8.2 8.2 0 0 1 8.2 8.2v8.2a8.2 8.2 0 0 1-8.2 8.2h-16.4a8.2 8.2 0 0 1-8.2-8.2v-8.2a8.2 8.2 0 0 1 8.2-8.2z"/></svg>

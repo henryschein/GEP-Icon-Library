@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-barrier-block"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M15 21a1 1 0 0 1 0 -2h1v-2h-8v2h1a1 1 0 0 1 0 2h-4a1 1 0 0 1 0 -2h1v-2h-1a2 2 0 0 1 -2 -2v-7a2 2 0 0 1 2 -2h1v-1a1 1 0 1 1 2 0v1h8v-1a1 1 0 0 1 2 0v1h1a2 2 0 0 1 2 2v7a2 2 0 0 1 -2 2h-1v2h1a1 1 0 0 1 0 2zm-2.086 -13l-7 7h4.17l6.916 -7zm6.086 2.914l-4.086 4.086h4.086zm-10.916 -2.914h-3.084v3.084z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M67.3 91.9a4.1 4.1 0 0 1 0-8.2h4.1v-8.2h-32.8v8.2h4.1a4.1 4.1 0 0 1 0 8.2h-16.4a4.1 4.1 0 0 1 0-8.2h4.1v-8.2h-4.1a8.2 8.2 0 0 1-8.2-8.2v-28.7a8.2 8.2 0 0 1 8.2-8.2h4.1v-4.1a4.1 4.1 0 1 1 8.2 0v4.1h32.8v-4.1a4.1 4.1 0 0 1 8.2 0v4.1h4.1a8.2 8.2 0 0 1 8.2 8.2v28.7a8.2 8.2 0 0 1-8.2 8.2h-4.1v8.2h4.1a4.1 4.1 0 0 1 0 8.2zm-8.553-53.3l-28.7 28.7h17.097l28.356-28.7zm24.953 11.947l-16.753 16.753h16.753zm-44.756-11.947h-12.644v12.644z"/></svg>

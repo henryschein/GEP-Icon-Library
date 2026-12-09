@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-debian"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 17c-2.397 -.943 -4 -3.153 -4 -5.635c0 -2.19 1.039 -3.14 1.604 -3.595c2.646 -2.133 6.396 -.27 6.396 3.23c0 2.5 -2.905 2.121 -3.5 1.5c-.595 -.621 -1 -1.5 -.5 -2.5" />
-  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 75.5c-9.828-3.866-16.4-12.927-16.4-23.103c0-8.979 4.26-12.874 6.576-14.739c10.849-8.745 26.224-1.107 26.224 13.243c0 10.25-11.91 8.696-14.35 6.15c-2.439-2.546-4.1-6.15-2.05-10.25"/><path d="M18.1 55a36.9 36.9 0 1 0 73.8 0a36.9 36.9 0 1 0-73.8 0"/></svg>

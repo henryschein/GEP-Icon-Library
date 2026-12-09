@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-playstation-triangle"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 22a10 10 0 1 1 0 -20a10 10 0 1 1 0 20m-4.5 -6h9a1 1 0 0 0 .872 -1.49l-4.5 -8a1 1 0 0 0 -1.744 0l-4.5 8a1 1 0 0 0 .872 1.49z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M55 96a41 41 0 1 1 0-82a41 41 0 1 1 0 82m-18.45-24.6h36.9a4.1 4.1 0 0 0 3.575-6.109l-18.45-32.8a4.1 4.1 0 0 0-7.15 0l-18.45 32.8a4.1 4.1 0 0 0 3.575 6.109z"/></svg>

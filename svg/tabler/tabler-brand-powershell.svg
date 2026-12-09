@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-powershell"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M4.887 20h11.868c.893 0 1.664 -.665 1.847 -1.592l2.358 -12c.212 -1.081 -.442 -2.14 -1.462 -2.366a1.784 1.784 0 0 0 -.385 -.042h-11.868c-.893 0 -1.664 .665 -1.847 1.592l-2.358 12c-.212 1.081 .442 2.14 1.462 2.366c.127 .028 .256 .042 .385 .042" />
-  <path d="M9 8l4 4l-6 4" />
-  <path d="M12 16h3" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M25.837 87.8h48.659c3.661 0 6.822-2.726 7.573-6.527l9.668-49.2c.869-4.432-1.812-8.774-5.994-9.701a7.314 7.314 0 0 0-1.578-.172h-48.659c-3.661 0-6.822 2.726-7.573 6.527l-9.668 49.2c-.869 4.432 1.812 8.774 5.994 9.701c.521 .115 1.05 .172 1.578 .172"/><path d="M42.7 38.6l16.4 16.4l-24.6 16.4"/><path d="M55 71.4h12.3"/></svg>

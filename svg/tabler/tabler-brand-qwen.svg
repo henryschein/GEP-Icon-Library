@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-qwen"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M7.73 7.32l2.39 -4.24l2.41 0l1.2 2.1l4.65 0l1.23 2.14l-1.23 2.14l-9.42 0l-1.23 -2.14" />
-  <path d="M18.49 10.63l2.47 4.2l-1.2 2.07l-2.42 -.01l-2.33 4.03l-2.47 0l-1.23 -2.14l4.71 -8.15l2.47 0" />
-  <path d="M10.24 18.29l-4.87 .04l-1.2 -2.07l1.22 -2.09l-2.33 -4.03l1.23 -2.14l2.47 0l4.71 8.15l-1.23 2.14" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M37.493 35.812l9.799-17.384l9.881 0l4.92 8.61l19.065 0l5.043 8.774l-5.043 8.774l-38.622 0l-5.043-8.774"/><path d="M81.609 49.383l10.127 17.22l-4.92 8.487l-9.922-.041l-9.553 16.523l-10.127 0l-5.043-8.774l19.311-33.415l10.127 0"/><path d="M47.784 80.789l-19.967 .164l-4.92-8.487l5.002-8.569l-9.553-16.523l5.043-8.774l10.127 0l19.311 33.415l-5.043 8.774"/></svg>

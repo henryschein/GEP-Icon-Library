@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-heart-bitcoin"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M17 21v-6m2 0v-1.5m0 9v-1.5m-2 -3h3m-1 0h.5a1.5 1.5 0 0 1 0 3h-3.5m3 -3h.5a1.5 1.5 0 0 0 0 -3h-3.5" />
-  <path d="M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.785 4.444" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M75.5 91.9v-24.6m8.2 0v-6.15m0 36.9v-6.15m-8.2-12.3h12.3m-4.1 0h2.05a6.15 6.15 0 0 1 0 12.3h-14.35m12.3-12.3h2.05a6.15 6.15 0 0 0 0-12.3h-14.35"/><path d="M59.1 83.7l-4.1 4.1l-30.75-30.455a20.5 20.5 0 1 1 30.75-26.921a20.5 20.5 0 0 1 36.018 18.22"/></svg>

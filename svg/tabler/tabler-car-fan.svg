@@ -1,18 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-car-fan"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 12v-9l4.912 1.914a1.7 1.7 0 0 1 .428 2.925l-5.34 4.161" />
-  <path d="M12 12h9l-1.914 4.912a1.7 1.7 0 0 1 -2.925 .428l-4.161 -5.34" />
-  <path d="M12 12h-9l1.914 -4.912a1.7 1.7 0 0 1 2.925 -.428l4.161 5.34" />
-  <path d="M12 12v9l-4.912 -1.914a1.7 1.7 0 0 1 -.428 -2.925l5.34 -4.161" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 55v-36.9l20.139 7.847a6.97 6.97 0 0 1 1.755 11.992l-21.894 17.06"/><path d="M55 55h36.9l-7.847 20.139a6.97 6.97 0 0 1-11.992 1.755l-17.06-21.894"/><path d="M55 55h-36.9l7.847-20.139a6.97 6.97 0 0 1 11.992-1.755l17.06 21.894"/><path d="M55 55v36.9l-20.139-7.847a6.97 6.97 0 0 1-1.755-11.992l21.894-17.06"/></svg>

@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-circle-play"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M2 12a10 10 0 1 1 20 0a10 10 0 1 1 -20 0m6 -2.994v5.986a2 2 0 0 0 3.034 1.72l4.992 -2.994a2 2 0 0 0 0 -3.436l-4.992 -2.994a2 2 0 0 0 -3.034 1.718z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M14 55a41 41 0 1 1 82 0a41 41 0 1 1-82 0m24.6-12.275v24.543a8.2 8.2 0 0 0 12.439 7.052l20.467-12.275a8.2 8.2 0 0 0 0-14.088l-20.467-12.275a8.2 8.2 0 0 0-12.439 7.044z"/></svg>

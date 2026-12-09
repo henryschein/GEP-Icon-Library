@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-kakao-talk"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M10 8v7" />
-  <path d="M14 10l-2 2.5l2 2.5" />
-  <path d="M12 4c4.97 0 9 3.358 9 7.5c0 4.142 -4.03 7.5 -9 7.5c-.67 0 -1.323 -.061 -1.95 -.177l-3.05 2.177l.592 -2.962c-2.741 -1.284 -4.592 -3.73 -4.592 -6.538c0 -4.142 4.03 -7.5 9 -7.5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M46.8 38.6v28.7"/><path d="M63.2 46.8l-8.2 10.25l8.2 10.25"/><path d="M55 22.2c20.377 0 36.9 13.768 36.9 30.75c0 16.982-16.523 30.75-36.9 30.75c-2.747 0-5.424-.25-7.995-.726l-12.505 8.926l2.427-12.144c-11.238-5.264-18.827-15.293-18.827-26.806c0-16.982 16.523-30.75 36.9-30.75"/></svg>

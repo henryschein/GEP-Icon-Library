@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-bandlab"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M6.885 7l-2.536 4.907c-2.021 3.845 -2.499 8.775 3.821 9.093h6.808c4.86 -.207 7.989 -2.975 4.607 -9.093l-2.988 -4.907" />
-  <path d="M15.078 4h-5.136l3.678 8.768c.547 1.14 .847 1.822 .162 2.676c-.053 .093 -1.332 1.907 -3.053 1.495c-.825 -.187 -1.384 -.926 -1.32 -1.74c.04 -.91 .62 -1.717 1.488 -2.074a4.463 4.463 0 0 1 2.723 -.358" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M34.028 34.5l-10.398 20.119c-8.286 15.764-10.246 35.977 15.666 37.281h27.913c19.926-.849 32.755-12.197 18.889-37.281l-12.251-20.119"/><path d="M67.62 22.2h-21.058l15.08 35.949c2.243 4.674 3.473 7.47 .664 10.972c-.217 .381-5.461 7.819-12.517 6.13c-3.382-.767-5.674-3.797-5.412-7.134c.164-3.731 2.542-7.04 6.101-8.503a18.298 18.298 0 0 1 11.164-1.468"/></svg>

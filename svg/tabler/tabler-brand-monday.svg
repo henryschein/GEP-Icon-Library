@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-monday"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M18 15.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0" />
-  <path d="M9.5 7a1.5 1.5 0 0 1 1.339 2.177l-4.034 7.074c-.264 .447 -.75 .749 -1.305 .749a1.5 1.5 0 0 1 -1.271 -2.297l3.906 -6.827a1.5 1.5 0 0 1 1.365 -.876" />
-  <path d="M16.5 7a1.5 1.5 0 0 1 1.339 2.177l-4.034 7.074c-.264 .447 -.75 .749 -1.305 .749a1.5 1.5 0 0 1 -1.271 -2.297l3.906 -6.827a1.5 1.5 0 0 1 1.365 -.876" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M79.6 69.35a6.15 6.15 0 1 0 12.3 0a6.15 6.15 0 1 0-12.3 0"/><path d="M44.75 34.5a6.15 6.15 0 0 1 5.49 8.926l-16.539 29.003c-1.082 1.833-3.075 3.071-5.35 3.071a6.15 6.15 0 0 1-5.211-9.418l16.015-27.991a6.15 6.15 0 0 1 5.596-3.592"/><path d="M73.45 34.5a6.15 6.15 0 0 1 5.49 8.926l-16.539 29.003c-1.082 1.833-3.075 3.071-5.35 3.071a6.15 6.15 0 0 1-5.211-9.418l16.015-27.991a6.15 6.15 0 0 1 5.596-3.592"/></svg>

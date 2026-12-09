@@ -1,15 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-guitar-pick"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M16 18.5c2 -2.5 4 -6.5 4 -10.5c0 -2.946 -2.084 -4.157 -4.204 -4.654c-.864 -.23 -2.13 -.346 -3.796 -.346c-1.667 0 -2.932 .115 -3.796 .346c-2.12 .497 -4.204 1.708 -4.204 4.654c0 3.312 2 8 4 10.5c.297 .37 .618 .731 .963 1.081l.354 .347a3.9 3.9 0 0 0 5.364 0a14.05 14.05 0 0 0 1.319 -1.428" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M71.4 81.65c8.2-10.25 16.4-26.65 16.4-43.05c0-12.079-8.544-17.044-17.236-19.081c-3.542-.943-8.733-1.419-15.564-1.419c-6.835 0-12.021 .471-15.564 1.419c-8.692 2.038-17.236 7.003-17.236 19.081c0 13.579 8.2 32.8 16.4 43.05c1.218 1.517 2.534 2.997 3.948 4.432l1.451 1.423a15.99 15.99 0 0 0 21.992 0a57.605 57.605 0 0 0 5.408-5.855"/></svg>

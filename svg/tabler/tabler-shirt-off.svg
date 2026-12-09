@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-shirt-off"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M8.243 4.252l.757 -.252c0 .43 .09 .837 .252 1.206m1.395 1.472a3 3 0 0 0 4.353 -2.678l6 2v5h-3v3m0 4v1a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1v-8h-3v-5l2.26 -.753" />
-  <path d="M3 3l18 18" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M39.596 23.233l3.104-1.033c0 1.763 .369 3.432 1.033 4.945m5.719 6.035a12.3 12.3 0 0 0 17.847-10.98l24.6 8.2v20.5h-12.3v12.3m0 16.4v4.1a4.1 4.1 0 0 1-4.1 4.1h-41a4.1 4.1 0 0 1-4.1-4.1v-32.8h-12.3v-20.5l9.266-3.087"/><path d="M18.1 18.1l73.8 73.8"/></svg>

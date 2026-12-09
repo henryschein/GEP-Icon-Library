@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-envato"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M4.711 17.875c-.534 -1.339 -1.35 -4.178 .129 -6.47c1.415 -2.193 3.769 -3.608 5.099 -4.278l-5.229 10.748l.001 0" />
-  <path d="M19.715 12.508c-.54 3.409 -2.094 6.156 -4.155 7.348c-4.069 2.353 -8.144 .45 -9.297 -.188c.877 -1.436 4.433 -7.22 6.882 -10.591c2.714 -3.737 5.864 -5.978 6.565 -6.077c0 .201 .03 .55 .071 1.03c.144 1.709 .443 5.264 -.066 8.478" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M25.115 79.087c-2.189-5.49-5.535-17.13 .529-26.527c5.801-8.991 15.453-14.793 20.906-17.54l-21.439 44.067l.004 0"/><path d="M86.631 57.083c-2.214 13.977-8.585 25.24-17.035 30.127c-16.683 9.647-33.39 1.845-38.118-.771c3.596-5.888 18.175-29.602 28.216-43.423c11.127-15.322 24.042-24.51 26.916-24.916c0 .824 .123 2.255 .291 4.223c.59 7.007 1.816 21.582-.271 34.76"/></svg>

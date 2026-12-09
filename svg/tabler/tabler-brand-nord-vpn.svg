@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-nord-vpn"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M9.992 15l-2.007 -3l-4.015 8c-2.212 -3.061 -2.625 -7.098 -.915 -10.463a10.14 10.14 0 0 1 8.945 -5.537a10.14 10.14 0 0 1 8.945 5.537c1.71 3.365 1.297 7.402 -.915 10.463l-4.517 -8l-1.505 1.5" />
-  <path d="M14.5 15l-3 -6l-2.5 4.5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M46.767 67.3l-8.229-12.3l-16.461 32.8c-9.069-12.55-10.762-29.102-3.751-42.898a41.574 41.574 0 0 1 36.674-22.702a41.574 41.574 0 0 1 36.674 22.702c7.011 13.796 5.318 30.348-3.751 42.898l-18.52-32.8l-6.17 6.15"/><path d="M65.25 67.3l-12.3-24.6l-10.25 18.45"/></svg>

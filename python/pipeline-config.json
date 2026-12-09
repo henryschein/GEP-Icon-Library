@@ -33,14 +33,15 @@
       "recolor": "currentColor"
     },
     "tabler": {
-      "_comment": "Third-party Tabler Icons (MIT). Vendored by python/vendor_tabler.py; don't upload here by hand.",
+      "_comment": "Third-party Tabler Icons (MIT). Vendored by python/vendor_tabler.py; don't upload here by hand. Disabled for now: the files stay in svg/tabler/ but aren't built or deployed. Set enabled to true to bring the Tabler tab back.",
+      "enabled": false,
       "type": "tabler",
       "label": "Tabler Icons",
       "prefix": null,
       "id_namespace": "tabler-",
       "in_sprite": true,
       "sprite": "hs-icons-tabler",
-      "non_scaling_stroke": false,
+      "non_scaling_stroke": true,
       "recolor": "none",
       "vendored": true,
       "tags_file": "third-party/tabler-icons/tags.json",

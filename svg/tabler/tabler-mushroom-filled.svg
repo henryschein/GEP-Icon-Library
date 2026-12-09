@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-mushroom"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M15 15v4a3 3 0 0 1 -5.995 .176l-.005 -.176v-4h6zm-10.1 -2a1.9 1.9 0 0 1 -1.894 -1.752l-.006 -.148c0 -5.023 4.027 -9.1 9 -9.1s9 4.077 9 9.1a1.9 1.9 0 0 1 -1.752 1.894l-.148 .006h-14.2z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M67.3 67.3v16.4a12.3 12.3 0 0 1-24.579 .722l-.02-.722v-16.4h24.6zm-41.41-8.2a7.79 7.79 0 0 1-7.765-7.183l-.025-.607c0-20.594 16.511-37.31 36.9-37.31s36.9 16.716 36.9 37.31a7.79 7.79 0 0 1-7.183 7.765l-.607 .025h-58.22z"/></svg>

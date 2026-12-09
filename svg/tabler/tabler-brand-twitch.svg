@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-twitch"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M4 5v11a1 1 0 0 0 1 1h2v4l4 -4h5.584c.266 0 .52 -.105 .707 -.293l2.415 -2.414c.187 -.188 .293 -.442 .293 -.708v-8.585a1 1 0 0 0 -1 -1h-14a1 1 0 0 0 -1 1l.001 0" />
-  <path d="M16 8l0 4" />
-  <path d="M12 8l0 4" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.2 26.3v45.1a4.1 4.1 0 0 0 4.1 4.1h8.2v16.4l16.4-16.4h22.894c1.091 0 2.132-.43 2.899-1.201l9.901-9.897c.767-.771 1.201-1.812 1.201-2.903v-35.199a4.1 4.1 0 0 0-4.1-4.1h-57.4a4.1 4.1 0 0 0-4.1 4.1l.004 0"/><path d="M71.4 38.6l0 16.4"/><path d="M55 38.6l0 16.4"/></svg>

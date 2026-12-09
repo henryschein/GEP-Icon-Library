@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-vlc"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M13.79 4.337l3.101 9.305c.33 .985 -.113 2.07 -1.02 2.499a9.148 9.148 0 0 1 -7.742 0c-.907 -.428 -1.35 -1.514 -1.02 -2.499l3.1 -9.305c.267 -.8 .985 -1.337 1.791 -1.337c.807 0 1.525 .537 1.79 1.337" />
-  <path d="M7 14h-1.429a2 2 0 0 0 -1.923 1.45l-.571 2a2 2 0 0 0 1.923 2.55h13.998a2 2 0 0 0 1.923 -2.55l-.572 -2a2 2 0 0 0 -1.923 -1.45h-1.426" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M62.339 23.582l12.714 38.15c1.353 4.038-.463 8.487-4.182 10.246a37.507 37.507 0 0 1-31.742 0c-3.719-1.755-5.535-6.207-4.182-10.246l12.71-38.15c1.095-3.28 4.038-5.482 7.343-5.482c3.309 0 6.252 2.202 7.339 5.482"/><path d="M34.5 63.2h-5.859a8.2 8.2 0 0 0-7.884 5.945l-2.341 8.2a8.2 8.2 0 0 0 7.884 10.455h57.392a8.2 8.2 0 0 0 7.884-10.455l-2.345-8.2a8.2 8.2 0 0 0-7.884-5.945h-5.847"/></svg>

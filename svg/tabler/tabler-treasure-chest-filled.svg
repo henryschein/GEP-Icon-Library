@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-treasure-chest"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M20 20h-3v-8h5v6a2 2 0 0 1 -2 2zm-5 0h-6v-8h2v1a1 1 0 0 0 2 0v-1h2v8zm-8 0h-3a2 2 0 0 1 -2 -2v-6h5v8zm15 -11v1h-5v-6a5 5 0 0 1 5 5zm-7 1h-6v-6h6v6zm-8 0h-5v-1a5 5 0 0 1 5 -5v6z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M87.8 87.8h-12.3v-32.8h20.5v24.6a8.2 8.2 0 0 1-8.2 8.2zm-20.5 0h-24.6v-32.8h8.2v4.1a4.1 4.1 0 0 0 8.2 0v-4.1h8.2v32.8zm-32.8 0h-12.3a8.2 8.2 0 0 1-8.2-8.2v-24.6h20.5v32.8zm61.5-45.1v4.1h-20.5v-24.6a20.5 20.5 0 0 1 20.5 20.5zm-28.7 4.1h-24.6v-24.6h24.6v24.6zm-32.8 0h-20.5v-4.1a20.5 20.5 0 0 1 20.5-20.5v24.6z"/></svg>

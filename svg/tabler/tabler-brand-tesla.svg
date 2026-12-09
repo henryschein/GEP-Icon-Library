@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-tesla"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 21l3 -11c2.359 0 3 0 3 1c0 0 1.18 -1.745 2 -3c-3.077 -1.464 -6 -1 -6 -1l-2 2l-2 -2s-2.923 -.464 -6 1c.82 1.255 2 3 2 3c0 -1 .744 -1 3 -1l3 11" />
-  <path d="M20 5c-5.114 -2 -10.886 -2 -16 0" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 91.9l12.3-45.1c9.672 0 12.3 0 12.3 4.1c0 0 4.838-7.154 8.2-12.3c-12.616-6.002-24.6-4.1-24.6-4.1l-8.2 8.2l-8.2-8.2s-11.984-1.902-24.6 4.1c3.362 5.145 8.2 12.3 8.2 12.3c0-4.1 3.05-4.1 12.3-4.1l12.3 45.1"/><path d="M87.8 26.3c-20.967-8.2-44.633-8.2-65.6 0"/></svg>

@@ -6774,20 +6774,7 @@
     }
   },
   "publicSpriteUrl": "https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg",
-  "buildId": "634672e6212b",
-  "libraries": [
-    {
-      "type": "tabler",
-      "label": "Tabler Icons",
-      "config": "./dist/hs-icons-tabler-config.json",
-      "count": 6916,
-      "tags": "./dist/hs-icons-tabler-tags.json",
-      "license": "./licenses/tabler-icons.txt",
-      "version": "3.56.0",
-      "homepage": "https://tabler.io/icons",
-      "licenseName": "MIT"
-    }
-  ],
+  "buildId": "24f989e38d38",
   "search": {
     "ai": "./dist/icon-ai.json",
     "synonyms": "./dist/search-synonyms.json"

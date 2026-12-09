@@ -1,15 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-diamonds"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M10.831 20.413l-5.375 -6.91c-.608 -.783 -.608 -2.223 0 -3l5.375 -6.911a1.457 1.457 0 0 1 2.338 0l5.375 6.91c.608 .783 .608 2.223 0 3l-5.375 6.911a1.457 1.457 0 0 1 -2.338 0" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50.207 89.493l-22.037-28.331c-2.493-3.21-2.493-9.114 0-12.3l22.037-28.335a5.974 5.974 0 0 1 9.586 0l22.037 28.331c2.493 3.21 2.493 9.114 0 12.3l-22.037 28.335a5.974 5.974 0 0 1-9.586 0"/></svg>

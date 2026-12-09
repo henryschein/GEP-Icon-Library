@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-pokeball"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 22a9.994 9.994 0 0 1 -9.951 -9h6.077a3.999 3.999 0 0 0 7.748 0h6.077a9.994 9.994 0 0 1 -9.951 9zm3.874 -11a3.999 3.999 0 0 0 -7.748 0h-6.077a9.994 9.994 0 0 1 9.951 -9a9.994 9.994 0 0 1 9.951 9h-6.077z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M55 96a40.975 40.975 0 0 1-40.799-36.9h24.916a16.396 16.396 0 0 0 31.767 0h24.916a40.975 40.975 0 0 1-40.799 36.9zm15.883-45.1a16.396 16.396 0 0 0-31.767 0h-24.916a40.975 40.975 0 0 1 40.799-36.9a40.975 40.975 0 0 1 40.799 36.9h-24.916z"/></svg>

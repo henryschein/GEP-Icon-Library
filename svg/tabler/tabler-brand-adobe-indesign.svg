@@ -1,18 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-adobe-indesign"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M3 12c0 -4.243 0 -6.364 1.318 -7.682s3.44 -1.318 7.682 -1.318s6.364 0 7.682 1.318s1.318 3.44 1.318 7.682s0 6.364 -1.318 7.682s-3.44 1.318 -7.682 1.318s-6.364 0 -7.682 -1.318s-1.318 -3.44 -1.318 -7.682" />
-  <path d="M15 11v4c0 1.1 -.657 .997 -1.6 .997a2.35 2.35 0 0 1 -1.697 -.731a2.55 2.55 0 0 1 -.703 -1.767c0 -.663 .253 -1.299 .703 -1.767a2.35 2.35 0 0 1 1.697 -.732h1.6" />
-  <path d="M15 11v-3" />
-  <path d="M8 8v8" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.1 55c0-17.396 0-26.092 5.404-31.496s14.104-5.404 31.496-5.404s26.092 0 31.496 5.404s5.404 14.104 5.404 31.496s0 26.092-5.404 31.496s-14.104 5.404-31.496 5.404s-26.092 0-31.496-5.404s-5.404-14.104-5.404-31.496"/><path d="M67.3 50.9v16.4c0 4.51-2.694 4.088-6.56 4.088a9.635 9.635 0 0 1-6.958-2.997a10.455 10.455 0 0 1-2.882-7.245c0-2.718 1.037-5.326 2.882-7.245a9.635 9.635 0 0 1 6.958-3.001h6.56"/><path d="M67.3 50.9v-12.3"/><path d="M38.6 38.6v32.8"/></svg>

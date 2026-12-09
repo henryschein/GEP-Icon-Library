@@ -148,7 +148,14 @@ def test_clip_path_colors_ignored_for_recolor(workspace):
     assert r.status == "normalized" and r.mono_color is None  # white clip rect isn't "ink"
 
 
+def enable_tabler(ws):
+    cfg = json.loads(ws["cfg"].read_text(encoding="utf-8"))
+    cfg["categories"]["tabler"]["enabled"] = True
+    ws["cfg"].write_text(json.dumps(cfg), encoding="utf-8")
+
+
 def test_vendored_library_gets_own_sprite(workspace):
+    enable_tabler(workspace)   # disabled in the shipped config; the library support itself is still tested
     (workspace["src"] / "tabler").mkdir()
     shutil.copy(ROOT / "svg" / "tabler" / "tabler-search.svg", workspace["src"] / "tabler" / "tabler-search.svg")
     copy_valid(workspace)
@@ -156,11 +163,29 @@ def test_vendored_library_gets_own_sprite(workspace):
     main_sprite = b["sprite_bytes"].decode()
     assert "tabler-search" not in main_sprite
     lib = (workspace["tmp"] / "out" / "dist" / "hs-icons-tabler.svg").read_text(encoding="utf-8")
-    assert '<symbol id="tabler-search" viewBox="0 0 24 24">' in lib and "MIT License" in lib
-    # Root stroke styling preserved on a group, no non-scaling stroke for this library.
-    assert 'stroke="currentColor" stroke-linecap="round"' in lib and "vector-effect" not in lib
+    # Vendored on the 110 pictograph grid, with a 1.5 stroke that stays 1.5px at any size like pictographs.
+    assert '<symbol id="tabler-search" viewBox="0 0 110 110">' in lib and "MIT License" in lib
+    assert 'stroke="currentColor" stroke-linecap="round"' in lib and 'stroke-width="1.5"' in lib
+    assert 'vector-effect="non-scaling-stroke"' in lib
     assert b["config"]["libraries"][0]["type"] == "tabler"
     assert (workspace["tmp"] / "out" / "licenses" / "tabler-icons.txt").exists()
+
+
+def test_disabled_category_is_left_out_but_still_reserves_ids(workspace):
+    cfg = json.loads(workspace["cfg"].read_text(encoding="utf-8"))
+    cfg["categories"]["tabler"]["enabled"] = False
+    workspace["cfg"].write_text(json.dumps(cfg), encoding="utf-8")
+    (workspace["src"] / "tabler").mkdir()
+    shutil.copy(ROOT / "svg" / "tabler" / "tabler-search.svg", workspace["src"] / "tabler" / "tabler-search.svg")
+    copy_valid(workspace)
+    b = build(workspace)
+    assert not any(r.folder == "tabler" for r in b["results"])
+    assert "libraries" not in b["config"] or b["config"]["libraries"] == []
+    assert not (workspace["tmp"] / "out" / "dist" / "hs-icons-tabler.svg").exists()
+    shutil.copy(FIX / "valid" / "pictographs" / "pictograph_Fixture-Plain.svg",
+                workspace["src"] / "pictographs" / "tabler-sneaky.svg")
+    r = by_name(build(workspace))["tabler-sneaky.svg"]
+    assert r.status == "rejected" and "reserved" in r.findings[-1].message
 
 
 def test_reserved_namespace(workspace):
@@ -336,7 +361,10 @@ def test_cli_exit_codes_and_report(workspace, tmp_path):
     assert "Content-Security-Policy" in review and "<img" in review
     # Site contains only the viewer + generated data.
     names = {p.relative_to(out).as_posix().split("/")[0] for p in out.rglob("*")}
-    assert names == {".nojekyll", "index.html", "tag-manager.html", "dist", "script", "styles", "meta", "licenses"}
+    expected = {".nojekyll", "index.html", "tag-manager.html", "dist", "script", "styles", "meta"}
+    if any(c.get("enabled") is not False and c.get("license_file") for c in load_config()["categories"].values()):
+        expected.add("licenses")   # third-party licenses ship only with an enabled vendored library
+    assert names == expected
     assert "?v=20260709" not in (out / "index.html").read_text(encoding="utf-8")
 
     shutil.copy(FIX / "invalid" / "script.svg", workspace["src"] / "pictographs" / "pictograph_Evil.svg")

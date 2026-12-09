@@ -173,10 +173,10 @@ try {
     const t = await page.eval(`(() => { const c = document.querySelector('#tabler-grid .card'); const u = c.querySelector('use');
       return { drawn: u.getBBox().width > 0, note: document.getElementById('tabler-note').textContent, pressed: document.getElementById('tabler-tab-btn').getAttribute('aria-pressed') }; })()`);
     check('Tabler tab lazy-loads and draws', t.drawn && /license/i.test(t.note) && t.pressed === 'true', t.note.slice(0, 60));
-    await page.eval(`switchTab('pictograph')`);
   } else {
-    check('Tabler tab (not in this build)', true, 'skipped');
+    check('Tabler tab (hidden or not in this build)', true, 'skipped');
   }
+  await page.eval(`switchTab('pictograph')`);
 
   // Copy snippet: the copy buttons put the sprite URL and symbol id on the clipboard
   const copied = await page.eval(`(async () => {

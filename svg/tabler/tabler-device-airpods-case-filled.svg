@@ -1,11 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="currentColor"
-  class="icon icon-tabler icons-tabler-filled icon-tabler-device-airpods-case"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M2 8a5 5 0 0 1 5 -5h10a5 5 0 0 1 5 5v1h-20v-1zm20 3v5a5 5 0 0 1 -5 5h-10a5 5 0 0 1 -5 -5v-5h4v.5a2.5 2.5 0 0 0 2.5 2.5h7a2.5 2.5 0 0 0 2.5 -2.5v-.5h4zm-14 0h8v.5a.5 .5 0 0 1 -.5 .5h-7a.5 .5 0 0 1 -.5 -.5v-.5z" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="currentColor"><path d="M14 38.6a20.5 20.5 0 0 1 20.5-20.5h41a20.5 20.5 0 0 1 20.5 20.5v4.1h-82v-4.1zm82 12.3v20.5a20.5 20.5 0 0 1-20.5 20.5h-41a20.5 20.5 0 0 1-20.5-20.5v-20.5h16.4v2.05a10.25 10.25 0 0 0 10.25 10.25h28.7a10.25 10.25 0 0 0 10.25-10.25v-2.05h16.4zm-57.4 0h32.8v2.05a2.05 2.05 0 0 1-2.05 2.05h-28.7a2.05 2.05 0 0 1-2.05-2.05v-2.05z"/></svg>

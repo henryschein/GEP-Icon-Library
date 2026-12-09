@@ -1,18 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-devices-flame"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M13 12.87v-3.87c0 -.552 .448 -1 1 -1h6c.552 0 1 .448 1 1l0 .933" />
-  <path d="M18 8v-3c0 -.552 -.448 -1 -1 -1h-13c-.552 0 -1 .448 -1 1v12c0 .552 .448 1 1 1h6.019" />
-  <path d="M16 9h2" />
-  <path d="M15.5 16q 2.5 1.5 2.5 -1v-2c0 0 4 1.06 4 5c0 1.664 -.649 3.338 -2 4v-.25c0 -.957 -1.053 -1.75 -2 -1.75c-.947 0 -2 .793 -2 1.75v.25c-1.351 -.662 -2 -2 -2 -3.5c0 -1.5 1.5 -2.5 1.5 -2.5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M59.1 58.567v-15.867c0-2.263 1.837-4.1 4.1-4.1h24.6c2.263 0 4.1 1.837 4.1 4.1l0 3.825"/><path d="M79.6 38.6v-12.3c0-2.263-1.837-4.1-4.1-4.1h-53.3c-2.263 0-4.1 1.837-4.1 4.1v49.2c0 2.263 1.837 4.1 4.1 4.1h24.678"/><path d="M71.4 42.7h8.2"/><path d="M69.35 71.4q10.25 6.15 10.25-4.1v-8.2c0 0 16.4 4.346 16.4 20.5c0 6.822-2.661 13.686-8.2 16.4v-1.025c0-3.924-4.317-7.175-8.2-7.175c-3.883 0-8.2 3.251-8.2 7.175v1.025c-5.539-2.714-8.2-8.2-8.2-14.35c0-6.15 6.15-10.25 6.15-10.25"/></svg>

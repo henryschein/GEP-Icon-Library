@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-amie"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M3 8.5c0 1.33 .472 2.55 1.257 3.5a5.5 5.5 0 0 0 7.743 7.743a5.5 5.5 0 0 0 7.743 -7.743a5.5 5.5 0 0 0 -7.743 -7.743a5.5 5.5 0 0 0 -9 4.243" />
-  <path d="M10 9.5c0 -.828 .895 -1.5 2 -1.5s2 .672 2 1.5v5c0 .828 -.895 1.5 -2 1.5s-2 -.672 -2 -1.5l0 -5" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.1 40.65c0 5.453 1.935 10.455 5.154 14.35a22.55 22.55 0 0 0 31.746 31.746a22.55 22.55 0 0 0 31.746-31.746a22.55 22.55 0 0 0-31.746-31.746a22.55 22.55 0 0 0-36.9 17.396"/><path d="M46.8 44.75c0-3.395 3.669-6.15 8.2-6.15s8.2 2.755 8.2 6.15v20.5c0 3.395-3.669 6.15-8.2 6.15s-8.2-2.755-8.2-6.15l0-20.5"/></svg>

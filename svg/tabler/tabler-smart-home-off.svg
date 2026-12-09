@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-smart-home-off"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M7.097 7.125l-2.037 1.585a2.665 2.665 0 0 0 -1.029 2.105v7.2a2 2 0 0 0 2 2h12c.559 0 1.064 -.229 1.427 -.598m.572 -3.417v-5.185c0 -.823 -.38 -1.6 -1.03 -2.105l-5.333 -4.148a2.666 2.666 0 0 0 -3.274 0l-1.029 .8" />
-  <path d="M15.332 15.345c-2.213 .976 -5.335 .86 -7.332 -.345" />
-  <path d="M3 3l18 18" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M34.898 35.013l-8.352 6.498a10.926 10.926 0 0 0-4.219 8.63v29.52a8.2 8.2 0 0 0 8.2 8.2h49.2c2.292 0 4.362-.939 5.851-2.452m2.345-14.01v-21.258c0-3.374-1.558-6.56-4.223-8.63l-21.865-17.007a10.931 10.931 0 0 0-13.423 0l-4.219 3.28"/><path d="M68.661 68.715c-9.073 4.002-21.873 3.526-30.061-1.414"/><path d="M18.1 18.1l73.8 73.8"/></svg>

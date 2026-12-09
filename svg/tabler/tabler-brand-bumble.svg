@@ -1,18 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-bumble"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M7 12h10" />
-  <path d="M9 8h6" />
-  <path d="M10 16h4" />
-  <path d="M16.268 3h-8.536a1.46 1.46 0 0 0 -1.268 .748l-4.268 7.509a1.507 1.507 0 0 0 0 1.486l4.268 7.509c.26 .462 .744 .747 1.268 .748h8.536a1.46 1.46 0 0 0 1.268 -.748l4.268 -7.509a1.507 1.507 0 0 0 0 -1.486l-4.268 -7.509a1.46 1.46 0 0 0 -1.268 -.748" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M34.5 55h41"/><path d="M42.7 38.6h24.6"/><path d="M46.8 71.4h16.4"/><path d="M72.499 18.1h-34.998a5.986 5.986 0 0 0-5.199 3.067l-17.499 30.787a6.179 6.179 0 0 0 0 6.093l17.499 30.787c1.066 1.894 3.05 3.063 5.199 3.067h34.998a5.986 5.986 0 0 0 5.199-3.067l17.499-30.787a6.179 6.179 0 0 0 0-6.093l-17.499-30.787a5.986 5.986 0 0 0-5.199-3.067"/></svg>

@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-symfony"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M6 13c.458 .667 1.125 1 2 1c1.313 0 2 -.875 2 -1.5c0 -1.5 -2 -1 -2 -2c0 -.625 .516 -1.5 1.5 -1.5c2.5 0 1.563 2 5.5 2c.667 0 1 -.333 1 -1" />
-  <path d="M9 17c-.095 .667 .238 1 1 1c1.714 0 2.714 -2 3 -6c.286 -4 1.571 -6 3 -6c.571 0 .905 .333 1 1" />
-  <path d="M22 12c0 5.523 -4.477 10 -10 10s-10 -4.477 -10 -10s4.477 -10 10 -10a10 10 0 0 1 10 10" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M30.4 59.1c1.878 2.735 4.612 4.1 8.2 4.1c5.383 0 8.2-3.587 8.2-6.15c0-6.15-8.2-4.1-8.2-8.2c0-2.562 2.116-6.15 6.15-6.15c10.25 0 6.408 8.2 22.55 8.2c2.735 0 4.1-1.365 4.1-4.1"/><path d="M42.7 75.5c-.389 2.735 .976 4.1 4.1 4.1c7.027 0 11.127-8.2 12.3-24.6c1.173-16.4 6.441-24.6 12.3-24.6c2.341 0 3.71 1.365 4.1 4.1"/><path d="M96 55c0 22.644-18.356 41-41 41s-41-18.356-41-41s18.356-41 41-41a41 41 0 0 1 41 41"/></svg>

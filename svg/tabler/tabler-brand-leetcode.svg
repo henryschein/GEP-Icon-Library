@@ -1,17 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-leetcode"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12 13h7.5" />
-  <path d="M9.424 7.268l4.999 -4.999" />
-  <path d="M16.633 16.644l-2.402 2.415a3.189 3.189 0 0 1 -4.524 0l-3.77 -3.787a3.223 3.223 0 0 1 0 -4.544l3.77 -3.787a3.189 3.189 0 0 1 4.524 0l2.302 2.313" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M55 59.1h30.75"/><path d="M44.438 35.599l20.496-20.496"/><path d="M73.995 74.04l-9.848 9.901a13.075 13.075 0 0 1-18.548 0l-15.457-15.527a13.214 13.214 0 0 1 0-18.63l15.457-15.527a13.075 13.075 0 0 1 18.548 0l9.438 9.483"/></svg>

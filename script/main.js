@@ -599,7 +599,10 @@ function applyUrlState() {
     if (p.get('untagged')) document.getElementById('untagged-filter').checked = true;
     (p.get('cat') || '').split(',').filter(Boolean).forEach(c => selectedCategories.add(c));
     const tab = p.get('tab');
-    return { tab: TAB_TYPES[tab] ? tab : 'pictograph', collection: p.get('collection') };
+    // An old link to a tab whose library isn't in this build (e.g. Tabler, currently disabled) opens Pictographs.
+    const usable = TAB_TYPES[tab] && (currentConfig.icons.some(i => i.type === TAB_TYPES[tab]) ||
+        (currentConfig.libraries || []).some(l => l.type === TAB_TYPES[tab]));
+    return { tab: usable ? tab : 'pictograph', collection: p.get('collection') };
 }
 
 function filtersActive(f) {
@@ -1276,8 +1279,8 @@ function updateIcon(id, cls, hex) {
     if (codeElement) {
         const borderClass = hasBorder ? ' hs-pictograph-border' : '';
         const item = iconIndex.get(id);
-        const baseClass = item && item.type === 'tabler' ? 'hs-icon' : 'hs-pictograph';
-        const raw = `<svg class="${baseClass} ${cls}${borderClass}">\n  <use href="${snippetSpriteUrl(item)}#${id}"></use>\n</svg>`;
+        // Tabler icons are redrawn on the 110 pictograph grid, so they take the pictograph class too.
+        const raw = `<svg class="hs-pictograph ${cls}${borderClass}">\n  <use href="${snippetSpriteUrl(item)}#${id}"></use>\n</svg>`;
         
         // Remove existing highlighting classes before re-highlighting
         codeElement.className = '';
@@ -1896,7 +1899,7 @@ async function downloadSVG(iconId, safeId, btn) {
     if (!match) return;
 
     const viewBox = match[0].match(/viewBox="([^"]*)"/)?.[1] || '0 0 110 110';
-    const sizeAttrs = iconIndex.get(iconId)?.type === 'tabler' ? 'width="24" height="24"' : 'width="110" height="110"';
+    const sizeAttrs = 'width="110" height="110"';
     let content = match[1]
         .replace(/fill:\s*currentColor/g, `fill:${colorHex}`)
         .replace(/stroke:\s*currentColor/g, `stroke:${colorHex}`)

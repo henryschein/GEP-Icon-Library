@@ -90,6 +90,8 @@ def scan_sources(cfg: dict, src_dir: Path) -> list[AssetResult]:
         rel_folder = f"{cfg['source_dir']}/{folder}"
         if folder.startswith("."):
             continue
+        if fpath.is_dir() and cats.get(folder, {}).get("enabled") is False:
+            continue  # kept in the repo, left out of the build ("enabled": false in the config)
         if not fpath.is_dir():
             r = AssetResult(path=f"{cfg['source_dir']}/{folder}", folder="", filename=folder)
             r.add("error", "Files must go inside one of the category folders: " +
@@ -359,6 +361,8 @@ def library_info(cfg: dict) -> list[dict]:
     """Extra icon sets that have their own sprite (e.g. vendored Tabler Icons)."""
     libs = []
     for folder, cat in sorted(cfg["categories"].items()):
+        if cat.get("enabled") is False:
+            continue
         if not cat.get("in_sprite") or cat.get("sprite", cfg["sprite_name"]) == cfg["sprite_name"]:
             continue
         src = {}

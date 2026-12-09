@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-cloud-bitcoin"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M17 21v-6m2 0v-1.5m0 9v-1.5m-2 -3h3m-1 0h.5a1.5 1.5 0 0 1 0 3h-3.5m3 -3h.5a1.5 1.5 0 0 0 0 -3h-3.5" />
-  <path d="M13.5 18.004h-6.843c-2.572 -.004 -4.657 -2.011 -4.657 -4.487s2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.28 1.023 1.957 2.51 1.873 4.027" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M75.5 91.9v-24.6m8.2 0v-6.15m0 36.9v-6.15m-8.2-12.3h12.3m-4.1 0h2.05a6.15 6.15 0 0 1 0 12.3h-14.35m12.3-12.3h2.05a6.15 6.15 0 0 0 0-12.3h-14.35"/><path d="M61.15 79.616h-28.056c-10.545-.016-19.094-8.245-19.094-18.397s8.548-18.376 19.094-18.376c1.611-7.224 7.355-13.12 15.067-15.469c7.708-2.345 16.22-.791 22.32 4.1c5.248 4.194 8.024 10.291 7.679 16.511"/></svg>

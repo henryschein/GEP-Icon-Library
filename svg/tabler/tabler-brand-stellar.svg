@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-stellar"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M21 6l-17 7v-1c-.004 -1.259 .234 -2.5 .81 -3.62c1.363 -2.686 4.178 -4.378 7.19 -4.38a7.5 7.5 0 0 1 2.61 .46" />
-  <path d="M9.38 19.54a8 8 0 0 0 9.81 -3.92c.576 -1.12 .814 -2.361 .81 -3.62v-1l-17 7" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M91.9 30.4l-69.7 28.7v-4.1c-.016-5.162 .959-10.25 3.321-14.842c5.588-11.013 17.13-17.95 29.479-17.958a30.75 30.75 0 0 1 10.701 1.886"/><path d="M44.258 85.914a32.8 32.8 0 0 0 40.221-16.072c2.362-4.592 3.337-9.68 3.321-14.842v-4.1l-69.7 28.7"/></svg>

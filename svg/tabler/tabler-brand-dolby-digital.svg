@@ -1,16 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-dolby-digital"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M21 6v12h-.89c-3.34 0 -6.047 -2.686 -6.047 -6s2.707 -6 6.046 -6h.891" />
-  <path d="M3.063 6v12h.891c3.34 0 6.046 -2.686 6.046 -6s-2.707 -6 -6.046 -6h-.89" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M91.9 30.4v49.2h-3.649c-13.694 0-24.793-11.013-24.793-24.6s11.099-24.6 24.789-24.6h3.653"/><path d="M18.358 30.4v49.2h3.653c13.694 0 24.789-11.013 24.789-24.6s-11.099-24.6-24.789-24.6h-3.649"/></svg>

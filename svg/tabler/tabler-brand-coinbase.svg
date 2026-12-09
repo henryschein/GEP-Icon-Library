@@ -1,15 +1,1 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-coinbase"
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M12.95 22c-4.503 0 -8.445 -3.04 -9.61 -7.413c-1.165 -4.373 .737 -8.988 4.638 -11.25a9.906 9.906 0 0 1 12.008 1.598l-3.335 3.367a5.185 5.185 0 0 0 -7.354 .013a5.252 5.252 0 0 0 0 7.393a5.185 5.185 0 0 0 7.354 .013l3.349 3.367a9.887 9.887 0 0 1 -7.05 2.912" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58.895 96c-18.462 0-34.624-12.464-39.401-30.393c-4.776-17.929 3.022-36.851 19.016-46.125a40.615 40.615 0 0 1 49.233 6.552l-13.673 13.805a21.258 21.258 0 0 0-30.151 .053a21.533 21.533 0 0 0 0 30.311a21.258 21.258 0 0 0 30.151 .053l13.731 13.805a40.537 40.537 0 0 1-28.905 11.939"/></svg>
