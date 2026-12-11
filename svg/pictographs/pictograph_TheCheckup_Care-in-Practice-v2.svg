@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110">
+  <path d="M19.5566,53.1611c0,0-1.1615-8.3604-1.9692-14.0308c-0.8494-5.9636-4.5791-7.5264-8.8438-7.5264L9.6919,63.136l20.2524,20.2524" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45.5713,85.063c1.0153-8.9949-0.2399-14.0676-4.1803-18.008c-3.2968-3.2968-5.4416-4.664-10.1418-5.5879 c-2.1539-2.1539-5.0648-5.0648-6.0341-6.0341c-0.9692-0.9692-4.6-3.7385-9.3142,0.9758l12.702,12.7022" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="50.3532" y1="85.6569" x2="23.3154" y2="85.6569" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="50.3532,95.1805 50.3532,85.6569 23.3154,85.6569 23.3154,95.1805" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M90.4432,53.1611c0,0,1.1615-8.3604,1.9692-14.0308c0.8494-5.9636,4.5791-7.5264,8.844-7.5264l-0.9483,31.5321L80.0558,83.3883" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64.4287,85.063c-1.0155-8.9949,0.2399-14.0676,4.1803-18.008c3.2966-3.2968,5.4416-4.664,10.1417-5.5879 c2.1539-2.1539,5.0648-5.0648,6.0341-6.0341s4.6-3.7385,9.3143,0.9758L81.3969,69.1109" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="59.6468" y1="85.6569" x2="86.6846" y2="85.6569" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="59.6468,95.1805 59.6468,85.6569 86.6846,85.6569 86.6846,95.1805" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M78.1597,19.5247c-6.5248-6.5684-17.1249-6.1749-23.1599,0.6498c-6.035-6.8247-16.6351-7.2182-23.1596-0.6498 c-5.9544,5.9941-5.8436,15.7443-0.2468,22.0736L43.7983,55.4l8.5786,9.701c1.3936,1.5761,3.8524,1.5761,5.2459,0l8.5786-9.701 l12.2049-13.8017C84.0034,35.269,84.1142,25.5188,78.1597,19.5247z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="67.465,33.8038 59.1445,33.8038 59.1445,25.4836 50.8555,25.4836 50.8555,33.8038 42.535,33.8038 42.535,42.0927 50.8555,42.0927 50.8555,50.413 59.1445,50.413 59.1445,42.0927 67.465,42.0927" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

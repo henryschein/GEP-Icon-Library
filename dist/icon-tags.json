@@ -13672,5 +13672,126 @@
       "team-schein",
       "corporate"
     ]
+  },
+  "TheCheckup_Care-in-Practice": {
+    "tags": [
+      "the checkup",
+      "checkup",
+      "blog",
+      "henry schein",
+      "care in practice",
+      "care",
+      "caregiver",
+      "patient",
+      "comfort",
+      "support",
+      "compassion",
+      "heart",
+      "hand on shoulder",
+      "empathy",
+      "patient care",
+      "people"
+    ],
+    "categories": [
+      "corporate",
+      "medical"
+    ]
+  },
+  "TheCheckup_Care-in-Practice-v2": {
+    "tags": [
+      "the checkup",
+      "checkup",
+      "blog",
+      "henry schein",
+      "care in practice",
+      "care",
+      "hands",
+      "heart",
+      "medical cross",
+      "healthcare",
+      "compassion",
+      "protect",
+      "holding",
+      "patient care",
+      "health",
+      "support"
+    ],
+    "categories": [
+      "corporate",
+      "medical"
+    ]
+  },
+  "TheCheckup_Care-in-Practice-v3": {
+    "tags": [
+      "the checkup",
+      "checkup",
+      "blog",
+      "henry schein",
+      "care in practice",
+      "care",
+      "hands",
+      "heart",
+      "surrounding",
+      "protect",
+      "support",
+      "community",
+      "compassion",
+      "together",
+      "caring",
+      "unity"
+    ],
+    "categories": [
+      "corporate",
+      "medical"
+    ]
+  },
+  "TheCheckup_People-and-Culture-v2": {
+    "tags": [
+      "the checkup",
+      "checkup",
+      "blog",
+      "henry schein",
+      "people and culture",
+      "culture",
+      "people",
+      "team",
+      "team schein",
+      "community",
+      "employees",
+      "workforce",
+      "together",
+      "celebration",
+      "henry schein logo",
+      "network"
+    ],
+    "categories": [
+      "corporate",
+      "team-schein"
+    ]
+  },
+  "TheCheckup_People-and-Culture-v3": {
+    "tags": [
+      "the checkup",
+      "checkup",
+      "blog",
+      "henry schein",
+      "people and culture",
+      "culture",
+      "people",
+      "hands",
+      "heart",
+      "teamwork",
+      "together",
+      "unity",
+      "diversity",
+      "inclusion",
+      "community",
+      "team"
+    ],
+    "categories": [
+      "corporate",
+      "team-schein",
+      "diversity"
+    ]
   }
 }

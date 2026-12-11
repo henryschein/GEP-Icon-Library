@@ -5273,6 +5273,41 @@
       "palette": "mono"
     },
     {
+      "id": "TheCheckup_Care-in-Practice-v2",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null,
+      "palette": "mono"
+    },
+    {
+      "id": "TheCheckup_Care-in-Practice-v3",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null,
+      "palette": "mono"
+    },
+    {
+      "id": "TheCheckup_Care-in-Practice",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null,
+      "palette": "mono"
+    },
+    {
+      "id": "TheCheckup_People-and-Culture-v2",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null,
+      "palette": "mono"
+    },
+    {
+      "id": "TheCheckup_People-and-Culture-v3",
+      "viewBox": "0 0 110 110",
+      "type": "pictograph",
+      "path": null,
+      "palette": "mono"
+    },
+    {
       "id": "ThriveLive_Business",
       "viewBox": "0 0 110 110",
       "type": "pictograph",
@@ -6774,7 +6809,7 @@
     }
   },
   "publicSpriteUrl": "https://www.henryschein.com/us-en/images/gep-icon-library/dist/hs-icons-master.svg",
-  "buildId": "24f989e38d38",
+  "buildId": "5843a8b957c3",
   "search": {
     "ai": "./dist/icon-ai.json",
     "synonyms": "./dist/search-synonyms.json"
