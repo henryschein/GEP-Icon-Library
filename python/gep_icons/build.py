@@ -130,6 +130,18 @@ def scan_sources(cfg: dict, src_dir: Path) -> list[AssetResult]:
 # Cross-file checks
 # ---------------------------------------------------------------------------
 
+def file_version(data: bytes | None) -> str:
+    """Short content hash for ?v= cache busting: it changes only when the file's bytes change."""
+    return hashlib.sha256(data or b"").hexdigest()[:10]
+
+
+def versioned(url: str | None, data: bytes | None) -> str | None:
+    """Adds ?v=<content hash> so caches (henryschein.com caches hard) fetch the new file after a change."""
+    if not url:
+        return url
+    return f"{url}{'&' if '?' in url else '?'}v={file_version(data)}"
+
+
 def content_hash(r: AssetResult) -> str:
     h = hashlib.sha256()
     h.update((r.view_box or "").encode())
@@ -327,7 +339,7 @@ def icon_entries(results, cfg, sprite_name) -> list[dict]:
             "id": r.public_id,
             "viewBox": r.view_box,
             "type": r.asset_type,
-            "path": f"{base}{r.filename[:-4]}.svg" if is_bg else None,
+            "path": versioned(f"{base}{r.filename[:-4]}.svg", r.original_sanitized) if is_bg else None,
         }
         if not is_bg and not cat.get("vendored") and r.root is not None:
             # "mono" artwork follows the CSS color class entirely; "multi" keeps fixed colors.
@@ -372,10 +384,24 @@ def library_info(cfg: dict) -> list[dict]:
     return libs
 
 
+def site_version(build_id: str) -> str:
+    """Cache token for the viewer's own files: changes when the icons/tags (build_id) or any page,
+    script, style or meta file changes, so a code-only deploy still busts caches."""
+    h = hashlib.sha256(build_id.encode())
+    paths = [REPO_ROOT / f for f in SITE_FILES]
+    for d in SITE_DIRS:
+        paths += sorted(p for p in (REPO_ROOT / d).rglob("*") if p.is_file())
+    for p in paths:
+        h.update(p.relative_to(REPO_ROOT).as_posix().encode() + b"\0")
+        h.update(p.read_bytes().replace(b"\r\n", b"\n"))
+    return h.hexdigest()[:12]
+
+
 def copy_site(out_dir: Path, build_id: str) -> None:
+    token = f"?v={site_version(build_id)}"
     for f in SITE_FILES:
         text = (REPO_ROOT / f).read_text(encoding="utf-8")
-        (out_dir / f).write_text(CACHE_TOKEN_RE.sub(f"?v={build_id}", text), encoding="utf-8", newline="\n")
+        (out_dir / f).write_text(CACHE_TOKEN_RE.sub(token, text), encoding="utf-8", newline="\n")
     for d in SITE_DIRS:
         shutil.copytree(REPO_ROOT / d, out_dir / d, dirs_exist_ok=True)
     (out_dir / ".nojekyll").write_bytes(b"")
@@ -439,7 +465,7 @@ def run_build(*, config_path=None, src_dir=None, out_dir: Path, site: bool = Fal
         "spriteFile": f"./dist/{sprite_file}",
         "icons": icons,
         "colors": cfg["colors"],
-        "publicSpriteUrl": public_sprite,
+        "publicSpriteUrl": versioned(public_sprite, sprite_bytes),
         "buildId": build_id,
     }
     if lib_outputs:
@@ -491,7 +517,8 @@ def run_build(*, config_path=None, src_dir=None, out_dir: Path, site: bool = Fal
             "spriteUrl": f"./dist/{name}.svg",
             "spriteFile": f"./dist/{name}.svg",
             "icons": lo["icons"],
-            "publicSpriteUrl": public_sprite.rsplit("/", 1)[0] + f"/{name}.svg" if public_sprite else None,
+            "publicSpriteUrl": versioned(public_sprite.rsplit("/", 1)[0] + f"/{name}.svg", lo["sprite"])
+            if public_sprite else None,
             "buildId": build_id,
         }
         with open(dist / f"{name}-config.json", "w", encoding="utf-8", newline="\n") as f:

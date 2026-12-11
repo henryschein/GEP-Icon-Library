@@ -121,7 +121,7 @@ The site is static and every URL in it is relative, so it works under any path (
 2. Unzip and copy the contents to the hosting location (currently `https://www.henryschein.com/us-en/images/gep-icon-library/`), replacing the old files.
 3. Check the page loads and the Tabler tab works.
 
-Caching: asset URLs in the built `index.html` carry `?v=<buildId>` and the viewer adds the same token when it loads the sprite and config, so a new build is picked up even with long cache lifetimes. Pages that reference the production sprite (`…/dist/hs-icons-master.svg#id`) get updates when the server cache expires (currently `max-age=86400`).
+Caching: asset URLs in the built `index.html` carry `?v=<buildId>` and the viewer adds the same token when it loads the sprite and config, so a new build is picked up even with long cache lifetimes. Copy-ready code points at the production sprite with its own content hash (`…/dist/hs-icons-master.svg?v=<hash>#id`), and background code points at `https://assets.henryschein.com/<file>.svg?v=<hash>`. The hash changes only when that file's contents change, so henryschein.com's cache serves the new file to snippets copied after an update. Snippets already pasted into pages keep their old `?v=` and get updates only when that cache expires, or when they are copied again.
 
 CORS: `<use href>` only works with sprites on the **same origin**, so pages on other domains must host or proxy the sprite. The background generator loads backgrounds from `https://assets.henryschein.com/` as CSS masks, which needs `Access-Control-Allow-Origin` on that server for whichever origin hosts the viewer. This wasn't testable from here: please confirm it on the final host.
 

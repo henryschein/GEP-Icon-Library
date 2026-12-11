@@ -15,7 +15,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "python"))
 
-from gep_icons.build import run_build, load_config  # noqa: E402
+from gep_icons.build import run_build, load_config, file_version  # noqa: E402
 import build as build_cli  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures"
@@ -74,6 +74,10 @@ def test_valid_assets_build(workspace):
     assert ids["Fixture-Multicolor-Wide"]["type"] == "wireblock"
     bg = ids["HS_US_EN_Wireblock_non-scaling-stroke-2_Fixture-Multicolor-Wide"]
     assert bg["type"] == "background" and bg["path"].startswith("https://assets.henryschein.com/")
+    # Cache busting: URLs used on henryschein.com carry a ?v= content hash.
+    assert re.search(r"\.svg\?v=[0-9a-f]{10}$", bg["path"])
+    public = b["config"]["publicSpriteUrl"]
+    assert public.endswith(f"hs-icons-master.svg?v={file_version(b['sprite_bytes'])}")
     sprite = (workspace["tmp"] / "out" / "dist" / "hs-icons-master.svg").read_bytes()
     assert sprite == b["sprite_bytes"]
     assert '<symbol id="Fixture-Plain" viewBox="0 0 110 110">' in sprite.decode()
@@ -365,7 +369,11 @@ def test_cli_exit_codes_and_report(workspace, tmp_path):
     if any(c.get("enabled") is not False and c.get("license_file") for c in load_config()["categories"].values()):
         expected.add("licenses")   # third-party licenses ship only with an enabled vendored library
     assert names == expected
-    assert "?v=20260709" not in (out / "index.html").read_text(encoding="utf-8")
+    page = (out / "index.html").read_text(encoding="utf-8")
+    assert "?v=20260709" not in page
+    # Every local script, style, icon and config link carries the site cache token.
+    local = re.findall(r'(?:href|src|value)="(\./[^"]+)"', page)
+    assert local and all(re.search(r"\?v=[0-9a-f]{12}$", u) for u in local), local
 
     shutil.copy(FIX / "invalid" / "script.svg", workspace["src"] / "pictographs" / "pictograph_Evil.svg")
     assert build_cli.main(args) == 1

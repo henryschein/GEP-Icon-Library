@@ -530,10 +530,10 @@
 
         async function loadConfig() {
             try {
-                const response = await fetch('./dist/hs-icons-master-config.json');
+                const response = await fetch('./dist/hs-icons-master-config.json', { cache: 'no-cache' });
                 config = await response.json();
                 
-                const spriteResponse = await fetch(config.spriteFile);
+                const spriteResponse = await fetch(config.spriteFile + (config.buildId ? '?v=' + config.buildId : ''));
                 spriteText = await spriteResponse.text();
                 document.getElementById('sprite-container').innerHTML = spriteText;
                 
@@ -551,7 +551,7 @@
 
         async function loadDataFromFile() {
             try {
-                const response = await fetch('./dist/icon-tags.json');
+                const response = await fetch('./dist/icon-tags.json', { cache: 'no-cache' });
                 if (response.ok) {
                     iconData = await response.json();
                     
